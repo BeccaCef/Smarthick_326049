@@ -1,0 +1,214 @@
+Name: Custom
+Id: g=be5866b52a0634025e4ecc998747a4f0
+Type: FolderType
+Children:
+- Name: ArrayEnableSensorBar
+  Id: g=2b0adedeac1cacb9b26bea7c8d86dc18
+  Type: ModbusTag
+  DataType: Boolean
+  ValueRank: OneDimension
+  ArrayDimensions: [165]
+  Value: [true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true]
+  Children:
+  - Name: NumRegister
+    Id: g=15b8d0dc266ea2686dc800d540d6f237
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 620
+  - Name: MemoryArea
+    Id: g=c38717924233553f6007b1ab217b518b
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+  - Name: NumCoil
+    Id: g=c2906f04f6f675ff1431206416ecea80
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 200
+  - Name: MaximumLength
+    Id: g=df6b69301b719d4b7b232012ec00aca4
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 80
+  - Name: ArrayUpdateMode
+    Id: g=225fce13b21ed1380bed9c38e04498d3
+    Type: BaseDataVariableType
+    DataType: TagArrayUpdateMode
+- Name: TrendInt
+  Id: g=f78eb7ca1e8fea00b00145ac12bf058f
+  Type: ModbusTag
+  DataType: Int16
+  Children:
+  - Name: NumRegister
+    Id: g=8953f7da391ec7cd96234b5e7c0c8009
+    Type: BaseDataVariableType
+    DataType: UInt16
+- Name: TrendDInt
+  Id: g=7440b6b27bad270971a98be178a71b32
+  Type: ModbusTag
+  DataType: Int32
+  Children:
+  - Name: NumRegister
+    Id: g=3c4e71d5595b1a7f358fbf0169e0fac6
+    Type: BaseDataVariableType
+    DataType: UInt16
+- Name: TrendFloat
+  Id: g=47dfe54f0234cc45a8e7a2c45798a0c2
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Id: g=b8c985d436ee8a425dc39f986fbf2ddd
+    Type: BaseDataVariableType
+    DataType: UInt16
+- Name: TrendBoolMW
+  Id: g=0a81d7a7ace0e7edd5b2b2314f832e44
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=2971a89b683f3cfa057e0468d073a766
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: BitOffset
+    Id: g=fee391e7427747aa4c52a50b2319c3ca
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: TrendBoolM
+  Id: g=4518e72ea92f82d0b4ff6135cbf7c67e
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=b7009f1d40e07eeb0c08e79f1b2b1bcb
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: BitOffset
+    Id: g=73489a817dbc3332cccfe54473f577d9
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: MemoryArea
+    Id: g=620f2df9a4d709abb2f6647bdead540c
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+    Value: 1
+  - Name: NumCoil
+    Id: g=ec0beac5f7c3d848ca7ca42dc094d889
+    Type: BaseDataVariableType
+    DataType: UInt16
+- Name: Go
+  Id: g=3987fef16a5b61a5722d699b3f400776
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Id: g=77d7df98ff9acc25514233355b08bbf2
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+    Value: 1
+  - Name: NumCoil
+    Id: g=2316e2950a72f5b8e2a4e9fbfbcdb94d
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 20
+- Name: Stop
+  Id: g=39f138efdd2b4b6ca10f1449ce25eb26
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Id: g=d00bf80279d9d4c800d1ddb506c26088
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+    Value: 1
+  - Name: NumCoil
+    Id: g=edcbba3c88357fcfee1b7235d37db7c5
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 9
+- Name: HMI_MachineEmpty
+  Id: g=1a71394076bceb04ea753887b7bf3a64
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Id: g=2566b6c00db20332e3868fdecacdfc92
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+    Value: 1
+  - Name: NumCoil
+    Id: g=a6e0771e652e2f372154e437a137e6d2
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 25
+- Name: HMI_MachineState
+  Id: g=778bfd81290810b938ff5e561b1eb6dd
+  Type: ModbusTag
+  DataType: Int32
+  Children:
+  - Name: NumRegister
+    Id: g=0174c2de94a58d926c52607ec7d774c7
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 510
+- Name: Cfg_FiltriIntasatiBloccanti
+  Id: g=532d97071ca5c982638c4d1ac95f065e
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Id: g=4515fa23d966e1c01897fcf97aab57ef
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+    Value: 1
+  - Name: NumCoil
+    Id: g=737c188908c9c1b07f4e0dec3f63250a
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 53
+- Name: HMI_BitNewAlarm
+  Id: g=cb483d7e247a44f6662d6498d42013f5
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: MemoryArea
+    Id: g=af720effa3d4e121d42c553e40f294f1
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+    Value: 1
+  - Name: NumCoil
+    Id: g=cd72e77d03adc2a037c52b8a6a76a3cd
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 26
+- Name: CFG_SpeedRemote
+  Id: g=b0f881c0481a00193dc488a06baca03b
+  Type: ModbusTag
+  DataType: Boolean
+  Value: true
+  Children:
+  - Name: MemoryArea
+    Id: g=6e61433a7395de206a8565e18a26a16f
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+    Value: 1
+  - Name: NumCoil
+    Id: g=b4395b62542c22efc2a063e7343d89d6
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 54
+- Name: CFG_RecipeRemote
+  Id: g=f36f917497ff5da6a8bb6c62e6154745
+  Type: ModbusTag
+  DataType: Boolean
+  Value: true
+  Children:
+  - Name: MemoryArea
+    Id: g=74e87939fb165202b7d6437f9c2acec9
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+    Value: 1
+  - Name: NumCoil
+    Id: g=a9bfc86d684238a8901afb2a55b05697
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 55

@@ -1,0 +1,108 @@
+Name: TestSprayingGunsTime
+Id: g=364c4e0f4caabc5e2e6ca26fc22d010a
+Type: FolderType
+Children:
+- Name: TotalSprayTime
+  Id: g=063308de22b67981ea9794ef5301f50f
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: ExpressionEvaluator1
+    Id: g=8d66650da3c073a1eaae7da58c87f1ad
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Id: g=baefb5f71d4d29703f7ae3defd9d58a3
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "{0} + {1} + {2} + {3} + {4} + {5} + {6} + {7} "
+    - Name: ns=7;Source0
+      Id: g=44018ed679326e218749d23f6dec6b30
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=5109dc3f2431de942904b0b47004eb81
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Guns/Gun1"
+    - Name: ns=7;Source1
+      Id: g=39c4c33a3af9a8566b851911fd8e9ced
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=896986d9b6db2f6ccfeb9ebf7e60fcf3
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Guns/Gun2"
+    - Name: ns=7;Source2
+      Id: g=10c73d11c51dfdbad2a21fe12fa5388a
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=09ca05a195aa01075f8aecc80fd3266c
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Guns/Gun3"
+    - Name: ns=7;Source3
+      Id: g=7f15aa50fe468bc4d3d72e59d1a01dc8
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=ae0da680cf8daa642519ce53df7ccdff
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Guns/Gun4"
+    - Name: ns=7;Source4
+      Id: g=c98e993e8d1afcbb5db981755e1c41cc
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=6bf909d2fd5d4dae45609fdaf1b96459
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Guns/Gun5"
+    - Name: ns=7;Source5
+      Id: g=4423ddcabe0b3215f00a701f7a82131d
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=53c5a60fcbe06a79eee01753c5afe471
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Guns/Gun6"
+    - Name: ns=7;Source6
+      Id: g=abc1372e7a2edce173c8941790ddc90f
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=0d3a70a2c182cfc6b136360e77d9fab4
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Guns/Gun7"
+    - Name: ns=7;Source7
+      Id: g=8728764372993f9b637499cfdb712f56
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=8c20bbb900a243a256e15078e913ed2e
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Guns/Gun8"
+- File: Guns/Guns.yaml

@@ -1,0 +1,494 @@
+Name: FTRemoteAccessWidget
+Id: g=a5bb38b529c84c32af877fcc87750668
+Type: FolderType
+Children:
+- Name: FTRemoteAccessWidget
+  Id: g=41382c57dc616862c1af276ff6942abc
+  Supertype: Screen
+  ReferenceType: HasComponent
+  Children:
+  - Name: HorizontalAlignment
+    Id: g=b05a553df19a4fa84d0cd98bb2518e7e
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+  - Name: VerticalAlignment
+    Id: g=c7cefcd6351b0afd0078552265a3e507
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+  - Name: Width
+    Id: g=5dedb46ad4685256b31d9164b52c4e4a
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 400.0
+  - Name: Height
+    Id: g=f8247ee4d5aed60ae57be4034a8f8da1
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 250.0
+  - Name: MainNavigationPanel
+    Id: g=763c28005187c0d57fcc80b563ee90f7
+    Type: NavigationPanel
+    Children:
+    - Name: Panels
+      Id: g=a37f548aba7e92d5388e9c8cdd7ec259
+      Type: BaseObjectType
+      Children:
+      - Name: ConnectionPanel
+        Id: g=fcd66f03364aa18993f38c02c787bfff
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=feb3c9d6d9fb21e76a84e358a5070f32
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Children:
+          - Name: ConditionalConverter1
+            Id: g=af631f8d38661940aaedefb0ebce4306
+            Type: ConditionalConverter
+            Children:
+            - Name: Condition
+              Id: g=43f65e97aa1bdfde17de9820ffafad81
+              Type: BaseDataVariableType
+              DataType: Boolean
+              ReferenceType: HasSource
+              Children:
+              - Name: ExpressionEvaluator1
+                Id: g=05617c889dc22062c4b4e4e9275ac686
+                Type: ExpressionEvaluator
+                Children:
+                - Name: Expression
+                  Id: g=af2be9f309e7e5733c3bacfb306ad826
+                  Type: BaseDataVariableType
+                  DataType: String
+                  ReferenceType: HasParameter
+                  ModellingRule: Optional
+                  Value: "{0} && {1}!={2}"
+                - Name: ns=7;Source0
+                  Id: g=779b5face762b110e50485d4c951e4e3
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Id: g=a61224e15eac673426a581ec35bf155b
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../../../FTRemoteAccessWidgetDataObject/IncomingConnectionRequest"
+                - Name: ns=7;Source1
+                  Id: g=95b8f76a7769ec51010e39e414d4d128
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Id: g=e901e9277a0672c63e148e3c06d1c241
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../../CurrentPanel@BrowseName"
+                - Name: ns=7;Source2
+                  Id: g=173e479a370327270d2553426f01b25f
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Id: g=99a9856f34bedc8bd6a4ff74e10e6f39
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "/Objects/Smarthick_326049/UI/Widget/FTRemoteAccessWidget/FTRemoteAccessWidgetComponents/ConnectionPanel@BrowseName"
+            - Name: TrueValue
+              Id: g=47307c14d2d1bd6a5d37b30f0ca65112
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: {"NamespaceIndex":38,"TextId":"ConnectionPanelTitleAsterisk"}
+            - Name: FalseValue
+              Id: g=ca10a2980098fd247a5944075986b6dc
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: {"NamespaceIndex":38,"TextId":"ConnectionPanelTitle"}
+        - Name: Panel
+          Id: g=30f10070f844cf6f9f55abffc972254c
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Smarthick_326049/UI/Widget/FTRemoteAccessWidget/FTRemoteAccessWidgetComponents/ConnectionPanel"
+          Children:
+          - Name: Kind
+            Id: g=6cd7c646fc9bc9acda2a5700de440e10
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+        - Name: AliasNode
+          Id: g=4b65c67d374b1effcd3d1ba82aa2325b
+          Type: BaseDataVariableType
+          DataType: NodeId
+          ValueRank: ScalarOrOneDimension
+          Children:
+          - Name: DynamicLink
+            Id: g=46e58b43a4ca9881a06cb2f432b8ec54
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../FTRemoteAccessWidgetDataObject@NodeId"
+      - Name: RequestAssistancePanel
+        Id: g=6a34e4e67eab72c7004c5ac02c81a2ad
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=27f204df088a838a577b1155c2c93595
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"AssistancePanelTitle"}
+        - Name: Panel
+          Id: g=d85766d68ee609370fe4c40fa0386631
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Smarthick_326049/UI/Widget/FTRemoteAccessWidget/FTRemoteAccessWidgetComponents/RequestAssistancePanel"
+          Children:
+          - Name: Kind
+            Id: g=ed8608d1c0773f913533637e286d2027
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+        - Name: AliasNode
+          Id: g=54023d1b2df7053cc1b00bcddf848637
+          Type: BaseDataVariableType
+          DataType: NodeId
+          ValueRank: ScalarOrOneDimension
+          Children:
+          - Name: DynamicLink
+            Id: g=33cccde01a27ae5c273363b114587998
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../FTRemoteAccessWidgetDataObject@NodeId"
+    - Name: CurrentPanel
+      Id: g=cc4bbdbe0314114b1d4a2d9be91b203e
+      Type: NodePointer
+      DataType: NodeId
+      AccessLevel: Read
+      Children:
+      - Name: Kind
+        Id: g=6f5ffda26ec04c44633edf5ebebc4aaa
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+    - Name: HorizontalAlignment
+      Id: g=e703b2142e1e8a0215e524efeced611c
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=6436ff6d0745f6069a7c516504ce4e97
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: CurrentTabIndex
+      Id: g=f1f729912b064ee1e901c221e552dc01
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Class: Reference
+      Target: ns=9;i=1181
+      Direction: Forward
+    - Class: Reference
+      Target: ns=9;i=1183
+      Direction: Forward
+    - Name: Visible
+      Id: g=62a7d58d5919fc8474f1684a5a9cb80a
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+  - Name: FTRemoteAccessWidgetDataObject
+    Id: g=e42f110c9cefdbec93e0ffd166274b65
+    Type: FTRemoteAccessWidgetDataObject
+    Children:
+    - Name: IncomingConnectionRequest
+      Id: g=7bd7714ad48983177076c014e15e2175
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Username
+      Id: g=61b94ebc66121c1eeb041cada269e372
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: IpAddress
+      Id: g=d47dd06283c3db847441a322f1fb2973
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: SupervisorId
+      Id: g=d013c7b3bcc779f12eb057f5c9ed5db2
+      Type: BaseDataVariableType
+      DataType: ByteString
+    - Name: FTRemoteAccessNode
+      Id: g=daedc8faa47bea592d9df65dc238df4b
+      Type: Alias
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=5d1b455456f0837aa4909d902af18c94
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/FTRemoteAccess"
+      - Name: DynamicLink
+        Id: g=55f34436aa5a09ac83a65d449432bab6
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../FTRemoteAccessNode@NodeId"
+        Children:
+        - Name: Mode
+          Id: g=56d3b1792472d7b02fb4e219d15f57d8
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+  - Name: IncomingConnectionReceiverLogic
+    Id: g=8e8948743dfcad8fe8d35bc78f7f03ca
+    Type: NetLogic
+  - Name: FTRemoteAccessNode
+    Id: g=bf44d581cbd42647ca342aba2b87deb4
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=5800512ec3cf86a6b697c96aa175b15a
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/FTRemoteAccess"
+  - Name: FTRemoteAccessWidgetSetupLogic
+    Id: g=dc496eca142c983e6ee5b5bc63d9970a
+    Type: NetLogic
+    Children:
+    - Name: BehaviourStartPriority
+      Id: g=822b5ebcc6f62ec40fafe41d66f76a8b
+      Type: BehaviourStartPriorityVariableType
+      DataType: Byte
+      Value: 180
+    - Class: Method
+      Name: SetupFTRemoteAccessNode
+      Id: g=f944269d8827b557c8c58f244a15c7a2
+  - Name: GridLayout
+    Id: g=cae8a48693906a500e9a2701fb70765e
+    Type: GridLayout
+    Children:
+    - Name: Width
+      Id: g=4fe5f691a0a47b6c502d9e8307ea0c24
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Height
+      Id: g=02345e9a9ccf21e68668caebdbd8d6ab
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Rows
+      Id: g=d27155fa5b409264fa3cae9fb89f3357
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["2fr","1fr"]
+    - Name: Columns
+      Id: g=1faa31e422c8743c18a200a88548a279
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["1fr"]
+    - Name: HorizontalAlignment
+      Id: g=fc6eb3e42568e3fa27a8cae9f7c2bb21
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=90e7e26e2708314051ffbb6e119d58f8
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: PanelLoader1
+      Id: g=506525b8a6a761d8e3361df1f6102755
+      Type: PanelLoader
+      Children:
+      - Name: Panel
+        Id: g=79b8cae8c596f2df89bf1f0500f53ba4
+        Type: NodePointer
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Widget/FTRemoteAccessWidget/FTRemoteAccessWidgetComponents/ConnectionPanel"
+        Children:
+        - Name: Kind
+          Id: g=84cd27094ec1649f844392869856b97a
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: CurrentPanel
+        Id: g=889d2419e74765e1c7327471d6bcae4b
+        Type: NodePointer
+        DataType: NodeId
+        AccessLevel: Read
+        Children:
+        - Name: Kind
+          Id: g=307295313c32f5da3870e4c6b6ef0e93
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+      - Class: Reference
+        Target: ns=9;i=478
+        Direction: Forward
+      - Name: Width
+        Id: g=abef634efefad53441a74a717b3f9394
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 300.0
+      - Name: Height
+        Id: g=397741a2856dc9bb7cecbbaa779fed79
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 300.0
+      - Name: HorizontalAlignment
+        Id: g=dea0356273dbbf3d7da6f708d04accd4
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: VerticalAlignment
+        Id: g=27b055f07551f1c5ea0507d98b0a2350
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: PanelAliasNode
+        Id: g=28c1867db49a3e2e617da4c495ad8311
+        Type: BaseDataVariableType
+        DataType: NodeId
+        ValueRank: ScalarOrOneDimension
+        Children:
+        - Name: DynamicLink
+          Id: g=baf325a033b5bd226bbde54249359e6d
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../../../FTRemoteAccessWidgetDataObject@NodeId"
+      - Name: ns=9;GridLayoutProperties
+        Id: g=b2a7f0c58065a03c637c0a22b4a0a46b
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=3737adfc6af713c565fd16abe25ec9ef
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+        - Name: RowStart
+          Id: g=81b931e928decb81def6731cafe5bf22
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+    - Name: PanelLoader2
+      Id: g=01e2372cdae09cdd4a23f12f096c7de9
+      Type: PanelLoader
+      Children:
+      - Name: Panel
+        Id: g=c852162584e0bcaeabbd18064a27fd58
+        Type: NodePointer
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Widget/FTRemoteAccessWidget/FTRemoteAccessWidgetComponents/RequestAssistancePanel"
+        Children:
+        - Name: Kind
+          Id: g=0f82c3060cce2ed990144915f918b95d
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: CurrentPanel
+        Id: g=b327896b18d6e9d17d33e1212f7aa84b
+        Type: NodePointer
+        DataType: NodeId
+        AccessLevel: Read
+        Children:
+        - Name: Kind
+          Id: g=817f28b1ba07600484eac8634248e947
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+      - Class: Reference
+        Target: ns=9;i=478
+        Direction: Forward
+      - Name: Width
+        Id: g=3d09c5efa920c401d247d7b51b62e167
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 300.0
+      - Name: Height
+        Id: g=008bb44f1e81b2c299e72d609773d736
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 300.0
+      - Name: HorizontalAlignment
+        Id: g=06a4fdb49d4e3118b13099d76005e76c
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: VerticalAlignment
+        Id: g=6a3296a3379df864603b47b281212031
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: PanelAliasNode
+        Id: g=380e6c1960e8a66c9fc36fb5569970d5
+        Type: BaseDataVariableType
+        DataType: NodeId
+        ValueRank: ScalarOrOneDimension
+        Children:
+        - Name: DynamicLink
+          Id: g=62c5848b262f5e51e4ef187b9e4a920d
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../../../FTRemoteAccessWidgetDataObject@NodeId"
+      - Name: ns=9;GridLayoutProperties
+        Id: g=c8d766c722cb2c943bad634311fce98e
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=303879027c77e3acf2bc8f5df4ab4463
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+        - Name: RowStart
+          Id: g=01df683ab34a950b2abca4d609f58ecb
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+- File: FTRemoteAccessWidgetComponents/FTRemoteAccessWidgetComponents.yaml
+- Name: ns=21;LibraryReference
+  Id: g=33a896c6bd98a42f811986ba1943c7cc
+  Type: ObjectLibraryReference
+  DataType: ObjectLibraryReferenceDataType
+  Value: 
+   {
+    "TypeId": {
+     "Id": 72,
+     "Namespace": 21
+    },
+    "Body": {
+     "libraryGuid": "de905a58759b4ff38bbb66c9d44c67ad",
+     "objectGuid": "9336aa1949f8d1073f38a2e2eefb3322",
+     "objectVersion": 1,
+     "highestIgnoredVersion": 0
+    }
+   }

@@ -1,0 +1,261 @@
+Name: Reports
+Id: g=92d1fa28b49e94dd8abaa5965041f201
+Type: ReportsCategoryFolder
+Children:
+- Name: StyleSheet
+  Id: g=a1b7ea23bc4fee0733cfa2be2b8d5022
+  Type: ReportStyleSheet
+  Children:
+  - Name: ButtonStyles
+    Id: g=b5fe4466703e18b419c13d79dc7d8c68
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=d320a2820b381f3e8116ffdf3fcd16f8
+      Type: ButtonStyle
+    - Name: Accent
+      Id: g=d09e1694e4af88e3fdee862f2e06a4c7
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=6ad8a4c03735a91ffc1c98311c229d6d
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#0fafff"
+      - Name: TextColor
+        Id: g=2d8d53c7f2a770fb92bfe900d0c32644
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=8218b756e7332f4e5d66977378819575
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#075982"
+    - Name: BorderedRectangular
+      Id: g=b0d2299ec4aabf793d8b677e51e48b13
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=98d3caa60ecad5d899877a1d254bb7d6
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#0fafff"
+      - Name: TextColor
+        Id: g=b338f255ea0ed10e1e1867ba1813d972
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=de3ed06b94eefd1ac0cce53bb04da570
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#e4e4e4"
+      - Name: BorderWidth
+        Id: g=ad1473b88c301f585a895cadce11b959
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 5.0
+    - Name: BorderedCircular
+      Id: g=67d22d1e0fe3dbad864dc25eb8458f12
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=0be13726b7441c5221e3f35e0f7de26e
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#0fafff"
+      - Name: TextColor
+        Id: g=b2a0fba72449527d900255a5d02db672
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=b355676822685e0014d16d114698f420
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#e4e4e4"
+      - Name: BorderWidth
+        Id: g=ddf19969c8518417928ca9a2ddc397c2
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 5.0
+      - Name: Radius
+        Id: g=fbf3160a46d46b5fa01b8057edbec70f
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: -1.0
+    - Name: Emergency
+      Id: g=d6a123ae019a9205d2d07e0f64b6e0fc
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=1dbda5868181cd9e22790f8727e96086
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#eb001b"
+      - Name: TextColor
+        Id: g=140dcdc5eaa8e495dfd8f9866d34c4b9
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=e8d2ceee88fd6a3bfabe864d65fe1023
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#f8e71c"
+      - Name: BorderWidth
+        Id: g=9cb02aabed304b133d16371f34a2e07b
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 5.0
+      - Name: Radius
+        Id: g=0a16b02c8a6bd5bf548994747cc554f0
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: -1.0
+    - Name: Transparent
+      Id: g=f1864b523f7ed3fe121a5e458baaa61b
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=5293a92d3e7aab16f9f424ce81c29986
+        Type: BaseDataVariableType
+        DataType: Color
+      - Name: BorderColor
+        Id: g=9b015b71ae1b1bf0e449e05c0c938d2c
+        Type: BaseDataVariableType
+        DataType: Color
+      - Name: BorderWidth
+        Id: g=ca4094e79e1be18e3c0b58add78d57d0
+        Type: BaseDataVariableType
+        DataType: Size
+  - Name: InputBoxStyles
+    Id: g=d51711fd359151410612b2cf88411261
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=431d12361bfa7bebfcb63c7536b722af
+      Type: InputBoxStyle
+  - Name: SwitchStyles
+    Id: g=140304ae199e7cc50910ba7de1c0a108
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=9fe426dcd43b4e6a9a598af7aa73e998
+      Type: SwitchStyle
+  - Name: GaugeStyles
+    Id: g=37fe4cd7fce6d8bb43a5408a03ebb9c3
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=bff7435bc0fd1b9803b5a0cd26cbd7da
+      Type: GaugeStyle
+  - Name: NavigationPanelStyles
+    Id: g=590804a66701d020804b5648d56212d7
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=0217790c20ef6c429d8cf56e0633947d
+      Type: NavigationPanelStyle
+  - Name: ChartStyles
+    Id: g=03b694c58e013a0a95783b5a901b5d7f
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=2364c3c4980740b72e17f0eff4cfbbee
+      Type: ChartStyle
+  - Name: DataListStyles
+    Id: g=fcaab4eb016d2f6bd201e6c49f2a3b2b
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=2959019cb358ba814239bed1ca91335f
+      Type: DataListStyle
+      Children:
+      - Name: BackgroundColor
+        Id: g=3187c2220c4d35404f6131e62cfee65e
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#f9f9f9"
+      - Name: HeaderTextColor
+        Id: g=14c822fadf51d3f5a7bd3cc0846811d2
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#3b3b3b"
+  - Name: ToolTipStyles
+    Id: g=5d6ce339cc1cc37e1f75c3ff655b8a07
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=47a9da5dc49a5e6f82400073b32105ac
+      Type: ToolTipStyle
+  - Name: ScrollBarStyles
+    Id: g=7ed2fbbf9908de5e3d4f2273994fa03a
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=5d033c2e33ebd32ad098606c1b721fad
+      Type: ScrollBarStyle
+  - Name: AccordionStyles
+    Id: g=885fe8adb04123f5f6023da674b2d263
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=2f31f688db9352781a85b50a54e48250
+      Type: AccordionStyle
+  - Name: PieChartStyles
+    Id: g=f5078302a115501d0127446a8df69b42
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=e14f26eed03a6eb60f50a492324dfa28
+      Type: PieChartStyle
+  - Name: HistogramChartStyles
+    Id: g=62190ca4f648f29ac7fa46371e050c68
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=6cf19d20d315d1e7eee69c10d73d51c5
+      Type: HistogramChartStyle
+  - Name: LabelStyles
+    Id: g=1445aa54e78fc1083a9ed5325e2b052f
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=976af169f3901bb566148089d1c9ed61
+      Type: LabelStyle
+  - Name: RadioButtonStyles
+    Id: g=75d13c38127f99d9f1c836a1df17f26b
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=29ac95e488c6dc1f27bf9df6a14b494d
+      Type: RadioButtonStyle
+  - Name: CheckBoxStyles
+    Id: g=718ed150a683f67e56fa99d8c2de9d23
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=fc4f83d5aaa51b6572ec6c0af22a9572
+      Type: CheckBoxStyle
+  - Name: RectangleStyles
+    Id: g=8362b59068d5ed085a51a1528e4a7b0e
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=8cebfd3a34b521f114bbbe093c4ffcb6
+      Type: RectangleStyle
+      Children:
+      - Name: BorderThickness
+        Id: g=456c7dc84edbf2a49358ad1592e790c6
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 1.0
+  - Name: ScreenStyles
+    Id: g=4fa00ba7ca066b4c6c849f55d4d4a30f
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=d0d76aff1645f93a1620e8b34df340d2
+      Type: ScreenStyle

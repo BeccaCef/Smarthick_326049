@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   fill="none"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="machine-full_BK.svg"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs8" />
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="3.337544"
+     inkscape:cx="-12.434293"
+     inkscape:cy="77.901595"
+     inkscape:window-width="1920"
+     inkscape:window-height="1129"
+     inkscape:window-x="-8"
+     inkscape:window-y="1072"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4" />
+  <path
+     d="m 109.75291,16 c 2.70127,0 5.08368,1.083303 7.14969,3.249911 2.06521,2.000037 3.0974,4.41667 3.0974,7.249985 v 74.749844 c 0,2.83305 -1.03219,5.33331 -3.0974,7.49991 C 114.83659,110.91626 112.45418,112 109.75291,112 H 18.246852 C 15.546151,112 13.16316,110.91626 11.09788,108.74965 9.0325998,106.58305 8,104.08279 8,101.24974 V 26.499895 C 8,23.66658 9.0325998,21.249948 11.09788,19.24991 13.16316,17.083303 15.546151,16 18.246852,16 H 48.748597 V 26.499895 H 18.246852 V 101.24974 H 109.75291 V 26.499895 H 79.25075 V 16 Z M 63.999676,85.249778 43.744616,64.000124 H 58.995695 V 16 H 69.00447 v 48.000124 h 15.251073 z"
+     fill="#151313"
+     id="path2"
+     style="stroke-width:8.3312" />
+</svg>

@@ -1,0 +1,99 @@
+Name: PLC
+Id: g=03a3fdc8be8517381a74a6d0a53baed4
+Type: ModbusStation
+Children:
+- Name: MaximumJobSizeInBytes
+  Id: g=e103cb7868cb16194c396c21ff3651e1
+  Type: BaseDataVariableType
+  DataType: UInt32
+  Value: 64
+- Name: MaximumGapInBytes
+  Id: g=aef44a0899a28facd34b61e8ebb082fb
+  Type: BaseDataVariableType
+  DataType: UInt32
+  Value: 4
+- Name: UnitIdentifier
+  Id: g=01d75c0375948afe7c59a2423858c97b
+  Type: BaseDataVariableType
+  DataType: Byte
+  Value: 1
+- Name: WriteMultipleCoils
+  Id: g=7c8ca5886b03eb45ca677677544b06e0
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: WriteMultipleRegisters
+  Id: g=fc663ef0b076241166185325b30a8abf
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: IPAddress
+  Id: g=af07a4015996ca213cfc0871fb225eeb
+  Type: BaseDataVariableType
+  DataType: String
+  Children:
+  - Name: DynamicLink
+    Id: g=144d326a34f1a11970007f3c8ece531e
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../HMI_Configuration/PLC_IP"
+    Children:
+    - Name: Mode
+      Id: g=972c077f8c48a8a7ce0a44e263d75ceb
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Port
+  Id: g=c449c0cda28612ad019be2c4a24cedbd
+  Type: BaseDataVariableType
+  DataType: UInt16
+  Value: 502
+- Name: Timeout
+  Id: g=cb61e39a22d5744dd8b7ab4ec7904f93
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:00:05.0000000"
+- Name: OperationCode
+  Id: g=5adee670cba3788764abdac0e2f2b2fd
+  Type: BaseDataVariableType
+  DataType: CommunicationOperationCode
+  AccessLevel: Read
+- Class: Reference
+  Target: ns=5;i=29
+  Direction: Forward
+- Class: Reference
+  Target: ns=5;i=30
+  Direction: Forward
+- Class: Reference
+  Target: ns=5;i=67
+  Direction: Forward
+- Class: Reference
+  Target: ns=5;i=31
+  Direction: Forward
+- Class: Reference
+  Target: ns=5;i=94
+  Direction: Forward
+- Class: Reference
+  Target: ns=5;i=96
+  Direction: Forward
+- File: Tags/Tags.yaml
+- Name: Types
+  Id: g=42732a4d9329842da81e77f32e1eb4a1
+  Type: FolderType
+  Children:
+  - File: DataTypes/DataTypes.yaml
+  - File: VariableTypes/VariableTypes.yaml
+- Name: SwapWords
+  Id: g=f7564845cb60067bec4c819c717f640d
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: SwapBytes
+  Id: g=9bb724f7c72e9e63810730a476f64e6e
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: TagOptimization
+  Id: g=31325132038aee2e750b56147b5c3381
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true

@@ -1,0 +1,742 @@
+Name: DataStores
+Id: g=ff1cf4b0ff6e908cdb6571c577b65278
+Type: DataStoresCategoryFolder
+Children:
+- Name: Service
+  Id: g=70aa54769200aee494d3d7cbd0f5f3db
+  Type: SQLiteStore
+  Children:
+  - Name: Tables
+    Id: g=f501fc1641782e84399d0dba00117b3e
+    Type: BaseObjectType
+    Children:
+    - Name: ServiceTrend
+      Id: g=65748bda2479aac1712a8f4d607e2d19
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=15;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=20
+        Direction: Forward
+      - Name: Columns
+        Id: g=bd1808fe86903131469ae6a9291b4915
+        Type: BaseObjectType
+        Children:
+        - Name: Timestamp
+          Id: g=2f19099fee00a193245bd39b037251b3
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: LocalTimestamp
+          Id: g=b9effb26aa51505e2486b505e82d8333
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: TrendInt
+          Id: g=7e808a80bedb9f1449be5bc9d0d0831a
+          Type: StoreColumn
+          DataType: Int16
+        - Name: TrendDInt
+          Id: g=24e8d623f4d4290f161df276328f8c96
+          Type: StoreColumn
+          DataType: Int32
+        - Name: TrendFloat
+          Id: g=6fc41432d4eddb5b4c9b7ee26da58bbf
+          Type: StoreColumn
+          DataType: Float
+        - Name: TrendBoolMW
+          Id: g=36b6d955acd04da57c569ed4fdaf862d
+          Type: StoreColumn
+          DataType: Boolean
+        - Name: TrendBoolM
+          Id: g=d3493d46f586790b8ff9146da4b9cf3b
+          Type: StoreColumn
+          DataType: Boolean
+      - Name: RecordLimit
+        Id: g=4ac611fd3af81982d7c7e7ac952a55f0
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Value: 1000
+  - Class: Reference
+    Target: ns=33;i=30
+    Direction: Forward
+  - Class: Reference
+    Target: ns=33;i=33
+    Direction: Forward
+  - Name: MaxColumnNameLength
+    Id: g=a9c8f4b9e40ad17df0358fa48036192a
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Id: g=88df09e25d544797d3792d1c9a9e1c6e
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Id: g=0ab45324fa85ca95ef83032905ef2004
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Id: g=c243d5cd900119b116cb676b2e67815b
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=15;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=59
+    Direction: Forward
+  - Name: Filename
+    Id: g=ac1dc22dbadd2221762098465aac1d7f
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "DB_Service"
+  - Class: Reference
+    Target: ns=15;i=67
+    Direction: Forward
+- Name: Historical
+  Id: g=60904c4db488e0ac4f960d07f2c5aa48
+  Type: SQLiteStore
+  Children:
+  - Name: Tables
+    Id: g=43e73aefba78927b85d4a72e4ddc3d91
+    Type: BaseObjectType
+    Children:
+    - Name: AlarmsEventLogger
+      Id: g=c4eafa824223df898be1d618e25a87bc
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=15;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=20
+        Direction: Forward
+      - Name: Columns
+        Id: g=9881aefbe1ec15410aed10b057cde864
+        Type: BaseObjectType
+        Children:
+        - Name: LocalTime
+          Id: g=537a953d17541c461f0aabbf3cb782f8
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: Code
+          Id: g=d839c1059924f7167c519c2a590a4087
+          Type: StoreColumn
+          DataType: String
+        - Name: ActiveState_Id
+          Id: g=9c1aa4926e6d05bb65c4684d80d44be5
+          Type: StoreColumn
+          DataType: Boolean
+        - Name: AckedState_Id
+          Id: g=26e61eba5641d6a106a5bf56d3de5ea6
+          Type: StoreColumn
+          DataType: Boolean
+        - Name: 'Message_it-IT'
+          Id: g=98206a1d1ed076ca97620f6d13f4939f
+          Type: StoreColumn
+          DataType: String
+        - Name: 'Message_en-US'
+          Id: g=3a6bca1d4524b4179e54c8bae4ba9dda
+          Type: StoreColumn
+          DataType: String
+        - Name: Severity
+          Id: g=5d8e00f7bd3e1da9dfcc6aafba8e83b2
+          Type: StoreColumn
+          DataType: UInt16
+        - Name: SourceName
+          Id: g=118fe78df171bb4ee5a7db33b4a4e19b
+          Type: StoreColumn
+          DataType: String
+      - Name: RecordLimit
+        Id: g=34de3f26953e0b73dea3637895907753
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Value: 5000
+    - Name: AuditTrail_Users
+      Id: g=c95f6cacb8abfd4eada1375cc54d360a
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=15;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=20
+        Direction: Forward
+      - Name: Columns
+        Id: g=020481cb7d1ef27b6a65b1d04acb0208
+        Type: BaseObjectType
+        Children:
+        - Name: LocalTime
+          Id: g=f5c285e2009e21a41c9cecd64aaed067
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: SourceName
+          Id: g=a85831087baad65c994d83ca845a6b46
+          Type: StoreColumn
+          DataType: String
+        - Name: Time
+          Id: g=b6403d48a417e944ebcb682477d9e60c
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: 'ClientUserId_it-IT'
+          Id: g=5a3e0fc69f18520667e4d162013109a3
+          Type: StoreColumn
+          DataType: String
+        - Name: 'ClientUserId_en-US'
+          Id: g=210d76518c2f4565e73acc6d52834017
+          Type: StoreColumn
+          DataType: String
+        - Name: Status
+          Id: g=a624b01b188ee184eeefb188af8fa8ed
+          Type: StoreColumn
+          DataType: Boolean
+      - Name: RecordLimit
+        Id: g=17b06756b18cbfff8eee88d7a1299146
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Value: 2000
+    - Name: AuditTrail_Production
+      Id: g=1bb271f33f1f16e902731c3bfd746c79
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=15;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=20
+        Direction: Forward
+      - Name: Columns
+        Id: g=780ce610cc78d160963ad4623de61593
+        Type: BaseObjectType
+        Children:
+        - Name: LocalTime
+          Id: g=589a32f3e5ed5dcd2dcaaa2a66a6e2f0
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: Time
+          Id: g=b40267ac8991e4fc733ac531ae8ebf2b
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: 'ClientUserId_it-IT'
+          Id: g=02c406262a66f643b32ce2a8bee9e1e2
+          Type: StoreColumn
+          DataType: String
+        - Name: 'ClientUserId_en-US'
+          Id: g=c085e1c3ccf44bc0247494ed5f392cdb
+          Type: StoreColumn
+          DataType: String
+        - Name: 'ValueChange_it-IT'
+          Id: g=396f3ecdcc1537f3aa19d90eb73b7386
+          Type: StoreColumn
+          DataType: String
+        - Name: 'ValueChange_en-US'
+          Id: g=e8048e4894ef32169be2fef7edf3aa42
+          Type: StoreColumn
+          DataType: String
+        - Name: SourceNode
+          Id: g=f8c502882dec719044d93ebb49911de1
+          Type: StoreColumn
+          DataType: String
+      - Name: RecordLimit
+        Id: g=73f2e317b01ae992600eef11ae6faa54
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Value: 2000
+  - Class: Reference
+    Target: ns=33;i=30
+    Direction: Forward
+  - Class: Reference
+    Target: ns=33;i=33
+    Direction: Forward
+  - Name: MaxColumnNameLength
+    Id: g=adb8a7cebb81ae09a7e4b651e3b11f23
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Id: g=10fd3f12cdc1cd3df899ab2f0d0b6860
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Id: g=80c7bfe6043cf828f291a28270e0427f
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Id: g=0c38a04eef16b787fdb3b3cc3fb39092
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=15;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=59
+    Direction: Forward
+  - Name: Filename
+    Id: g=d3ee6f3aefcfd897fa5813fe3555ccb4
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "DB_Historical"
+  - Class: Reference
+    Target: ns=15;i=67
+    Direction: Forward
+- Name: Recipes
+  Id: g=737771e386b5b78ef6c67a8f2061eac9
+  Type: SQLiteStore
+  Children:
+  - Name: Tables
+    Id: g=a5670d3d8c1a14d226abaa0ee7c8e461
+    Type: BaseObjectType
+    Children:
+    - Name: RecipeSchema
+      Id: g=17155e64876e813f592398e3c65d2f51
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=15;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=15;i=20
+        Direction: Forward
+      - Name: Columns
+        Id: g=fd8730c237afd43d7872a6410f5289ad
+        Type: BaseObjectType
+        Children:
+        - Name: Name
+          Id: g=ce27d4cbfe1dd5b54edcac6690d89100
+          Type: StoreColumn
+          DataType: String
+        - Name: /A401_PosTargetBw_Setup
+          Id: g=0b3d379899f937a2242d887c90e27fd7
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /A401_PosTargetFw_Setup
+          Id: g=d6a6204925344b34f3407b6c81535be8
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /AxisX_Speed_Setup
+          Id: g=67d9ca504f6e4ad156bc775071a9555a
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_allarg_x_attivo
+          Id: g=6084df45801cf0ff2e0d9a00e5b8ac66
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_allarg_x_passivo
+          Id: g=8e5f5dcf5b6f108eb3ad262e5cf21509
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_allarg_y_attivo
+          Id: g=143c91603926ee44589353d367a920b5
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_allarg_y_passivo
+          Id: g=04a426ea9f2ec4a300fc90b6ea7035d6
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_1
+          Id: g=629076d8efc44a7a3ce2a64b677572c9
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_2
+          Id: g=5f7969a852ec6bc8b06aecd46ae8baca
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_3
+          Id: g=344e0271a5ee16c756eb56bc74eb6bd1
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_4
+          Id: g=d6f50b1bc67548d9b5a5739b99a33a34
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_5
+          Id: g=1b755a21e8b7b994ddca089e022d6498
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_6
+          Id: g=99845f3fa6d4f6092050b6a5ea735b70
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_7
+          Id: g=55be9685edcebabc53aa4c7c7168e0a4
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_8
+          Id: g=f7e1bdbb9cafe4365b5be9e350565665
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_9
+          Id: g=0ab4c8088ef7c2c8931e367eb4d63abc
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_10
+          Id: g=1b8d25ca1729676cf3d6dcc13ad353ea
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_11
+          Id: g=35331452125dec937277862d88c1d31c
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_12
+          Id: g=5a07d290b2793f8c82f83c2150a44519
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_13
+          Id: g=7dcde0df7422aa294fc5fb19522665f8
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_14
+          Id: g=21929a020272126fa1ccf0bc0d8fe4e6
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_15
+          Id: g=808c896d761e4fd5c1d3b1d5fff4efb2
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistola_16
+          Id: g=ef3328fdaa599112a4b7d49d338090a1
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_selezione_pistole_WashMode
+          Id: g=e8205a8ebfa9217a0b7c5115c7d6bc4c
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_anticipo_ev_back
+          Id: g=c10c3b701dee72063888888d262b1703
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_anticipo_ev_forward
+          Id: g=9cf62dd6352f0bbd6395b0d810feb231
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_1
+          Id: g=4ca30dfc241f0531c99b3ae93bc92435
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_2
+          Id: g=0424fa811b19f96d6d1725263ebfa76e
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_3
+          Id: g=4f01898c7b21edb32b1073c697d433f5
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_4
+          Id: g=7cc4278ae330313dfae1f80248d2c358
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_5
+          Id: g=8bbf1919dbb313c7cf7d6032d04fb909
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_6
+          Id: g=1a221d6cc628fc4d9d899ce8d9c95ff7
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_7
+          Id: g=78b8f27cd88eab80a037a685e25edbf1
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_8
+          Id: g=46708171466f6fe2fff981794e4f6295
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_9
+          Id: g=09e81f68b25203285b63b47927c95f67
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_10
+          Id: g=9a8d7fe836b24bd260773501bad99403
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_11
+          Id: g=6f091a7aeba9b6fe08a382d08431acd7
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_12
+          Id: g=9ec124686c8df8853076156da3fce6fc
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_13
+          Id: g=183250bee1becf1f9bf6a5049225dd20
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_14
+          Id: g=6eeaf51d46036f214160b1d769735eab
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_15
+          Id: g=7781229490a21bd17337e0a9eacb66bf
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_x_pistola_16
+          Id: g=a7b9afa84daa4f151e9b5c2a738e42cb
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_1
+          Id: g=212d3015267bc78be65d4c82b04d0911
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_2
+          Id: g=98719b4061c44529060764e9e2fda404
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_3
+          Id: g=f5ac7e5935f8a69b9e56f30975dc5fb1
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_4
+          Id: g=6cbe69d039f755d95e432f11567fcc09
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_5
+          Id: g=af58e47b238e2346c58251f591cd11b8
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_6
+          Id: g=1a4720c57182d59b4ab183096f44a8d8
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_7
+          Id: g=75a3325dc81c39918b7ad865cb2d2496
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_8
+          Id: g=3a3b9fec5e1fe01382c8974a6bb17c3b
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_9
+          Id: g=9e553e72b8fa041c8b67d67ddc7b3c25
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_10
+          Id: g=a8e77b4fda3eee113b7de18b05a0a1e7
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_11
+          Id: g=c518be004ee0e00b92f864010189a823
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_12
+          Id: g=ee2fe76f5ecb02f5609cd40a9f224f5c
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_13
+          Id: g=953261844d35508d12f1a9a3c2473d6d
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_14
+          Id: g=d1c60dc8e3cd9680dd1470e82b6e9982
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_15
+          Id: g=73c045cdfdd4a6bf21a53fca375f3db8
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Fam_y_pistola_16
+          Id: g=4a353dc344ac5641d7d8f368e2f035ce
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Posizione_impostata_assez_in
+          Id: g=52493b61a406798fbae4bddc8e7b893c
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Posizione_impostata_assez_out
+          Id: g=cc4c448ae5712a538ac16f3cee7e7a21
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Quota_pist_in_lavaggio_lato_oper
+          Id: g=1de91edbfc39e7929bd446a5661f274a
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Quota_pist_in_lavaggio_lato_torr
+          Id: g=d552d03d3a0e10cb80a275669dac90c2
+          Type: StoreColumn
+          DataType: Int16
+        - Name: /Recipe_Tag
+          Id: g=844ccb36395189c5a61a5d886854c899
+          Type: StoreColumn
+          DataType: Int32
+        - Name: /IsFactory
+          Id: g=6f0ebe894d014d2b5aae7de2aa83c638
+          Type: StoreColumn
+          DataType: Boolean
+        - Name: /Favorite
+          Id: g=9ddd0ac2b628a66f9f7ecf45859ce6b5
+          Type: StoreColumn
+          DataType: Boolean
+        - Name: /LastModifyDate
+          Id: g=408ee2ec5d8a59b39432cdbbcaf95cfd
+          Type: StoreColumn
+          DataType: String
+        - Name: /CreationDate
+          Id: g=02b761813d7ab3752dc082731bf695bf
+          Type: StoreColumn
+          DataType: String
+  - Class: Reference
+    Target: ns=33;i=30
+    Direction: Forward
+  - Class: Reference
+    Target: ns=33;i=33
+    Direction: Forward
+  - Name: MaxColumnNameLength
+    Id: g=5bb9dfd7f80d687ea3e4be968d9fee14
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Id: g=af73c86fab5e090c7e97fba33e76973d
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Id: g=eef95d3ea0b6e71f3701e7ba974069a9
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Id: g=d1ffc7470fd77d1389bee7851f213efe
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=15;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=15;i=59
+    Direction: Forward
+  - Name: Filename
+    Id: g=ea31487143b8c012b5f642cdc4c0f288
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "DB_Recipes"
+  - Class: Reference
+    Target: ns=15;i=67
+    Direction: Forward

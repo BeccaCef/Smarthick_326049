@@ -1,0 +1,186 @@
+Name: AlarmTypes
+Id: g=9aed2b2eafb6744e8a91441e0b622da8
+Type: FolderType
+Children:
+- Name: AlarmType_Cefla_DigitalAlarm
+  Id: g=602fe0950b74f25f8dae0c983f465b5b
+  Supertype: OffNormalAlarmType
+  DisplayName: {"LocaleId":"","Text":"Cefla_DigitalAlarm"}
+  Children:
+  - Name: NormalState
+    Id: g=5b8b4898a56fe2fe0cd9200cd63c4b85
+    Type: PropertyType
+    DataType: NodeId
+  - Name: EnabledState
+    Id: g=507fab2a6ef455b1d02f897349f68fb4
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: Id
+      Id: g=f9a87170685ea006b72b8dac668b43db
+      Type: PropertyType
+      DataType: Boolean
+    - Name: ActiveState
+      Id: g=88b4e9ba9effdc7646762de08f48f35b
+      Type: TwoStateVariableType
+      DataType: LocalizedText
+      ReferenceType: HasTrueSubState
+      Children:
+      - Name: Id
+        Id: g=24facf9cce60d99309c2926f42af5c07
+        Type: PropertyType
+        DataType: Boolean
+    - Class: Reference
+      Type: HasTrueSubState
+      Target: ns=0;i=9093
+    - Class: Reference
+      Type: HasTrueSubState
+      Target: ns=0;i=9093
+  - Name: ActiveState
+    Id: g=fe1603448303c9ade5c3ebe519a4deaa
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: Id
+      Id: g=eaf0e0c4c61bafd1595876eefe5ff285
+      Type: PropertyType
+      DataType: Boolean
+  - Name: InputNode
+    Id: g=07d75e4a78e16fc0694f93c0a8c6796a
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SuppressedOrShelved
+    Id: g=8844941ff91b008d11141ee1d4cd6e38
+    Type: PropertyType
+    DataType: Boolean
+  - Name: AckedState
+    Id: g=ffb1b4add57146c0f079e68f69a6592e
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: Id
+      Id: g=2f1eac63ed8b3fff41c58b334841fc38
+      Type: PropertyType
+      DataType: Boolean
+  - Class: Reference
+    Target: ns=0;i=9111
+    Direction: Forward
+  - Name: ConditionClassId
+    Id: g=62eecd5226eba65c969545898b4c519c
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ConditionClassName
+    Id: g=5034ad4eb3445eb5a613d7a7013ca9a8
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: ConditionName
+    Id: g=fad52b7ba4d7814667ae09803519e70a
+    Type: PropertyType
+    DataType: String
+  - Name: BranchId
+    Id: g=1253294576ceed284d67544bd042bfda
+    Type: PropertyType
+    DataType: NodeId
+  - Name: Retain
+    Id: g=a2e97a977c2a03653355620fedb48e62
+    Type: PropertyType
+    DataType: Boolean
+  - Name: Quality
+    Id: g=3c092177e6d6d12d87f0d710e4b1766e
+    Type: ConditionVariableType
+    DataType: StatusCode
+    Children:
+    - Name: SourceTimestamp
+      Id: g=56721f90a3cd6a5cdde3463b87346c3f
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: LastSeverity
+    Id: g=a961ec6634598a4f26e982dfa5e13e34
+    Type: ConditionVariableType
+    DataType: UInt16
+    Children:
+    - Name: SourceTimestamp
+      Id: g=c3d5f89307423535fee7d6d737f6d813
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: Comment
+    Id: g=54df9327b5a51bb0d7acb36040ad154f
+    Type: ConditionVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: SourceTimestamp
+      Id: g=f5add09beafff86c7905c561f3dc5f33
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: ClientUserId
+    Id: g=ae53e136844a75b6be2e47730e898f60
+    Type: PropertyType
+    DataType: String
+  - Class: Reference
+    Target: ns=0;i=9028
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9027
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9029
+    Direction: Forward
+  - Name: EventId
+    Id: g=8b0ae4e8f57ec117f99266ea839d48d9
+    Type: PropertyType
+    DataType: ByteString
+  - Name: EventType
+    Id: g=1cbf8d33e7848de1d54be552b504ccfa
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceNode
+    Id: g=3a53127d968f1468a01bd02ae6052863
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceName
+    Id: g=b0ef38d1e636dd0093a89f2df100ed9c
+    Type: PropertyType
+    DataType: String
+  - Name: Time
+    Id: g=31666a6a3c4016c1c6d0d29557fb5ab0
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: ReceiveTime
+    Id: g=cb6f7275e6241ac4b08c1eaceeecf28e
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: Message
+    Id: g=0412dc551b046796e6539ce100fd50d3
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: Severity
+    Id: g=9b000f293df11850e80bd602cde5d03c
+    Type: PropertyType
+    DataType: UInt16
+  - Name: PDF
+    Id: g=8059832f72b750233b014696b8bd5d48
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "ManualeAllarmiMito"
+    Children:
+    - Name: PDFPage
+      Id: g=2c36bf1d26b9d7e0620e236bab353ed0
+      Type: BaseDataVariableType
+      DataType: Int32
+  - Name: Video
+    Id: g=e083b46c8e039541db0ccf756c247b63
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+  - Name: Web
+    Id: g=e617ab8397fb84b4c5706049ac960d96
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+  - Name: Code
+    Id: g=146f39072a4c817242a143527a6fdf78
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+  - Name: StationID
+    Id: g=9d7abaf9bf7a50c4cc7dce150fb71b11
+    Type: BaseDataVariableType
+    DataType: String

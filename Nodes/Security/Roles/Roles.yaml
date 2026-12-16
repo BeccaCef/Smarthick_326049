@@ -1,0 +1,8 @@
+Name: Roles
+Id: g=168315c4ba704e70bb13e35de715eb03
+Type: RolesCategoryFolder
+Children:
+- Name: Administrator
+  Id: g=f8bb317b6fe6d9579bccb6b1f968aa3b
+  Type: ns=1;RoleType
+- File: Roles/Roles.yaml

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   fill="#000000"
+   height="39"
+   width="39"
+   version="1.1"
+   id="Layer_1"
+   viewBox="0 0 16.0875 16.0875"
+   xml:space="preserve"
+   sodipodi:docname="lock-recipe.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+   id="defs1" /><sodipodi:namedview
+   id="namedview1"
+   pagecolor="#ffffff"
+   bordercolor="#000000"
+   borderopacity="0.25"
+   inkscape:showpageshadow="2"
+   inkscape:pageopacity="0.0"
+   inkscape:pagecheckerboard="0"
+   inkscape:deskcolor="#d1d1d1"
+   inkscape:zoom="11.497556"
+   inkscape:cx="1.0002126"
+   inkscape:cy="16.220838"
+   inkscape:window-width="2560"
+   inkscape:window-height="1009"
+   inkscape:window-x="1912"
+   inkscape:window-y="-8"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="XMLID_509_" />
+<g
+   id="XMLID_509_">
+	<path
+   id="XMLID_510_"
+   d="m 3.16875,16.0875 h 9.75 c 0.403845,0 0.73125,-0.327405 0.73125,-0.73125 V 7.06875 C 13.65,6.664905 13.322595,6.3375 12.91875,6.3375 H 12.1875 V 4.14375 C 12.1875,1.8588862 10.328614,0 8.04375,0 5.758886,0 3.9,1.8588862 3.9,4.14375 V 6.3375 H 3.16875 c -0.403845,0 -0.73125,0.327405 -0.73125,0.73125 v 8.2875 c 0,0.403845 0.327405,0.73125 0.73125,0.73125 z M 8.775,11.455568 v 0.975682 c 0,0.403845 -0.327405,0.73125 -0.73125,0.73125 -0.403845,0 -0.73125,-0.327405 -0.73125,-0.73125 V 11.455568 C 7.016685,11.233024 6.825,10.879147 6.825,10.48125 6.825,9.8092313 7.371731,9.2625 8.04375,9.2625 c 0.672019,0 1.21875,0.5467313 1.21875,1.21875 0,0.397898 -0.191685,0.751774 -0.4875,0.974318 z M 5.3625,4.14375 c 0,-1.4784412 1.202809,-2.68125 2.68125,-2.68125 1.478441,0 2.68125,1.2028088 2.68125,2.68125 V 6.3375 H 5.3625 Z"
+   style="fill:#b44efe;fill-opacity:1;stroke-width:0.04875" />
+</g>
+</svg>

@@ -1,0 +1,1212 @@
+Name: NetworkSettingsWidget
+Id: g=386d012b9fcf3887f17c487a1ced33fa
+Type: FolderType
+Children:
+- Name: NetworkSettingsWidget
+  Id: g=93cbf19dd68a72c543a41f03c3c2b7a1
+  Supertype: Screen
+  ReferenceType: HasComponent
+  Children:
+  - Name: HorizontalAlignment
+    Id: g=033ed7125125cfe6acc5adb51e39d029
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=01cb6e4556e398bc0a5919fe9cfcac5a
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: NavigationPanel1
+    Id: g=ae2d2b01b4badc2c74f9856b9d90df39
+    Type: NavigationPanel
+    Children:
+    - Name: Panels
+      Id: g=df41607ac70e237d8d73a8089a5d654d
+      Type: BaseObjectType
+      Children:
+      - Name: LANPanel
+        Id: g=6c4fdda0fee92d06a6851dc911baac60
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=4ee264b29d6eed0870eb372fb4a8f3f6
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"LAN"}
+        - Name: Panel
+          Id: g=a791d94126cc213c7adfdc3b1471d4a9
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Smarthick_326049/UI/Widget/NetworkSettingsWidget/LAN"
+          Children:
+          - Name: Kind
+            Id: g=af96128b09f87c7a01297713863677f7
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: WANPanel
+        Id: g=3e4db236e31ef5482c2ee83aaf271f7f
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=d3298f301afbea23a1d0cc5cd5208a0a
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"WAN"}
+        - Name: Panel
+          Id: g=5952debcb461c37820d9fd2a2c41efc9
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Smarthick_326049/UI/Widget/NetworkSettingsWidget/WAN"
+          Children:
+          - Name: Kind
+            Id: g=ae4539d21ff477866e7d55717ad7080e
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+    - Name: CurrentPanel
+      Id: g=f4f5f6e4240d56b8c0800bd2d36ab20c
+      Type: NodePointer
+      DataType: NodeId
+      AccessLevel: Read
+      Children:
+      - Name: Kind
+        Id: g=2edd0ae55691be6ee04bec8304e316c7
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+    - Name: Width
+      Id: g=e6207d5fb6b07b75ba9f1cf993cb421d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 304.0
+    - Name: Height
+      Id: g=41ed56f0b642ec82b0ac5ddf83abba2a
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+    - Name: HorizontalAlignment
+      Id: g=2478191d1ce93249f7ee4c7e352dfa39
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=cc3c6af5f31e1f3cfd8cc8b186222539
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: TabPosition
+      Id: g=6a43a7af43a1b06ce0dcee2f1954fd78
+      Type: BaseVariableType
+      DataType: NavigationPanelTabPositionEnum
+      ModellingRule: Optional
+    - Name: CurrentTabIndex
+      Id: g=dd2a80dff0b82cb8e0aac67e647ed856
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Class: Reference
+      Target: ns=9;i=1181
+      Direction: Forward
+    - Class: Reference
+      Target: ns=9;i=1183
+      Direction: Forward
+    - Name: Visible
+      Id: g=6468bf5d87ee49192f59e47fc5a6b5fe
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+      Value: true
+    - Name: BottomMargin
+      Id: g=a4becdd967281b2c3c7288d2e40ea781
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 60.0
+  - Name: BottomBar
+    Id: g=50be7fecbffb88956160b29ed2325061
+    Type: RowLayout
+    Children:
+    - Name: TopMargin
+      Id: g=625b38cc0df1306c45ed20ffeebebb14
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 195.0
+    - Name: VerticalAlignment
+      Id: g=7b2fb1080ea60a07ad7c511dcc506ab1
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 1
+    - Name: WarningImage
+      Id: g=2eb918eba636e3af723d1b5da6f44760
+      Type: Image
+      Children:
+      - Name: Path
+        Id: g=f00e3d549d19521b1eec7f7b253dc89b
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/WarningIcon.svg"
+      - Name: Width
+        Id: g=09d0754cc9b108a19bbe08d3c54c12f3
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=5e4269a165e0275c47fe0c8e3263ef2e
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Visible
+        Id: g=eb5fcb84fdf5e71700a0adfbd79bffb1
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: VerticalAlignment
+        Id: g=1c36ff40723de543b4a2cd8a8a59eab5
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+    - Name: MessageLabel
+      Id: g=5c94ddf6f17d5dbdcc90f13215defcd9
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=4e0ee7be4b98fdfbcc871feee7284be8
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":38,"TextId":"RebootToCommitChanges"}
+      - Name: Visible
+        Id: g=9141ea13f8c24278a00239a79e112192
+        Type: BaseDataVariableType
+        DataType: Boolean
+        Value: true
+      - Name: VerticalAlignment
+        Id: g=b023dba1b82936de43816c2b0406783a
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: BottomMargin
+        Id: g=465abc0d3373b982ef4ff3efbaad283e
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+      - Name: Elide
+        Id: g=06582083e43aebf741b259f9ccab5eea
+        Type: BaseDataVariableType
+        DataType: ElideEnum
+        ModellingRule: Optional
+      - Name: WordWrap
+        Id: g=3140cf4b594f4c3d50d90bebed616536
+        Type: BaseDataVariableType
+        DataType: Boolean
+        ModellingRule: Optional
+        Value: true
+      - Name: Style
+        Id: g=563cea43425e1e38a58753bee5c2c9fd
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: ApplyButton
+      Id: g=817735cc93e8736b0b89c1342ec02267
+      Type: Button
+      Children:
+      - Name: Text
+        Id: g=c40502b01e174c9cd53e361d8758af09
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":38,"TextId":"Apply"}
+      - Name: MouseClickEventHandler1
+        Id: g=a29b598b9beeaf22a821ff813e825e8a
+        Type: EventHandler
+        Children:
+        - Name: ListenEventType
+          Id: g=745a2f0ac03560847464e8d76e64b1d6
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+        - Name: MethodsToCall
+          Id: g=49befe79a5e3f690a44d89dd648acee7
+          Type: BaseObjectType
+          Children:
+          - Name: MethodContainer1
+            Id: g=bd94b2eb0a114fd894c9102d54731042
+            Type: BaseObjectType
+            Children:
+            - Name: ns=7;ObjectPointer
+              Id: g=c87441317bf93d935fc0e94ea8c7f48d
+              Type: NodePointer
+              DataType: NodeId
+              Children:
+              - Name: Kind
+                Id: g=a983e63c992b297a38ec816064e0df47
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType"
+              - Name: DynamicLink
+                Id: g=6ae3ac996e5ed24159e8e26960ef148d
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../../NetworkSettingsLogic@NodeId"
+                Children:
+                - Name: Mode
+                  Id: g=8beaf21c4e391a5b4bbf1891eab52e1b
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: ns=7;Method
+              Id: g=c21fd6d9f6e2080d60e7b41ed6a3662c
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "ApplyNetworkConfiguration"
+        - Name: EventArguments
+          Id: g=9d6e8be35159a334ddda54bbbc3218e0
+          Type: MouseClickEvent
+          Children:
+          - Name: EventId
+            Id: g=96d8c836fa1e4b95eaee420c455c6624
+            Type: PropertyType
+            DataType: ByteString
+          - Name: EventType
+            Id: g=529bab33de1ad8054c1597cfdcd12eb4
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceNode
+            Id: g=9e3c755a0dbd7344d0a8f449b6d94101
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceName
+            Id: g=2434fb61779497fa704d25d64f7f761d
+            Type: PropertyType
+            DataType: String
+          - Name: Time
+            Id: g=b931070c94bfcc0d1a53fc973441919c
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: ReceiveTime
+            Id: g=ada71b9737b61068ab50c9b535958f5e
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: Message
+            Id: g=e04001c311654f3ee8bf9065b60ac0f6
+            Type: PropertyType
+            DataType: LocalizedText
+          - Name: Severity
+            Id: g=0bd593d45c72bdddbaa9e31a5d99f01a
+            Type: PropertyType
+            DataType: UInt16
+      - Name: VerticalAlignment
+        Id: g=b7c71bbf445ccd0f846fab7f8ce67749
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=4d989e7e3da9fcc249b7189f30512e48
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "SecondaryAction"
+    - Name: RebootButton
+      Id: g=279b65bfb75ad687916d0ceba8fa7a67
+      Type: Button
+      Children:
+      - Name: Text
+        Id: g=8a50bb5c54fe7bb19dd5645424445bc8
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":38,"TextId":"Reboot"}
+      - Name: MouseClickEventHandler1
+        Id: g=f0a8772ee315e7c81556da0a6211c923
+        Type: EventHandler
+        Children:
+        - Name: ListenEventType
+          Id: g=afbeacdb57bf3fec2e50085658233207
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+        - Name: MethodsToCall
+          Id: g=3d6edf690be8c476e4832c519d94528b
+          Type: BaseObjectType
+          Children:
+          - Name: MethodContainer1
+            Id: g=07f27a96c127df7e54c90b024510b3ab
+            Type: BaseObjectType
+            Children:
+            - Name: ns=7;ObjectPointer
+              Id: g=9009801021cd5d02837e6845e29e96c7
+              Type: NodePointer
+              DataType: NodeId
+              Children:
+              - Name: Kind
+                Id: g=1d06eee86131315ae8706f138756bee1
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType"
+              - Name: DynamicLink
+                Id: g=a3c6a7f09e8a320021760b95a0557992
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../../NetworkSettingsLogic@NodeId"
+                Children:
+                - Name: Mode
+                  Id: g=529848ad2f3b2554104dfbf340203eaa
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: ns=7;Method
+              Id: g=2959dd7d59408168a09e53e9158b2c15
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Reboot"
+        - Name: EventArguments
+          Id: g=4941827fbeedf6bd45f39a88cdb2c910
+          Type: MouseClickEvent
+          Children:
+          - Name: EventId
+            Id: g=efd1e9445bfa57e22fe9845c6637673f
+            Type: PropertyType
+            DataType: ByteString
+          - Name: EventType
+            Id: g=1c4eefd24627c7909a5df234d31c9071
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceNode
+            Id: g=b796922638f5e9eedd292ab74c469b4e
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceName
+            Id: g=e02e06400635998c4bed887fc0bf52f9
+            Type: PropertyType
+            DataType: String
+          - Name: Time
+            Id: g=4573ec75e735e94781535012f14150cd
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: ReceiveTime
+            Id: g=79e59bfab583747caeb999b5b6dcd919
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: Message
+            Id: g=335b6308bc8ece6e04c0f04d61abf5ec
+            Type: PropertyType
+            DataType: LocalizedText
+          - Name: Severity
+            Id: g=9bc4a4e68079b3d95ac703a53467e6fe
+            Type: PropertyType
+            DataType: UInt16
+      - Name: Enabled
+        Id: g=733dc76bf0c7793823346a6491de76f9
+        Type: BaseDataVariableType
+        DataType: Boolean
+        Value: true
+      - Name: VerticalAlignment
+        Id: g=cd614fcce64e22264b456eee080d599a
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=cda34039d88839b7d9b2660665fec8f4
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "PrimaryAction"
+    - Name: LeftMargin
+      Id: g=bfc0e0873ff258f0bc38a3d9f199ee68
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: HorizontalGap
+      Id: g=94485c206ed1f794a294da3ae1ac30ba
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+    - Name: Height
+      Id: g=c1db842e578bd7f25f5550d7a7f513b6
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 60.0
+  - Name: NetworkConfiguratorEditModels
+    Id: g=66e8e54703996045e6a29c18b055b307
+    Type: BaseObjectType
+  - Name: SystemNode
+    Id: g=9b5e21f800d367de6330776a681f773b
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/System/System"
+    Children:
+    - Name: Kind
+      Id: g=aee577f4226c194230bc1fffdd3a56c7
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/System"
+  - Name: NetworkSettingsLogic
+    Id: g=425709c01f6a901cb5e9916469071666
+    Type: NetLogic
+    Children:
+    - Class: Method
+      Name: ApplyNetworkConfiguration
+      Id: g=58062fd5480f56d330e39a2a9a433fe4
+    - Class: Method
+      Name: Reboot
+      Id: g=7d8bb4af7516e87dac36b29d2cc9cc8f
+  - Name: NetworkInterfaceLogic
+    Id: g=e29db096c86afc0eccd4c278c9264a27
+    Type: NetLogic
+  - Name: NetworkConfiguratorEditModelsLogic
+    Id: g=4e7e81ad127c77cbc59d58ed4b652d06
+    Type: NetLogic
+  - Name: NetworkInterfacesEditModelToSystemWriterLogic
+    Id: g=02a4f983a8cc89742595903fbd526dfd
+    Type: NetLogic
+  - Name: NetworkInterfacesEditModelReaderLogic
+    Id: g=7bf13dc0e6b473f8cb4e4c8e8725ba61
+    Type: NetLogic
+  - Name: SystemToNetworkInterfacesEditModelWriterLogic
+    Id: g=6a9334257e77b57cb335e1970005aa52
+    Type: NetLogic
+- Name: ns=21;LibraryReference
+  Id: g=1843e96334429f5b01d7ddf4c3e2573f
+  Type: ObjectLibraryReference
+  DataType: ObjectLibraryReferenceDataType
+  Value: 
+   {
+    "TypeId": {
+     "Id": 72,
+     "Namespace": 21
+    },
+    "Body": {
+     "libraryGuid": "de905a58759b4ff38bbb66c9d44c67ad",
+     "objectGuid": "9d881e13c7494e939dc1b35bd2d1cc88",
+     "objectVersion": 1,
+     "highestIgnoredVersion": 0
+    }
+   }
+- Name: WAN
+  Id: g=d17d8ab3d7f8047c35a02cbe0b7248c6
+  Supertype: ColumnLayout
+  ReferenceType: HasComponent
+  Children:
+  - Name: HorizontalAlignment
+    Id: g=ce346c9d1c369146e7700c0c364efe0a
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=1aa866ffe52054071bde2d47b29ea6f8
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: DHCPClientEnabledCheckbox
+    Id: g=07bad7019c57558fce9ead8329936eeb
+    Type: CheckBox
+    Children:
+    - Name: Checked
+      Id: g=ba679bacd5fa9ed9108f3eb4604d95b6
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Text
+      Id: g=e0d9fb907c05523a659854e352d4d953
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"DHCPClientEnabled"}
+    - Name: TopMargin
+      Id: g=3adc618b98d3f9450d59f026f6a0df3f
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: Style
+      Id: g=a33a7aa29540ced58a164a532dc8616d
+      Type: BaseDataVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "Default"
+    - Name: FontSize
+      Id: g=bc3506879fe2d2a3944f5d32d2bf5a0f
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: -1.0
+      Children:
+      - Name: DynamicLink
+        Id: g=926ffc7652554d453cb2730cc78ae581
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "/Objects/Smarthick_326049/UI/DefaultStyleSheet/L"
+  - Name: IPAddressLabel
+    Id: g=ea33f7956e89c387d436df26d03b5787
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=895331214d8b3015b49acbcdba2927fa
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"IPAddress"}
+    - Name: FontFamily
+      Id: g=8418391355650b9d1c52d02ef936ed26
+      Type: BaseDataVariableType
+      DataType: Font
+      ModellingRule: Optional
+    - Name: TextHorizontalAlignment
+      Id: g=b4d96498a3d37a6669d06d539c21724c
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=300bbdb70131384354aedb365d6a8963
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=f8ea69425c3ce44b752c7ffef2a68722
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+    - Name: Style
+      Id: g=0e4dc41b0719440069efd2bc1d36e2fb
+      Type: BaseDataVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "L_Text"
+  - Name: IPAddressTextBox
+    Id: g=3a06a61ffec15f1226c27f131c227f99
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=171a5c8319db61ad408abd90eeb716a0
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":""}
+    - Name: Enabled
+      Id: g=4d65e544cc6dc8f7d57458a8c3e30553
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+      Value: true
+    - Name: Width
+      Id: g=511d8130ffe6cc5bed6d16d18b29e248
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+  - Name: MaskLabel
+    Id: g=d996523ec668ef0f3b2f48e202f87b35
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=3cd29844c6ba6b6b04a26cf4ada4418a
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"Mask"}
+    - Name: FontFamily
+      Id: g=b8bedeb430790522bf2611802060bb95
+      Type: BaseDataVariableType
+      DataType: Font
+      ModellingRule: Optional
+    - Name: TextHorizontalAlignment
+      Id: g=d05361e481a62c9fb2b805c78d209e68
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=372cd84ca4394fd1688a43a352e97b27
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=64de941157c828ef4a88d66221544e51
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+  - Name: MaskTextBox
+    Id: g=28849bd348eab3c72de1ed9f466bad8c
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=d0db525bec6e37462f914b35587eb806
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":""}
+    - Name: Enabled
+      Id: g=f727db2f33f3daf42dce6b2326f01d08
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+      Value: true
+    - Name: Width
+      Id: g=670358e9e0f73a5d020133e2047058ef
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+  - Name: DefaultGatewayLayout
+    Id: g=09e13268e4380b6e3c9c9dc40e501778
+    Type: ColumnLayout
+    Children:
+    - Name: ContentAlignment
+      Id: g=88d79bfbadcf8f902a8b8fe7dc71feab
+      Type: BaseVariableType
+      DataType: ContentVerticalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: DefaultGatewayLabel
+      Id: g=94f1c4710d80d77f46e9c9a82252e104
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=79891456ddab597e343c6fd532c33b95
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":38,"TextId":"DefaultGateway"}
+      - Name: FontFamily
+        Id: g=a49b608317b077f794dfcc7ae6b79126
+        Type: BaseDataVariableType
+        DataType: Font
+        ModellingRule: Optional
+      - Name: TextHorizontalAlignment
+        Id: g=e2e8aa016490b2d762913cbb0dde01be
+        Type: BaseVariableType
+        DataType: TextHorizontalAlignment
+        ModellingRule: Optional
+      - Name: HorizontalAlignment
+        Id: g=58aa5a58aa300c7fa0b8f609e69bd654
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+      - Name: VerticalAlignment
+        Id: g=ec78beacaa730f468a5b0420b72340f1
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 1
+      - Name: WordWrap
+        Id: g=e3de9647809389da44c189523298a486
+        Type: BaseDataVariableType
+        DataType: Boolean
+        ModellingRule: Optional
+        Value: true
+    - Name: DefaultGatewayTextBox
+      Id: g=08989e1cd2bce4b29fb890c480acb472
+      Type: TextBox
+      Children:
+      - Name: Text
+        Id: g=5a3cfc291cacf1c8321d67909133a505
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        Value: {"LocaleId":"en-US","Text":""}
+      - Name: Enabled
+        Id: g=83aab84c7be18a584b73621c8e07bbb2
+        Type: BaseDataVariableType
+        DataType: Boolean
+        ModellingRule: Optional
+        Value: true
+      - Name: HorizontalAlignment
+        Id: g=6c63977a0e66d25804d39298b90591b9
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+      - Name: Width
+        Id: g=902e963ac99fe41383613f993dbf28ad
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 200.0
+    - Name: VerticalGap
+      Id: g=06e1d3c3744444cfd5e32f6e72868db2
+      Type: BaseDataVariableType
+      DataType: Size
+      Children:
+      - Name: DynamicLink
+        Id: g=d901d5c191e6ea45fd358091605fd7d5
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../VerticalGap"
+    - Name: TopMargin
+      Id: g=f31202d0fa2308ecedb44e8059a2b87f
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+  - Name: DNS1Label
+    Id: g=3df6fd95d458590347b922269fd272ae
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=f4869814d6fef8f2097a1091e3a605a3
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"DNS1"}
+    - Name: FontFamily
+      Id: g=a4ac78f7c07eef86e4a0489e39bd628e
+      Type: BaseDataVariableType
+      DataType: Font
+      ModellingRule: Optional
+    - Name: TextHorizontalAlignment
+      Id: g=a7217ecb94443d362cdd8a8665aa3478
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=e0c8f0c75271167ad28180e5b550ae20
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=8e56a1ac84f1913dd4029e06ab825f16
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+  - Name: DNS1TextBox
+    Id: g=3e8c8c3f3f071793d698949c9e4e5efd
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=4a7d8058baef74fec78b997d855ef202
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":""}
+    - Name: Enabled
+      Id: g=c656899e81a0ca9c57f34a8f15b2f8be
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+      Value: true
+    - Name: Width
+      Id: g=64145f8c7aba6abf72c9732dab5d011a
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+  - Name: DNS2Label
+    Id: g=515eaef0d3799e76d7504b3c40c4db7c
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=7a2f66df56ee34811899dcc0a227952e
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"DNS2"}
+    - Name: FontFamily
+      Id: g=b2efe3847e8a9053fcbbc39039d067f6
+      Type: BaseDataVariableType
+      DataType: Font
+      ModellingRule: Optional
+    - Name: TextHorizontalAlignment
+      Id: g=caaa7ffb0c67845f6287469b2abf46db
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=dd2b5ffd44945f2bfa4b5cb033fd1a3c
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=2ce62f2621ca42c96ba82556f6992bf6
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+  - Name: DNS2TextBox
+    Id: g=21f122928e428ae98e125e46b9a28d66
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=dd30f1e07d96797db96b3307d4611656
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":""}
+    - Name: Enabled
+      Id: g=fbd9bfda6998f111722bf1384363343b
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+      Value: true
+    - Name: Width
+      Id: g=7b28eae7e68ff7fd11e05fa4e36759d2
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+  - Name: VerticalGap
+    Id: g=a839f0f84d66110b6dc2b1217f89b761
+    Type: BaseDataVariableType
+    DataType: Size
+    Value: 5.0
+- Name: LAN
+  Id: g=41f433c486aa6dfdb14c2c47570eea1a
+  Supertype: ColumnLayout
+  ReferenceType: HasComponent
+  Children:
+  - Name: HorizontalAlignment
+    Id: g=a9f6b1844f65b51936f8930bf8dca34b
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=6cf915c4a31074de9bf27b89a5fc0f92
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: DHCPClientEnabledCheckbox
+    Id: g=722d9e255a23ad30944715061ea7d28b
+    Type: CheckBox
+    Children:
+    - Name: Checked
+      Id: g=32ca7be9faba5f2a41136b3128cb4027
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: Text
+      Id: g=a0893337f1cbb16aa6fad937b76123b2
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"DHCPClientEnabled"}
+    - Name: TopMargin
+      Id: g=a923fbbcf7c5c7c5a52f42468c7be5e3
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: Style
+      Id: g=35e2d8c9574972d5f560fbfb2c0243ad
+      Type: BaseDataVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "Default"
+    - Name: FontSize
+      Id: g=a3b7d8bb2303e7e2e3d98a2d4f9341a6
+      Type: BaseDataVariableType
+      DataType: Size
+      Value: -1.0
+      Children:
+      - Name: DynamicLink
+        Id: g=80797dc251a337498e73ab45948b10ff
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "/Objects/Smarthick_326049/UI/DefaultStyleSheet/L"
+  - Name: IPAddressLabel
+    Id: g=dd61f1f2e167e79245f9efd5f6045cc2
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=3a9289880167b4cc8d444af527540cdc
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"IPAddress"}
+    - Name: FontFamily
+      Id: g=2cef7b59ae70c5c4b3a2bb61d7a1a30e
+      Type: BaseDataVariableType
+      DataType: Font
+      ModellingRule: Optional
+    - Name: TextHorizontalAlignment
+      Id: g=fd237c888f0f1ec6dd4b93c0650f6fd3
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=4908603ab5ff79f001ef3eb9d097d7fa
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+    - Name: Style
+      Id: g=cddb6cc9043a65d5b3365b5581dcdc4a
+      Type: BaseDataVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "L_Text"
+    - Name: TopMargin
+      Id: g=c1b786dafc3030d90569e4810729d7e8
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+  - Name: IPAddressTextBox
+    Id: g=4f6b52c52c89a8162426db0185bbad7a
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=fd17ebab36e2dd38ff727caf763e892b
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":""}
+    - Name: Width
+      Id: g=e7bdeb0c2cb28216a9e593e3ce06b350
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+  - Name: MaskLabel
+    Id: g=063c247bef7eec9bebaf48b672d6b410
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=7c85106e82130c3f14f8654e60df5b88
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"Mask"}
+    - Name: FontFamily
+      Id: g=e6ce51508ebf13b53bee309fa5aa4329
+      Type: BaseDataVariableType
+      DataType: Font
+      ModellingRule: Optional
+    - Name: TextHorizontalAlignment
+      Id: g=88ca34286997c6c5697cffa5cd5555f3
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=392e238518f28e397f9b251bf4d0a810
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+    - Name: Style
+      Id: g=e129caf8c205c3bcbe0f5c75cd76a88d
+      Type: BaseDataVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "L_Text"
+    - Name: TopMargin
+      Id: g=b31002d3f3749a782acfa34a8654b315
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+  - Name: MaskTextBox
+    Id: g=325a7396d53b6bde86e61d6ffc11d65a
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=23ad3480d56a35abf58ec746a7869134
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":""}
+    - Name: Width
+      Id: g=22825f9f7f887c057aa5d286c53f8a05
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+  - Name: DefaultGatewayLayout
+    Id: g=8a53555701c65ade881fe546ba871454
+    Type: ColumnLayout
+    Children:
+    - Name: DefaultGatewayLabel
+      Id: g=476424dc5b89d2e10fd2486b54e12f77
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=6575c00103848850a0c338b0140d10b1
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":38,"TextId":"DefaultGateway"}
+      - Name: FontFamily
+        Id: g=58640401b09294d0d0fc00269ee05367
+        Type: BaseDataVariableType
+        DataType: Font
+        ModellingRule: Optional
+      - Name: TextHorizontalAlignment
+        Id: g=c34120e8bd946d2cac4fe1687ec9afdb
+        Type: BaseVariableType
+        DataType: TextHorizontalAlignment
+        ModellingRule: Optional
+      - Name: HorizontalAlignment
+        Id: g=b83483920da0b0b14d6676ada32683d2
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+      - Name: VerticalAlignment
+        Id: g=9582c7abe186c6862cd65ec128906453
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 1
+      - Name: Style
+        Id: g=42e65f78ee757cd82e62a9cb5b8b3171
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: DefaultGatewayTextBox
+      Id: g=54ed2635dab9427a4f1a7cd7f0afd160
+      Type: TextBox
+      Children:
+      - Name: Text
+        Id: g=8ce675ea125a91ca93b2f34c7de5b8d6
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        Value: {"LocaleId":"en-US","Text":""}
+      - Name: HorizontalAlignment
+        Id: g=47844200e6aa3f212c2d3e4834ba5476
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+      - Name: Width
+        Id: g=bf491d0ac0eed8d4702100ea0b3dca9a
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 200.0
+    - Name: ContentAlignment
+      Id: g=0178ab8bc6ac5f05064897fe867108e1
+      Type: BaseVariableType
+      DataType: ContentVerticalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: TopMargin
+      Id: g=635251e2a751aa26b3d41a1e275d2665
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+    - Name: VerticalGap
+      Id: g=b632bf7e12676002efec15df472bbfd0
+      Type: BaseDataVariableType
+      DataType: Size
+      Children:
+      - Name: DynamicLink
+        Id: g=6149b60c80474f1281f5b8fb68a6dcaa
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../VerticalGap"
+  - Name: DNS1Label
+    Id: g=f583a2c6da128f1cc405f06ee3cace19
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=37aca9771ad1a78c4184eaa4ffde9e0f
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"DNS1"}
+    - Name: FontFamily
+      Id: g=7ea1312bc7d4dbc16f251cfc7c464bfb
+      Type: BaseDataVariableType
+      DataType: Font
+      ModellingRule: Optional
+    - Name: TextHorizontalAlignment
+      Id: g=f4547d62395c3dd3cf5060b75719a2e0
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=9aab8519e13027205e973bda1b8c2db6
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=c1eb9f4c02d72cdbf3c212cd787cc3ea
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+  - Name: DNS1TextBox
+    Id: g=5e0d21a6245751544c84f236715bd0a5
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=cfb2be8251668158e2e89b963354257d
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":""}
+    - Name: Width
+      Id: g=6995b9e655e32e8e393722bd1ac34767
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+  - Name: DNS2Label
+    Id: g=96013c102dea65f7a7f47ec910aedfe7
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=89bfb11c48ca034773418d72446bd2f1
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":38,"TextId":"DNS2"}
+    - Name: FontFamily
+      Id: g=4f1db5587c065698a48b04ea0f38ef44
+      Type: BaseDataVariableType
+      DataType: Font
+      ModellingRule: Optional
+    - Name: TextHorizontalAlignment
+      Id: g=262d9911dcb005bfe684634bb039923e
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=b6442d18cb7ac27c9adb8772e992c922
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=f03ca0fd3055fb4c895039601217febd
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+  - Name: DNS2TextBox
+    Id: g=34f2d21e8bab116e64e2a5962e2d0132
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=ac1e5bfe34b0607bb98f7f87e13cf323
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":""}
+    - Name: Width
+      Id: g=c3e04ccef1d81cd8e7a9589b3396c7a2
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+  - Name: LeftMargin
+    Id: g=3c80138369ba7e2946c2feab9d202259
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 20.0
+  - Name: VerticalGap
+    Id: g=401e87e50949fcb31a440513338eca3b
+    Type: BaseDataVariableType
+    DataType: Size
+    Value: 5.0

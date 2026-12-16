@@ -1,0 +1,24 @@
+Name: ScrollviewDateTimeSelection
+Id: g=1682dfb86e4b57ed08a89c9e55cf5c73
+Type: FolderType
+Children:
+- Name: PosYHour
+  Id: g=626cd84dae37266160b0a2b808526011
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: PosYMinute
+  Id: g=57bdae351819047e27e58eb4339a35ce
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: PosYDay
+  Id: g=7f61158fc021c12423e047f4402cae2c
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: PosYMonth
+  Id: g=cd42a62762cd044a6f4d75a45c92c6d1
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: PosYYear
+  Id: g=6f1f7aa40ee0d763e00c5488db751aba
+  Type: BaseDataVariableType
+  DataType: Int32

@@ -1,0 +1,16 @@
+Name: DifferentSpraying
+Id: g=f433ed165bcaff2c82b5b617999783c9
+Type: FolderType
+Children:
+- Name: SprayOnWorkPiece
+  Id: g=97e6748d5f4a6148b7e54f9ad4f19a26
+  Type: BaseDataVariableType
+  DataType: Int32
+  DisplayName: {"NamespaceIndex":38,"TextId":"Work piece"}
+  Value: 658
+- Name: SprayOnEnlaregemnts
+  Id: g=ea5deb9c55f8b55b51af42cd6826f35a
+  Type: BaseDataVariableType
+  DataType: Int32
+  DisplayName: {"NamespaceIndex":38,"TextId":"Enlargements"}
+  Value: 286

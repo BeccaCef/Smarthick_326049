@@ -1,0 +1,75 @@
+Name: Test
+Id: g=1c4fcbf12590adc0bd6ee79952d7059a
+Type: FolderType
+Children:
+- Name: TestPage
+  Id: g=7377587a65ffa9c6917660abd5c0f73d
+  Supertype: BasePage
+  ReferenceType: HasComponent
+  Children:
+  - Name: IdPage
+    Id: g=3c29fdbcda71e7f589cef3d7b91b253c
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1000
+  - Name: NextPage
+    Id: g=1088d137be565ab812d4078b5be111e1
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: PreviousPage
+    Id: g=26759b451a4816c3e216acb193d06e11
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: ParagraphMaxPage
+    Id: g=c4b11813ac0a991fbd69ff877cc8dde3
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: ParagraphActualPage
+    Id: g=5a6cdc7b722dd36135e956fae81520b6
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: SpinBox1
+    Id: g=81ba1db1b9991b837ad72ddf54deb4f3
+    Type: SpinBox
+    Children:
+    - Name: Value
+      Id: g=071ecfbf06daa9a05805208b31988ab3
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=e8200d3d65d8e5b54e8045c13ccccfa7
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "/Objects/Smarthick_326049/Model/RecipeID"
+        Children:
+        - Name: Mode
+          Id: g=1f9e68522bc05dd186990cad0bab8b61
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+    - Name: Width
+      Id: g=26291ee4031c69bd6ff8179dec210ab3
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 180.0
+    - Name: Height
+      Id: g=6f289d6212e755212ba0393ab247d8d7
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 65.0
+    - Name: LeftMargin
+      Id: g=b4d9169dfdca9a1014ed4348cf974e23
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 85.0
+    - Name: TopMargin
+      Id: g=0b3b9f805a8d8a3bc060491eb95f2189
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0

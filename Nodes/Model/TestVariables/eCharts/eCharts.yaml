@@ -1,0 +1,28 @@
+Name: eCharts
+Id: g=12693bd67a9dcfdbff52939c3dd096ba
+Type: FolderType
+Children:
+- Name: eChart1
+  Id: g=7e56e5b9ceaae60136d5a97b1ccb939a
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: eChart2
+  Id: g=b0641eaeedd39c91e6131f91bcf97d1f
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: eChart3
+  Id: g=9dc02ab3b92c27c693fcf81d687f67a5
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: eChart4
+  Id: g=b41f15eaaf46c04925e0f131546212f5
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: eChart5
+  Id: g=9fb0abc84f33853767dfca104a9b8f06
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: eChart6
+  Id: g=eaaafcff1a5c25030641d9a87809286c
+  Type: BaseDataVariableType
+  DataType: Int32

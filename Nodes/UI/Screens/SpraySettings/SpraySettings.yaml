@@ -1,0 +1,7 @@
+Name: SpraySettings
+Id: g=2fac52cc1714bd784644116f04a7c111
+Type: FolderType
+Children:
+- File: SprayGuns/SprayGuns.yaml
+- File: Enlargements/Enlargements.yaml
+- File: GunsManual/GunsManual.yaml

@@ -1,0 +1,87 @@
+Name: ChangeColor
+Id: g=ef0ed176a5660dc69725d9a0fe5c9be2
+Type: FolderType
+Children:
+- File: FromCefla/FromCefla.yaml
+- File: ToCefla/ToCefla.yaml
+- Name: ChangeColorEnabled
+  Id: g=c4893ccb658bb24bd2c64a853b92622a
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=27ff64300184c52ba651a3ebff7bfa87
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 535
+  - Name: MaximumLength
+    Id: g=cc7ba2463afc309de22aae9f746b5eaa
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 80
+  - Name: BitOffset
+    Id: g=2694a290b2422fa4e48f45d57f4f5a82
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 12
+- Name: ChangeColorActive
+  Id: g=10f53c64edd3921eeb2a269cb90da3d1
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=b5d7e091bdd6e7665d3e056ac4232163
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 535
+  - Name: MaximumLength
+    Id: g=5596735b4b7bc5a7db43484465f1cd05
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 80
+  - Name: BitOffset
+    Id: g=0aa2ec02f022974486ce88e1c69a0b80
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 13
+- Name: ChangeColorCFG
+  Id: g=4dc3ed78bf5b6334c3b73b9b2425ac83
+  Type: ModbusTag
+  DataType: Boolean
+  Description: {"LocaleId":"it-IT","Text":"AUTO = 0 __ MAN = 1"}
+  Children:
+  - Name: NumRegister
+    Id: g=5f5659f0917bba821f5a2a7f8c76a2c8
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 535
+  - Name: MaximumLength
+    Id: g=6bd7e559b3d415665068d627b97be2e9
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 80
+  - Name: BitOffset
+    Id: g=4aba2091b989539c3d180ff2d7898994
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 15
+- Name: ChangeColorDoneManualConfirm
+  Id: g=3fcee861adaf243d9be39106a483719c
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=bfbedc0ce18156fc3276119aec2ae342
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 535
+  - Name: MaximumLength
+    Id: g=fe9ba70c50a68c41e3f781b6ee9f7074
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 80
+  - Name: BitOffset
+    Id: g=55bc345a217d0cf1460ad1ec95d3a01f
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 14

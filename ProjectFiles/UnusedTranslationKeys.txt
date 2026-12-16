@@ -1,0 +1,771 @@
+07/09/2026 16:17:12 - Translation keys report for MEK_3RV022001
+
+Project contains 757 elements with a translation key for 2 configured languages, unique translation keys are 569
+All project languages are properly declared in "LocalizationDictionary1"
+"LocalizationDictionary1" contains 21 languages that are not used in the current project, list: "fr-FR", "zh-CN", "et-EE", "hr-HR", "de-DE", "se-NO", "es-ES", "ru-RU", "sk-SK", "pl-PL", "hu-HU", "tr-TR", "sv-SE", "ro-RO", "fi-FI", "cs-CZ", "pt-PT", "nl-NL", "bg-BG", "lt-LT", "da-DK"
+Project contains 1 keys that are not declared in "LocalizationDictionary1"
+"LocalizationDictionary1" contains 694 keys for 23 languages, 126 of these keys are unused
+125 unused keys were successfully removed, "LocalizationDictionary1" now contains 568 keys
+
+
+Languages declared in the current project:
+- it-IT
+- en-US
+
+
+Languages declared in LocalizationDictionary1:
+- en-US
+- it-IT
+- fr-FR
+- zh-CN
+- et-EE
+- hr-HR
+- de-DE
+- se-NO
+- es-ES
+- ru-RU
+- sk-SK
+- pl-PL
+- hu-HU
+- tr-TR
+- sv-SE
+- ro-RO
+- fi-FI
+- cs-CZ
+- pt-PT
+- nl-NL
+- bg-BG
+- lt-LT
+- da-DK
+
+
+Languages that are declared in the project locales list but not in the dictionary:
+
+
+Languages that are declared in the dictionary but not in the project locales list:
+- fr-FR
+- zh-CN
+- et-EE
+- hr-HR
+- de-DE
+- se-NO
+- es-ES
+- ru-RU
+- sk-SK
+- pl-PL
+- hu-HU
+- tr-TR
+- sv-SE
+- ro-RO
+- fi-FI
+- cs-CZ
+- pt-PT
+- nl-NL
+- bg-BG
+- lt-LT
+- da-DK
+
+
+Dictionary keys that are used in the current project:
+- {0} to {1} value changed
+- 0 = Warning disabled
+- 1 giorno
+- 1 ora
+- 2 giorni
+- 2 ore
+- 4 ore
+- 8 ore
+- Abilita o disabilita la verifica quantità di vernice
+- AccessFullFileSystemDescription
+- AccessNetworkDrivesDescription
+- Acked
+- Action
+- Active
+- Active alarms
+- Active photodiode
+- ActualSize
+- Adds the selected recipe to favourites
+- Advance spray backward
+- Advance spray forward
+- Air
+- Airflow
+- Alarm acknowledgement
+- Alarm history
+- ALARM PLC (CONTACT CEFLA SERVICE)
+- Alarm system 1
+- Alarm system 2
+- Alarm test
+- Allarme del cambio colore
+- Allarme di comunicazione As Coating
+- ALLARME FOTOTDIODO SEMPRE ON
+- AllowUserToConnect
+- Amministratore
+- ANALOG
+- ApplicationFolder
+- ApplicationName
+- Apply
+- APPLY
+- Arm 1
+- Arm trajectory
+- Arms speed
+- Asse Z Parameters
+- AssistancePanelTitle
+- Autoscaling:
+- Axis Z
+- Back to previous page
+- Back to recipe list
+- Backup recipes
+- Backward
+- Backward time
+- Bar distance from center
+- Barra abilitata
+- Base acqua
+- Base solvente
+- Beats per minute
+- Bookmarks
+- BOOKMARKS
+- Braccio 2
+- Bumpless
+- Bus load
+- Bus load max
+- BUSY
+- Cabin pressurization
+- Calibration
+- cambio lingua
+- CAN STATUS
+- Cancel
+- CANCEL
+- CannotCreateUserWithEmptyUsername
+- CANOPEN STB BARRA LETTURA
+- CARRELLO CARTA NON INSERITO
+- CARRELLO DI PULIZIA NON ALTO
+- CARRELLO DI PULIZIA NON BASSO
+- CARRELLO DI PULIZIA NON INSERITO
+- CARTA ROTTA IN INGRESSO
+- CARTA ROTTA IN USCITA
+- CatalogNumber
+- CE certificate
+- Change color
+- Change Filters
+- ChangesAppliedSuccessfully
+- CIRCUITO 1
+- CIRCUITO 2
+- CIRCUITO 3
+- CIRCUITO 4
+- Cleaned system 1 - Arm 1
+- Cleaned system 1 - Arm 2
+- Cleaned system 2 - Arm 1
+- Cleaned system 2 - Arm 2
+- Cleaning
+- CLEANING BAR
+- Cleaning trolley
+- CLEANING TROLLEY
+- Cleaning trolley enabled
+- Click to remove from bookmarks
+- Code
+- COLOR CHANGE
+- Color Circuit Nr. system 1
+- Color Circuit Nr. system 2
+- Color Ready System 1 - arm 1
+- Color Ready System 1 - arm 2
+- Color Ready System 2 - arm 1
+- Color Ready System 2 - arm 2
+- Colore richiesto da cTracker
+- Configuration
+- Confirm
+- Connecting
+- ConnectionPanelTitle
+- ConnectionPanelTitleAsterisk
+- ContactInformation
+- CONTROLLO SOLVENTE
+- Convejor speed sliding
+- Conveyor
+- Conveyor Speed
+- CPUTemperature
+- CPUUtilization
+- Create
+- Create a new recipe, if you select a recipe the new recipe will be a copy of the selected one
+- Creation Date
+- Custom
+- CustomLevel
+- Dancer roller
+- Dashboard per lo scambio di segnali
+- DATA CONTROL
+- Deactivated photodiodes
+- Dead zone high
+- Dead zone low
+- Debimo K factor
+- DefaultGateway
+- Delay check time
+- Delete
+- Delete Missing Tag
+- Delete selected recipe
+- Depends on the diameter of the clean paper roll
+- Depressor speed
+- Derive on derivation
+- Description
+- Descrizione campo
+- Descrizione Campo
+- Device settings
+- DEVICE SETTINGS
+- Device settings widget
+- DeviceName
+- DHCPClientEnabled
+- Diagnostics
+- Diameter
+- Dimensione media pezzi
+- Dimensioni pannello
+- DisableApplicationAndFirmwareUpdates
+- Discharge flow rate PID
+- Display the number of active alarms and access the alarm page
+- Distanza percorsa dal trasporto
+- DNS1
+- DNS2
+- DOCUMENTATION
+- Documentation Video
+- Documentazione
+- Drive diagnostic
+- Dry
+- Duplicates the selected recipe by saving it under another name
+- Electrical diagram
+- EMERGENZA POMPA SKIMMER
+- EMERGENZA PREMUTA
+- Empty machine
+- EmptyUserList
+- Enable
+- Enable field evaluation HMI Variable
+- Enabling cleaning trolley and allows you to get to the page
+- Enabling paper trolley and allows you to get to the page
+- Energy saving
+- ENERGY SAVING
+- Energy saving pumps status
+- EnergySave
+- Enlargements
+- ENLARGEMENTS
+- Enlargements X active
+- Enlargements X passive
+- Enlargements Y active
+- Enlargements Y passive
+- ERRORE CONTROLLO PORTATA IN DIFETTO 
+- ERRORE CONTROLLO PORTATA IN ECCESSO 
+- ERRORE DI COMUNICAZIONE COL GESTORE DI LINEA
+- ESCLUSIONE POMPE SKIMMER
+- Exclude ventilation
+- Exhaust energy saving
+- Exhaust fan
+- Exhaust speed
+- EXPORT
+- Export recipes from USB
+- ExtensionDescription
+- EXTRACORSA ASSE X LATO OPERATORE
+- EXTRACORSA ASSE X LATO TORRE
+- FAULT AZIONAMENTO A401 (ASSE X)
+- FAULT AZIONAMENTO A411 (ASSE X)
+- FAULT BT305
+- FAULT INVERTER A201
+- FAULT INVERTER A211
+- FAULT INVERTER A221
+- FAULT INVERTER A301
+- FAULT INVERTER A321
+- FAULT INVERTER A331
+- FAULT INVERTER A341
+- FAULT INVERTER TRASPORTO Tr2
+- Filename
+- FileNameInput
+- FillOutFieldsMessage
+- Filtri intasati bloccante
+- FILTRI INTASATI EASY A SECCO
+- First sensor distance
+- FitHeight
+- FitPage
+- FitWidth
+- FLEX Conveyor
+- Flow rate
+- Forward
+- Forward time
+- FOTODIODO SEMPRE_OSCURATO
+- FreeMemory
+- FreeStorage
+- From: {0:g}
+- FTOptixStudio
+- FTRemoteAccessConnection
+- FTRemoteAccessRuntimeVersion
+- Full spray axis oscillations
+- FullPathDescription
+- GENERAL SETTINGS
+- Generates the alarm history report with the chosen filter
+- Groups
+- Gun 1 position X
+- Gun 1 position Y
+- Gun 1 spray mode
+- Gun 2 position X
+- Gun 2 position Y
+- Gun 2 spray mode
+- Gun 3 position X
+- Gun 3 position Y
+- Gun 3 spray mode
+- Gun 4 position X
+- Gun 4 position Y
+- Gun 4 spray mode
+- Gun height
+- Guns Manual
+- GUNS MANUAL
+- Guns opening pressure
+- Guns position
+- Guns pulverization pressure
+- Guns reminder
+- Guns swing speed
+- Home image
+- Hours
+- Identificativo stazione
+- If it is flashing it means that someone has requested to connect, if it is steady orange it means that one or more devices are connected to the HMI
+- IMPORT
+- Import recipes from USB
+- Incorrect dump opening
+- Incorrect spray opening
+- Indicates the state the machine is in at the moment
+- Infeed conveyor
+- Inserire nome della nuova ricetta:
+- Intake energy saving
+- Intake fan
+- Intake fan speed
+- Intake speed
+- Interactive:
+- Invert
+- Inverter parameter
+- Inverter parameter extra
+- Inverter_data_strutt
+- Ip del PLC
+- IPAddress
+- IPERFILTRO ALLARME GENERICO
+- IPERFILTRO ESTERNO
+- LAN
+- Laquer viscosity
+- LAST FAULT OCCURRED
+- Last modify
+- Last piece distance
+- LastDeploy
+- LastReboot
+- Load the plc information onto the current recipe
+- m/vetro
+- Machine Configuration
+- MACHINE CONFIGURATION
+- Machine manual
+- Machine type
+- MAINTENANCE
+- Makes the recipe “factory” so it can only be edited or deleted by the administrator
+- MANCA 24VCC PER UTENZE ESTERNE
+- MANCA ARIA COMPRESSA
+- Manual
+- Manual confirm
+- Manual spray axis dimensions
+- Manuale valvole
+- Manutentore
+- MANUTENZIONI MANCATE!
+- MANUTENZIONI PROGRAMMATE
+- Mask
+- MASTER CANOPEN OFF
+- MAX TEMPERATURA MANDATA
+- Message
+- Metri quadri spruzzati totali: {0} m²
+- MIN TEMPERATURA MANDATA
+- Modalità spruzzo Pistola 10
+- Modalità spruzzo Pistola 11
+- Modalità spruzzo Pistola 12
+- Modalità spruzzo Pistola 9
+- Modbus variables 
+- MOTION SETTINGS
+- Name
+- Name of current recipe, allows changing the active recipe
+- Name of the linked page
+- Network settings widget
+- NEXT
+- No
+- Nome utente
+- Nozzle diameter
+- Nozzle spraying angle
+- Number of the linked page
+- Numeric preedit
+- Numero colore
+- Numero fotodiodi sensor bar (144,176)
+- Numero pagina
+- Numero ricetta
+- Opens the editing page of the recipe topics
+- Opens the PDF relating to the selected alarm
+- Opens the Video related to the selected alarm
+- Opens the web page for the selected alarm
+- Operating mode
+- Operation success
+- Operator side
+- Operator side(X0 - X3)
+- Operatore
+- Option I/O scanning
+- OptixPanelFirmware
+- OS 
+- Oscillating axis dimensions
+- Ospite
+- Outdoor supply
+- Paint pump pressure
+- Paper Conveyor
+- Paper trolley
+- Paper trolley enabled
+- PartialStatistics
+- Password
+- PasswordAlreadyUsed
+- PasswordChangedTooRecently
+- PasswordTooShort
+- Pause/Play:
+- PORTE APERTE
+- Position backward
+- Position forward
+- Posizione asseZ In
+- Posizione asseZ Out
+- Posizione X Pistola 10
+- Posizione X Pistola 11
+- Posizione X Pistola 12
+- Posizione X Pistola 9
+- Posizione Y Pistola 10
+- Posizione Y Pistola 11
+- Posizione Y Pistola 12
+- Posizione Y Pistola 9
+- POSSIBILE COLLISIONE CON VALVOLA DI SPURGO FCS
+- Post wash
+- POST washing time
+- Potlife being system 1 - arm 1
+- Potlife being system 1 - arm 2
+- Potlife being system 2 - arm 2
+- Potlife ended system 2 - arm 1
+- POWER ON
+- PowerOnTime
+- Pre wash
+- PRE washing time
+- Precharge timeout
+- Precharge value
+- Preset macchina vuota
+- PRESSIONE ECCESSIVA NELLA CABINA
+- PRESSOSTATO DEL VENTILATORE DI SCARICO
+- PRIMO FOTODIODO
+- PROBABILE DIFETTO SISTEMA RABBOCCO ACQUA VASCA
+- Product Information
+- ProductName
+- ProjectFolder
+- PROTEZIONE TERMICA TRASPORTO INGRESSO
+- PROTEZIONE TERMICA TRASPORTO USCITA
+- Pump
+- Purge time
+- PV filter
+- Quality error
+- Quality error max
+- READY
+- Reboot
+- RebootToCommitChanges
+- RECIPE
+- Recipe ID
+- Recipe id: {0}
+- Recipe Nr. on system 1
+- Recipe Nr. on system 2
+- RecipeControllerCreatedAndSaved
+- RecipeControllerDeleted
+- RecipeControllerEmptyRecipeName
+- RecipeControllerRecipe
+- RecipeControllerRecipeApplied
+- RecipeControllerRecipeLoaded
+- RecipeControllerSaved
+- Recipes
+- RecipesEditorEditModelOfSchema
+- RecipesEditorNotARecipe
+- RecipesEditorNotAStore
+- RecipesEditorNotFound
+- RecipesEditorNotSet
+- RecipesEditorRecipeNotFound
+- RecipesEditorRecipeSchemaNotFound
+- RecipesEditorRecipeSchemaNotSet
+- RecipesEditorStore
+- RecipesEditorStoreOfSchema
+- Reciprocating axis
+- RegisterToDomainDeviceID
+- RegisterToDomainPassword
+- RegisterToDomainString
+- Registro
+- REMOTE SERVICE
+- RemoteConnections
+- Reports the status of the physical multi-state selector switch relating to spraying
+- Request cleaning system 1
+- Request cleaning system 2
+- RequestsDisabled
+- RequestsUnavailable
+- RESTORE
+- RIBALTINA NON BASSA
+- Ricetta
+- Ricette presenti: {0}
+- Richiesta assistenza
+- Ripristina le ricette del backup
+- Roles
+- Roll In
+- Roll Out
+- Save changes made to the recipe
+- SCARICO
+- Schematic
+- Scrubber enable
+- Sei sicuro di voler eliminare l'utente selezionato?
+- Sei sicuro di voler eseguire il logout?
+- Sei sicuro di volere eliminare la ricetta?
+- Sei sicuro di volere spegnere la ventilazione?
+- Sei sicuro di volere uscire senza salvare?
+- Selezionare un PDF da visualizzare
+- Selezionare un Video da visualizzare
+- Sensor bar
+- SENSOR BAR
+- Sensor bar distances
+- Set arm position
+- SETTINGS
+- ShowHiddenFilesDescription
+- Shows the status of the photodiode bar reading the incoming piece and allows you to get to the pag
+- Size
+- Solvent refill warning time
+- Speed
+- Speed and exhaust fan flow rate
+- Speed max
+- Speed min
+- Speed nom
+- Speed offset
+- Speed_data_strutt
+- Spray
+- Spray axis dimensions
+- Spray Guns
+- SPRAY GUNS
+- SPRAY SETTINGS
+- Spray speed
+- Spray/wash speed
+- Spraying
+- Spraying axis oscillation speed
+- Squeegee
+- StartingPathDescription
+- Statistiche totali
+- Statistics
+- STATISTICS
+- Supervisore
+- Switches machine ventilation on or off
+- SYNC ASSE X
+- System 1 DUMP arm 1 open
+- System 1 DUMP arm 2 open
+- System 1 GUN arm 1 open
+- System 1 GUN arm 2 open
+- System 1 Request DUMP arm 1
+- System 1 Request DUMP arm 2
+- System 1 Request GUN arm 1
+- System 1 Request GUN arm 2
+- System 2 DUMP arm 1 open
+- System 2 DUMP arm 2 open
+- System 2 GUN arm 1 open
+- System 2 GUN arm 2 open
+- System 2 Request DUMP arm 1
+- System 2 Request DUMP arm 2
+- System 2 Request GUN arm 1
+- System 2 Request GUN arm 2
+- SystemManager
+- Taking off the hardware pilot
+- Taking off the software pilot
+- TAPPETO SBANDATO VERSO LATO OPERATORE
+- TAPPETO SBANDATO VERSO LATO TORRE
+- Teleassistance
+- Tempo di apertura
+- Tempo totale spruzzato: {0} min
+- Tempo totale: {0} min
+- TERMICA VENTILATORI MANDATA
+- The upper consensus is for the next machine while the lower consensus is for the previous machine
+- Thermal
+- Tilting belt
+- Time Off
+- Time On
+- Time:
+- TIMEOUT ASSE Z INGRESSO
+- TIMEOUT ASSE Z USCITA
+- TIMEOUT INDUTTIVO TRASPORTO
+- Timestamp
+- To: {0:g}
+- Today
+- Tolerance
+- Tolerance hight limit
+- Tolerance low limit
+- Tower side(X0 - X4)
+- Transfers recipe data to the plc
+- Trend commands
+- Tune speed
+- UnableToGetUsers
+- UnsupportedOperation
+- Update structure type (add/delete missing members)
+- Used to choose the filter for the alarm history
+- UsedMemory
+- UsedStorage
+- User name
+- UsernameAlreadyExists
+- UserNotFound
+- UtenteBase
+- Valore
+- Valore cambiato
+- Valve safety pos
+- Variable changed
+- Velocità da remoto
+- VENTILATION
+- VENTILATORE QUADRO ELETTRICO
+- Versions
+- vetri
+- Virtual photocell
+- WAN
+- Warning paper out of stock
+- Washing
+- Washing arm trajectory
+- Washing guns spray mode
+- Washing speed
+- Washing time
+- Water
+- Water evacuation  pause
+- Water evacuation control
+- Water evacuation washing
+- Work Parameters
+- WORK PARAMETERS
+- Work piece
+- WORKING
+- Workpiece feed speed
+- X parameters - Guns Position
+- Yes
+- Z AXIS
+- Z infeed
+- Z outfeed
+- Z parameters
+- Z parameters configuration
+- Z: pre-arrest distance
+
+
+Dictionary keys that are not used in the current project (removed):
+- 40
+- A00: FAULT INVERTER A211
+- A01: FAULT AZIONAMENTO A411 (ASSE X)
+- A02: PRESSOSTATO DEL VENTILATORE DI SCARICO
+- A03: FAULT INVERTER A321
+- A04: FAULT INVERTER A301
+- A05: IPERFILTRO ESTERNO
+- A06: MANCA 24VCC PER UTENZE ESTERNE
+- A07: MANCA ARIA COMPRESSA
+- A08: VENTILATORE QUADRO ELETTRICO
+- A09: EMERGENZA PREMUTA
+- A10: TIMEOUT INDUTTIVO TRASPORTO
+- A11: FAULT AZIONAMENTO A401 (ASSE X)
+- A12: PORTE APERTE
+- A13: EXTRACORSA ASSE X LATO TORRE
+- A14: EXTRACORSA ASSE X LATO OPERATORE
+- A15: ESCLUSIONE POMPE SKIMMER
+- A16: FAULT INVERTER A201
+- A17: RIBALTINA NON BASSA
+- A18: TAPPETO SBANDATO VERSO LATO TORRE
+- A19: TAPPETO SBANDATO VERSO LATO OPERATORE
+- A20: FAULT INVERTER A331
+- A21: FAULT INVERTER A221
+- A22: CARRELLO DI PULIZIA NON INSERITO
+- A23: CARRELLO DI PULIZIA NON ALTO
+- A24: CARRELLO DI PULIZIA NON BASSO
+- A25: CONTROLLO SOLVENTE
+- A26: PROBABILE DIFETTO SISTEMA RABBOCCOACQUA VASCA
+- A27: EMERGENZA POMPA SKIMMER
+- A28: TIMEOUT ASSE Z INGRESSO
+- A29: TIMEOUT ASSE Z USCITA
+- A30: FOTODIODO SEMPRE_OSCURATO
+- A31: MASTER CANOPEN OFF
+- A32: FILTRI INTASATI EASY A SECCO
+- A33: PRESSIONE ECCESSIVA NELLA CABINA
+- A34: MANUTENZIONI PROGRAMMATE
+- A35: MANUTENZIONI MANCATE!
+- A36: FAULT INVERTER/TRASPORTO Tr1
+- A37: CANOPEN STB BARRA LETTURA
+- A38: IPERFILTRO ALLARME GENERICO
+- A39: TERMICA VENTILATORI MANDATA
+- A40: CARTA ROTTA IN INGRESSO
+- A41: CARTA ROTTA IN USCITA
+- A42: CARRELLO CARTA NON INSERITO
+- A43: ALARM PLC (CONTACT CEFLA SERVICE)
+- A44: ERRORE DI COMUNICAZIONE COL GESTORE DI LINEA
+- A45: FAULT BT305
+- A46: MAX TEMPERATURA MANDATA
+- A47: MIN TEMPERATURA MANDATA
+- A48: FAULT INVERTER TRASPORTO Tr2
+- A49: ERRORE CONTROLLO PORTATA IN DIFETTO 
+- A50: ERRORE CONTROLLO PORTATA IN ECCESSO 
+- A51: PROTEZIONE TERMICA TRASPORTO INGRESSO
+- A52: PROTEZIONE TERMICA TRASPORTO USCITA
+- A53: POSSIBILE COLLISIONE CON VALVOLA DI SPURGO FCS
+- Administrator
+- Alarm Acknowledgement
+- Amministratotr
+- AssistanceRequested
+- AutoMode
+- Bit offset
+- British imperial units
+- BYPASS
+- Change
+- Changes Info
+- Cleaning trolley excluded
+- CLOGGED FILTER
+- Confirmed
+- Connected
+- DASHBOARD
+- Database
+- DateAndTime
+- DBMS Type
+- Default
+- DEFAULT
+- Disconnected
+- Documentation PDF
+- Failed
+- First LogIn
+- Foreward time
+- From
+- From: {0} - To: {1}
+- Guest
+- International system
+- Load
+- Locale:
+- LocalNTPServerInterfaces
+- Maintainer
+- ManualMode
+- MAX
+- Operator
+- Out
+- p
+- PLC
+- PLCaddress
+- Pres_Cleaning trolley blade backward move duration time [100ms]
+- PROBABILE DIFETTO SISTEMA RABBOCCOACQUA VASCA
+- ProductInformation
+- Puntare alla proprietà active dello smart rectangle
+- Refresh
+- RemoteNTPServer
+- Report audit trail {0}
+- Reports
+- Request cleaningSystem 1
+- Request cleaningSystem 2
+- RequestAssistance
+- Restore recipes
+- Riconosciuto
+- Save
+- Scrubber
+- SelectFileDialogDisplayName
+- Server
+- Severity
+- SourceName
+- StartingUser
+- Success
+- Supervisor
+- TimeSynchronizationMode
+- TimeZone
+- To
+- US measurement system
+- UserEditor
+- Username
+- UserName
+- Value change
+- Z out
+
+
+Project elements with a translation key which does not exist in "Translations/LocalizationDictionary1":
+- Tempo di apertura (UI/Screens/SpraySettings/GunsManual/GunsManual/PageLayout/GridLayout/FrameRight/FrameStart/VerticalLayout/Title/Label/Text)

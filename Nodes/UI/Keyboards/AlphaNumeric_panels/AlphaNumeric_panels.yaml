@@ -1,0 +1,1720 @@
+Name: AlphaNumeric panels
+Id: g=48f93a48481e8799c239c6c41e694f5c
+Type: FolderType
+Children:
+- Name: Letters
+  Id: g=dda8a4ffd5d90d341056391e4029824b
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: KeysRows
+    Id: g=3c8543ec403e9f396ec31d8c93089345
+    Type: ColumnLayout
+    Children:
+    - Name: LeftMargin
+      Id: g=113ddde8fd5bcd5d736c764e8c1f525e
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=2b5423797d7fa70f53d9473c61c1f6a4
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: VerticalGap
+      Id: g=67961ed588c58bf7ca209d48edb25b02
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+    - Name: KeysRow1
+      Id: g=1b0b93dcab0e6d6f0010b12368c387ed
+      Type: RowLayout
+      Children:
+      - Name: q
+        Id: g=fcc0ad09205df9ad9baf1481b91adbf6
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=69ac7b4a232ce34e544f630892fb8687
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "q"
+        - Name: Text
+          Id: g=083c8842285584463026ea1598329070
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"q"}
+        - Name: LeftMargin
+          Id: g=0287f4e5a9e37c7b6acd3c5eb3deb33f
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: TopMargin
+          Id: g=7abe4e58d3d5f96f47468d492a006ccc
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+      - Name: w
+        Id: g=da8e37b1c3ac784e388041191b52a2b0
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=3032f966c1d099797d40e10afbf677d5
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "w"
+        - Name: Text
+          Id: g=f54bdad346d17b7b7c5870e59e52f646
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"w"}
+      - Name: e
+        Id: g=a5a9638580b64f578ed102833847cf3b
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=b0dc13b20e7705faf6bfb6f44caf59f4
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "e"
+        - Name: Text
+          Id: g=9de2febde298850cc7a9c4be4ab98031
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"e"}
+      - Name: r
+        Id: g=fc87c35a2f49be3ef8b4eb8ac2c2a38e
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=46039673e6ab8de4d00b1b9f785eb96a
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "r"
+        - Name: Text
+          Id: g=768f0bea7a55aca7128cf2b783948540
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"r"}
+      - Name: t
+        Id: g=c5ca1907b740df72bb2ea19f5ccf9d13
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=bef3ea7cc84620d5d68afe54f9f38e48
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "t"
+        - Name: Text
+          Id: g=6eee64ced66e9aa939b411aee008d37b
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"t"}
+      - Name: y
+        Id: g=d9eb9e2d32417a4eab2cdbc39b11e5a7
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=897f507e52323861d4b657ade62525d3
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "y"
+        - Name: Text
+          Id: g=54ba6c7487f2dc6a1720967fcba887a2
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"y"}
+      - Name: u
+        Id: g=fcc4f8b775241e82e5f7258dde7b7641
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=1a219e1e8ffc0ab3b94687dcf63136ed
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "u"
+        - Name: Text
+          Id: g=93257a7c560db2f8f3baf0b37938aeb3
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"u"}
+      - Name: i
+        Id: g=d574bb702938b76f59301691669454cc
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=ed2341adebf30a300c661e4729571145
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "i"
+        - Name: Text
+          Id: g=a3a08f2b289e805f695d3a80db6fb28b
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"i"}
+      - Name: o
+        Id: g=9de200f1156bc8f117a8c2ca63bc0963
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=9d2cbfe454fedf3bb9b7cef27b15dad9
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "o"
+        - Name: Text
+          Id: g=7b1b1925f91a55545cde133d3b573640
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"o"}
+      - Name: p
+        Id: g=e652d3c050899dfc866e8cb43639b0d2
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=654e71029e62cb6bc943511f692f737d
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "p"
+        - Name: Text
+          Id: g=cf2cfbbc23bf8962a58c58e4e834ddab
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"it-IT","Text":"p"}
+      - Name: HorizontalGap
+        Id: g=1b263fd01315845180cd59f7de0d8f86
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+    - Name: KeysRow2
+      Id: g=40b92447dc3df97deefa5ae9c0d23052
+      Type: RowLayout
+      Children:
+      - Name: a
+        Id: g=278e6484b1866b4a52a4c0a71073b03f
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=246f1ed0deae8b297cb44f6b4772c541
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "a"
+        - Name: Text
+          Id: g=c5563898d19e1e15651455d32b199b3b
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"a"}
+      - Name: s
+        Id: g=4eb24c6a3633299a24684a755a59cb7c
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=35e90c3372b5a023765c85e19ad1f32b
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "s"
+        - Name: Text
+          Id: g=c693b779f2ecae27b234279b62dc9ad1
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"s"}
+      - Name: d
+        Id: g=29bfe57e8244f6efa2e9a9ad7f9f34a9
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=90bbb347ca1cf6ebecd1ed15910e3ba7
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "d"
+        - Name: Text
+          Id: g=c79ce58a50bf12a4b1254669ac6f56db
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"d"}
+      - Name: f
+        Id: g=283827e08ff11ace1543969c80c43f9c
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=deae343e849947b4d083fb2dd04cc0bc
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "f"
+        - Name: Text
+          Id: g=5224b2e3561f2e795124e0fea9829b13
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"f"}
+      - Name: g
+        Id: g=12f8ad51c52f37b8f8c25bb982c4e65d
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=b0f4bc520e11c56e05664f0b51a96fd7
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "g"
+        - Name: Text
+          Id: g=6daffd37df58d6f7dd2de92c06b377d5
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"g"}
+      - Name: h
+        Id: g=d1f96926acb79e74098400ba676e351e
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=36b84cf2d13751eec21e5af08567fe2c
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "h"
+        - Name: Text
+          Id: g=bf2eb1127a8fe763105d49e2c0aa3681
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"h"}
+      - Name: j
+        Id: g=633533745db0ad75722c7cfc108de64b
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=3cb2fcd8d5102ae9b7079dcd992d0203
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "j"
+        - Name: Text
+          Id: g=1e8a9befe757ff62b45247290c305728
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"j"}
+      - Name: k
+        Id: g=ef438c001cdc6394cc49d8840b525924
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=9eb28b1cbaba42daa14485e71a0e9961
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "k"
+        - Name: Text
+          Id: g=dfd656fc4373b32b3c9af3128540c8e0
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"k"}
+      - Name: l
+        Id: g=c54f593a3b9424456a39d1eb9ad8a7fc
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=458a79e444adf7194e123161e83c876b
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "l"
+        - Name: Text
+          Id: g=009206289d96641a57afd8cf6021cbe7
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"l"}
+      - Name: LeftMargin
+        Id: g=eb2c4c28b01061a6174276cda70d4649
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 60.0
+      - Name: HorizontalGap
+        Id: g=1d14f06bac56cc6708f67fe47a628bb0
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+    - Name: KeysRow3
+      Id: g=f2fef9f75d866cd8d2967e242655298f
+      Type: RowLayout
+      Children:
+      - Name: LeftMargin
+        Id: g=2dc893f3d1dec3a03e3d8da0ca3162d9
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 160.0
+      - Name: z
+        Id: g=d690b35f4c40217f4a4fc4f5daef84b6
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=b5e2764758c84cce01e38941b728bc21
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "z"
+        - Name: Text
+          Id: g=6c6b40e76d09a446f22a01ecd441425e
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"z"}
+      - Name: x
+        Id: g=16ac47106391c605111ad8c665b777bc
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=3c3ae5ab4074a47d278e0be7f643ae4f
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "x"
+        - Name: Text
+          Id: g=cc988e74594441e8c6e4cdc986445bba
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"x"}
+      - Name: c
+        Id: g=cebe2625a257d12a956e7fb551be6a16
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=4e344cdab9cb0044908460ed780f92a1
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "c"
+        - Name: Text
+          Id: g=2974ae7f25b90a18bbf8feb84ca4801a
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"c"}
+      - Name: v
+        Id: g=23e3d12c81923ee2c7c551550fdcec09
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=fab6b31dd64e60372947bafb9f2241d7
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "v"
+        - Name: Text
+          Id: g=f66c4e4a7b1dfe8f9cd53d057afb75b1
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"v"}
+      - Name: b
+        Id: g=730c53dfb13703aa65047eb5d0d3b283
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=a90f20656850566acae62807909b968e
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "b"
+        - Name: Text
+          Id: g=23b11c5d094d2aeeaca25c27e5720a5f
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"b"}
+        - Name: ns=9;GridLayoutProperties
+          Id: g=b48a6f69a3a2e417e02f82dc87052253
+          Type: GridLayoutProperties
+          DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+          Children:
+          - Name: ColumnStart
+            Id: g=8864af6b0d4e19e7ccdf0efb8231c3b2
+            Type: BaseDataVariableType
+            DataType: Int32
+            ModellingRule: Optional
+            Value: -1
+      - Name: n
+        Id: g=502b0c976d3341cb64ae714538431ff2
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=9b6013c5ec7b903933e369e10a080e0d
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "n"
+        - Name: Text
+          Id: g=7598c4eed6155c6214cb2e2948086ecf
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"n"}
+      - Name: m
+        Id: g=90f1981414443b7a4e289f997122dfa1
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=35596c684d7cf595c30b4797470c3b96
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "m"
+        - Name: Text
+          Id: g=795be0e1c661297a9983b1d890b08ee6
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"m"}
+      - Name: HorizontalGap
+        Id: g=b8412cae3840a7c0241eb7b230f72e8c
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: Backspace
+        Id: g=11d0de98d53c2f4871c2388161192bc6
+        Type: BasicSymbolHorizontalButton
+        Children:
+        - Name: Symbol
+          Id: g=08ecf9339684735faf491cbeee671e62
+          Type: BaseDataVariableType
+          DataType: VirtualKeyboardKeySymbolEnum
+          ModellingRule: Optional
+          Value: 2
+        - Name: ImagePath
+          Id: g=6daf7a24a5c20459a37a18e97c17ada9
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          ModellingRule: Optional
+          Value: "ns=38;%PROJECTDIR%/res/Backspace_Outline_24x.svg"
+    - Name: KeysRow4
+      Id: g=9b3bb321e123ec36bd8c7ea58658560e
+      Type: RowLayout
+      Children:
+      - Name: LeftMargin
+        Id: g=47d7b24bd4445e617acf0d68a2638606
+        Type: BaseVariableType
+        DataType: Size
+        Value: 160.0
+      - Name: Space
+        Id: g=5f54ac2992e835ee8b6af8f3728d4244
+        Type: BasicSpaceButton
+        Children:
+        - Name: Text
+          Id: g=1fd7b7320f178c74115f67b4c7df67d5
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: LeftMargin
+          Id: g=874c552131d85bea9e01197d0658d50e
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: TopMargin
+          Id: g=4730c0cee4e7e961099535b05312c757
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+      - Name: Enter
+        Id: g=f89aa51347483336b52201126345eba1
+        Type: BasicSymbolHorizontalButton
+        Children:
+        - Name: ImagePath
+          Id: g=87a4110be421817f9c10a45ccfb6c128
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          ModellingRule: Optional
+          Value: "ns=38;%PROJECTDIR%/res/Enter_Outline_24x.svg"
+        - Name: TopMargin
+          Id: g=bd13135ed742f3d375b146d54bd1fde3
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: Width
+          Id: g=6314c97f987fd04d3925fca2cb8ecf00
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 150.0
+        - Name: LeftMargin
+          Id: g=912e48532d9d62212050772a8fe02096
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+      - Name: HorizontalGap
+        Id: g=99a69402af16c632db42c730b565caed
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: TopMargin
+        Id: g=4d6355d9ade95025f852807c64cc8341
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+  - Name: HorizontalAlignment
+    Id: g=27e55d11943f056f0dddfc1d197c26da
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=306b45c0a343679399b2b0df011f21b6
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+- Name: NumbersAndSymbols1
+  Id: g=05bbc73d678c5627bc49b4633d1e5572
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: KeysRows
+    Id: g=8538ff03e46e6555fc1b8f522f43b0ae
+    Type: ColumnLayout
+    Children:
+    - Name: LeftMargin
+      Id: g=f023958dcd0399eb026e8b086b34bd9c
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=9508b68c40290d4d4ee24904ac753d94
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: VerticalGap
+      Id: g=c6921a520592b2936a4582030c5cb439
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+    - Name: KeysRow1
+      Id: g=f87e4196796584edda4c8dcb48b8034e
+      Type: RowLayout
+      Children:
+      - Name: HorizontalGap
+        Id: g=a95ef3072391b97e1bb312f28f595e97
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: 1
+        Id: g=e1f18fa50d4749c4a4fbedd6a56a5415
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=27de9378de3cac5e62d982bd8351be9c
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "1"
+        - Name: Text
+          Id: g=114c859c7964893dd50921eab5bd6a70
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"1"}
+      - Name: 2
+        Id: g=3a684a7d2936e3fec638bb904f09d051
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=eeb1484efa8eb0c84987c96bf991e111
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "2"
+        - Name: Text
+          Id: g=71832f8dd128ded647d4bd87eebb5361
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"2"}
+      - Name: 3
+        Id: g=ae8afb1eb0ca8bb534f0d5f88f82772d
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=e4c894bf669199b4922f59d4b4f8987f
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "3"
+        - Name: Text
+          Id: g=e873f502a0114fdf87f766df7bd8a846
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"3"}
+      - Name: 4
+        Id: g=b09ae4cc53b90567e0bde34155a0f847
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=f7330377cce89721d2acde9d319b0dfb
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "4"
+        - Name: Text
+          Id: g=db15a45b83c6832184c210b81181e306
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"4"}
+      - Name: 5
+        Id: g=f3df8bf211656ef1ce9caac2ce254044
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=71d347142a3ba18b5ceb44ab92a34cdd
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "5"
+        - Name: Text
+          Id: g=2dc41710363666c58eb45b443f2a8e42
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"5"}
+      - Name: 6
+        Id: g=d15f3a1d59d097033e8eb0c7f77899c3
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=88412407c431812930be9fa4f5c026b2
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "6"
+        - Name: Text
+          Id: g=8401a44e7519efa9ed6e1951f6404db7
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"6"}
+      - Name: 7
+        Id: g=d52d7131ed4250a8df734bee79ce39d0
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=185e9df028e04f5e307329fed90ad0f0
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "7"
+        - Name: Text
+          Id: g=de814cf52823da454edb9d6d9524380b
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"7"}
+      - Name: 8
+        Id: g=ac14d34c978b8333b0ea2ff9f46cd054
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=792d113b1643f05e009b460c163902f0
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "8"
+        - Name: Text
+          Id: g=0a70ddd65c9fc3ca8727edd6f064bf94
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"8"}
+      - Name: 9
+        Id: g=49f2cb36a66b6bc5287bf94faf664f60
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=e655108dca675f80766c434db3d14030
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "9"
+        - Name: Text
+          Id: g=434c49ecd7fe766c19b28c44a0016cd4
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"9"}
+      - Name: 0
+        Id: g=31d65ff9b39422b6f795771b0b07fc21
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=052c28229840bd3b2a2fbe929da1a1bb
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "0"
+        - Name: Text
+          Id: g=3df24587dc7bef090323b368b125818c
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"0"}
+    - Name: KeysRow2
+      Id: g=8add650dd2e3538c129c9c7ae1588da7
+      Type: RowLayout
+      Children:
+      - Name: HorizontalGap
+        Id: g=f875f28118d574d6b1d723d5ac503a91
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: At
+        Id: g=88cc9b93dea938692297639703f4d4a4
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=6ca94853d50d9f55d39b9dd62e2f0ccf
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "@"
+        - Name: Text
+          Id: g=4073ba0847f2c0eda3581a3591eb5cd9
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"@"}
+      - Name: Hashtag
+        Id: g=541fb126895cbff5fff003467270dbe6
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=0eb7dab2b4b8d5c399299c4d726f7f21
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "#"
+        - Name: Text
+          Id: g=40c386abbf47d7f1faa642490c09e27d
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"#"}
+      - Name: Percent
+        Id: g=06eea1905caf1bce41ef46ff3182a82c
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=95050c824bb4583d3af26b1ee1268b74
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "%"
+        - Name: Text
+          Id: g=217f535a4625edf271d18a8fbc3b11f5
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"%"}
+      - Name: And
+        Id: g=e365a2a30c7a0f2a45bb879c8bf1e0f2
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=572dd05e282b4fcac3310ad6725721f8
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "&"
+        - Name: Text
+          Id: g=dd3c50fb8794ff9ecd5905178d46c8ff
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"&"}
+      - Name: Asterisk
+        Id: g=9e2ee0ed0470d3692affcce48a4e79a4
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=911d3c3ad29ee6d7030809256e1a1bf0
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "*"
+        - Name: Text
+          Id: g=0b9da3dbdea5c31df76c54b45721fc97
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"*"}
+      - Name: Underscore
+        Id: g=c4ad98c1e21f629c007dceed165ac9cc
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=f45aa4d5cd31555f88295df5ae5496b5
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "_"
+        - Name: Text
+          Id: g=8086834f7f8981fb599f04f92056dbd3
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"_"}
+      - Name: hyphen
+        Id: g=f498b3ea81a01bf10f54266aafff7899
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=8179e0a3c539b41157a1fd0d4e52ff01
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "-"
+        - Name: Text
+          Id: g=6db9961533833ca7836277a4988a8067
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"-"}
+      - Name: Plus
+        Id: g=789af22cdf6306ce9424a354efabe6ab
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=acf51bdca1027e54ff38cb5dc9cc0b0c
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "+"
+        - Name: Text
+          Id: g=e2d7167ea2e2a1848f5ea69b3c217e13
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"+"}
+      - Name: OpeningParenthesis
+        Id: g=d335401fabef64b7e9e0803b4ad68557
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=e00466ff394d39bafefd971346300184
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "("
+        - Name: Text
+          Id: g=5d31f7964ff8a31662aff89e00684056
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"("}
+      - Name: ClosingParenthesis
+        Id: g=f46bd05b24785e86f833c5a623e2dfbc
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=27c98f87a4d4e166c2338fd708a0ac70
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: ")"
+        - Name: Text
+          Id: g=52a1abe07a7051f8cfeb00ace341cbc2
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":")"}
+    - Name: KeysRow3
+      Id: g=d797bf09360263219ae2f209f783de5f
+      Type: RowLayout
+      Children:
+      - Name: LeftMargin
+        Id: g=3d33e558d0ab666d8a78468f237dcf84
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 160.0
+      - Name: HorizontalGap
+        Id: g=78bb122043b10cdafafccc345bff7fee
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: LessThan
+        Id: g=694adcab56b4b24fa0b1b4083ff78b0b
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=9546f3e758fa3c7de06e48f903db1c3d
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "<"
+        - Name: Text
+          Id: g=89515a85c47334347cf4a1eaadf848c4
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"<"}
+      - Name: GreaterThan
+        Id: g=633ff7518b83bbf8fdacaf918d3665ae
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=2dbb0ac8e360df6bb3fa95d2b3b8a796
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: ">"
+        - Name: Text
+          Id: g=6b3726a9b87cc31e9fa83c848b2511b0
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":">"}
+      - Name: Apostrophe
+        Id: g=05d18be48ff94ac49b23804c19e4e041
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=3e1ff9ef044cb08041f6cc83335022bb
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "'"
+        - Name: Text
+          Id: g=4a5a014d96eaa570ecd6e1c836475c32
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"'"}
+      - Name: Colon
+        Id: g=89da9bbf1991eece12360f99965b79e6
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=d82164a3ecba87c46c9051a4f0864f9c
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: ":"
+        - Name: Text
+          Id: g=508db602cc0669b0f691bdec02f2f4e3
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":":"}
+      - Name: Slash
+        Id: g=d6f8fdba87551a0825def108e31b738b
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=a583537a1b0155ead3df63ea4ad7c7bc
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "/"
+        - Name: Text
+          Id: g=c2019c54ab3b9ae6cb133a7967542544
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"/"}
+      - Name: ExclamationMark
+        Id: g=9ecff435fe92ffb8548d1d49ed5262b0
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=92c05de476046aab66025b1222057e70
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "!"
+        - Name: Text
+          Id: g=3c9f94226256aa531e900476d2a3c8bd
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"!"}
+      - Name: QuestionMark
+        Id: g=eef8e6e84fac94e97c10a87f0a9b6cd5
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=358b01ce55a66dda2dd83a23b6216c41
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "?"
+        - Name: Text
+          Id: g=11233159f80e2e3ea775470e23ac53b5
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"?"}
+      - Name: Backspace
+        Id: g=af03d7b8033aee12d550da6ed122c076
+        Type: BasicSymbolHorizontalButton
+        Children:
+        - Name: Symbol
+          Id: g=9fccb6a58e9681187eaa267e66802124
+          Type: BaseDataVariableType
+          DataType: VirtualKeyboardKeySymbolEnum
+          ModellingRule: Optional
+          Value: 2
+        - Name: ImagePath
+          Id: g=5c1a0395516671702b1e90a932b3957f
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          ModellingRule: Optional
+          Value: "ns=38;%PROJECTDIR%/res/Backspace_Outline_24x.svg"
+    - Name: KeysRow4
+      Id: g=39652b196004477eaf2994cb38f029b2
+      Type: RowLayout
+      Children:
+      - Name: LeftMargin
+        Id: g=b07d19c8cec5280562b144542dd7f3c2
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 160.0
+      - Name: HorizontalGap
+        Id: g=57c258869a8775a7408a493ac967eb2f
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: Space
+        Id: g=93e54051ec0f993598d8b7b0d644f727
+        Type: BasicSpaceButton
+        Children:
+        - Name: Text
+          Id: g=78b598a1b3a41ccd1c77333d6bbc69d7
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+      - Name: Enter
+        Id: g=bf003f1af5e91cfb37608221c897f85a
+        Type: BasicSymbolHorizontalButton
+        Children:
+        - Name: ImagePath
+          Id: g=c06c5cf132dc11f0b9fbfb04fa4e7f64
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          ModellingRule: Optional
+          Value: "ns=38;%PROJECTDIR%/res/Enter_Outline_24x.svg"
+  - Name: HorizontalAlignment
+    Id: g=1bd26c9de611255537d16589a4bcd3d4
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=af5bc5d77a1ab998b2d1208ae4d1b41a
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+- Name: NumbersAndSymbols2
+  Id: g=3c1f465d9f374fb3f63bc9ae1c0ecd09
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: KeysRows
+    Id: g=55f5ac9a1a315fdaf7febfa7649f88d4
+    Type: ColumnLayout
+    Children:
+    - Name: LeftMargin
+      Id: g=47663c833a9603cdb4be104242f1163a
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=416cc867ee99ec466d6dfe89f00d2eb5
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: VerticalGap
+      Id: g=b053c42d3f16d7d93389465185d8057b
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+    - Name: KeysRow1
+      Id: g=601ad6f2f8ee211d5a63d6093f0b6348
+      Type: RowLayout
+      Children:
+      - Name: HorizontalGap
+        Id: g=0941062824b16012e2ab5f1cd28f5561
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: Tilde
+        Id: g=f2b89d7ab792e0abdf98e1e88ca6dabe
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=e3909001bf145ea1c42d48ed69177356
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "~"
+        - Name: Text
+          Id: g=3eb5f08772dce681f637afa3ae5d764d
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"~"}
+      - Name: Accent
+        Id: g=ae5d9f1a607de461a55bce9b62f88d1d
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=a94afd4a747fdc62dfc58cc6e4efa5f4
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "`"
+        - Name: Text
+          Id: g=2ddb7b5566eb47212bae84e48435da0a
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"`"}
+      - Name: Pipe
+        Id: g=b51ba3cf58cb4b494fa739c4e6faa35c
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=47ebc2a81f7d4a021fd49cecd6d7ccf9
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "|"
+        - Name: Text
+          Id: g=2b5db6ae3d882b97da1c2550a34c4bf8
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"|"}
+      - Name: MiddleDot
+        Id: g=c614133eb93068b40d36aabb3d0ff0bd
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=4c1ec1dc0aee2cd25588264c95fc6764
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "·"
+        - Name: Text
+          Id: g=0d568792909424841f6f6196e24b20cb
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"·"}
+      - Name: SquareRoot
+        Id: g=1661c29c5e8261a0633188720a3bb4b6
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=492fefc1bae6515d12a17fa7f46d74e3
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "√"
+        - Name: Text
+          Id: g=cae19b60dbcd8b0a43169dce59d0f91d
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"√"}
+      - Name: Division
+        Id: g=5744d663c01b35feba879f7260fbadc9
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=6a9305061f5f5d61f84a265ed307c966
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "÷"
+        - Name: Text
+          Id: g=c1c416bcfe4c7a5bba60f9df41dc162f
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"÷"}
+      - Name: Multiplication
+        Id: g=19f87fc7f1b90136b39642fe19653831
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=c67e4bf1b6f49ee8546c88e7d0b877cd
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "×"
+        - Name: Text
+          Id: g=d5e9e0a1c0c4f4397a4c434ef7c15282
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"×"}
+      - Name: OneHalf
+        Id: g=41018502496cddda706a92162f52db73
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=7690db46c7dbff2f2e8bd1839afed0c7
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "½"
+        - Name: Text
+          Id: g=68394dc8f7cdc4c02d0496320a0db0ec
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"½"}
+      - Name: OpeningCurlyBrace
+        Id: g=8bc3ac4ef3eb4bd7f819d02c6dbdfbe7
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=4a28d2b848f8b2a222e1827b90398439
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "{"
+        - Name: Text
+          Id: g=7d69fc9a9ebc566da733882e62159c7b
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"{"}
+      - Name: ClosingCurlyBrace
+        Id: g=6adc316af52ecca843ad2d51c054d1a1
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=a91df12282f2d8760ba1e13eda0b4977
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "}"
+        - Name: Text
+          Id: g=654d2d73d0cc9a787c24ea6574ab700a
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"}"}
+    - Name: KeysRow2
+      Id: g=c1a5c44a9787f37691037bb0191e28cf
+      Type: RowLayout
+      Children:
+      - Name: HorizontalGap
+        Id: g=9e3b2ce6785bc4957a46fb7ae87d2455
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: Dollar
+        Id: g=e46ece9e3db4cf279d2ee16d28a0391c
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=3f93d0aed08341930007388d46374c70
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "$"
+        - Name: Text
+          Id: g=9c58eac24ecee654d4070bcbf6cfa806
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"$"}
+      - Name: Euro
+        Id: g=cde576f906e1f5fc4e04cf65bd7df801
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=55da2b1792ba45d0b3cd6897d72cf1ec
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "€"
+        - Name: Text
+          Id: g=295daa85e01fdb812d47d9c4f97c684c
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"€"}
+      - Name: Pound
+        Id: g=2047a63ec71478684bf3190ee5dc3ea9
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=ac471ffc1c6baa732ba2f693d539e462
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "£"
+        - Name: Text
+          Id: g=4bd7345887ff8623e1bb563ecb08661c
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"£"}
+      - Name: Cent
+        Id: g=642745944761b34d30b9eb91bedc0293
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=f254b0c8bacdac7012c3e77c16a3d616
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "¢"
+        - Name: Text
+          Id: g=6d123d143e8c7b7816b3aaa0c56332a9
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"¢"}
+      - Name: Yen
+        Id: g=4bb18323bd509aa766a58b8eecd8f60e
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=2ecd63eb904af8dd3f470eb79238b24d
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "¥"
+        - Name: Text
+          Id: g=adc3d36a1e205278b9ffe8aaf1e01b5d
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"¥"}
+      - Name: Caret
+        Id: g=5b7b66c26f2a83357176e8d213e31b05
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=8a60bb4db5ebad27847c8df8df0dd2c1
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "^"
+        - Name: Text
+          Id: g=e61d6c8cfa64fd9f1b681e9eb3f5aeb3
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"^"}
+      - Name: Equal
+        Id: g=fb64c64cb6dc6aa5f0343ab4ba605473
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=908652e8b90c66cb8ad2835794d92fbb
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "="
+        - Name: Text
+          Id: g=521ed92d292d8f06e6c5ae6ed98eecfd
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"="}
+      - Name: Backslash
+        Id: g=9c7494ef5b368e75f77e7ca43d17d637
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=1bc887f23cd7d2eef59d461dca7ff293
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "\\"
+        - Name: Text
+          Id: g=b0cdfdbba14418d8ac4131e0e42255de
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"\\"}
+      - Name: OpeningSquareBracket
+        Id: g=6a058152edb98c59376783ff8325eb0d
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=b46e5944ad4d9c4eb3174f310e08ef28
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "["
+        - Name: Text
+          Id: g=295a22551496720a8960430a81080056
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"["}
+      - Name: ClosingSquareBracket
+        Id: g=4d68f08a24ccb4d5f1a16688193468b8
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=ec64e06b6305c0800c55bcb0f19d125e
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "]"
+        - Name: Text
+          Id: g=887b134209f2d906cf596c0ad2dcfbd0
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"]"}
+    - Name: KeysRow3
+      Id: g=d82189e6fbb45460685c595c0477e3b8
+      Type: RowLayout
+      Children:
+      - Name: LeftMargin
+        Id: g=ad89b43be7ad6ef5a4b02e7613ba9d82
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 160.0
+      - Name: HorizontalGap
+        Id: g=f881414531213ed754bba9899618545f
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: Trademark
+        Id: g=12cd0f3efa9a87a046c186e67ed545de
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=21999bad4e3f5b315344dc8c4a3018e3
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "™"
+        - Name: Text
+          Id: g=a19033074386c21205386a91a569a5db
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"™"}
+      - Name: LeftAngleQuote
+        Id: g=dd13a10b7b294ec3ab5ad778cf2b1cd5
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=14ceb6769afaf75d1c9556038c1ce2a3
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "«"
+        - Name: Text
+          Id: g=65658324570e959d66883c22e0d216de
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"«"}
+      - Name: RightAngleQuote
+        Id: g=6d7e0a636b8f6ef7d205450ec2d7f05f
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=b109f024542fe0416b47e15b25b2fdbd
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "»"
+        - Name: Text
+          Id: g=dd5fdc6ce18481b40345c688124cb882
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"»"}
+      - Name: LeftDoubleQuote
+        Id: g=5a0188a805279493e3fde0fe4db10e89
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=8f26fc0f1c8ae60c44feda68fcd077aa
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "“"
+        - Name: Text
+          Id: g=1fd6f45f9988a1470ff4b81c5af45219
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"“"}
+      - Name: RightDoubleQuote
+        Id: g=94295f5c44eccff2d4cf29fabfdc8714
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=02299af0458d041b7607f5e56dd5c72a
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "”"
+        - Name: Text
+          Id: g=37df1a6b36eced457abd26f9e000503e
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"”"}
+      - Name: Ellipsis
+        Id: g=0ea016697c52dc3958b06018bc4db98a
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=02bfe800c9abea6ab825c10be6dbdb31
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "."
+        - Name: Text
+          Id: g=9ac3985d90161a0e0df8b7cbc96ff362
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"it-IT","Text":"."}
+      - Name: Comma
+        Id: g=af0969eaa5f71f96b985aa61a33ff14d
+        Type: BasicTextButton
+        Children:
+        - Name: Key
+          Id: g=b0978669b0daa4499fa247c17429b4e8
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: ","
+        - Name: Text
+          Id: g=9b2493d7c226935113313b777caa75fa
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":","}
+      - Name: Backspace
+        Id: g=f9260f08fce70667dc4b93fc64c1a9a3
+        Type: BasicSymbolHorizontalButton
+        Children:
+        - Name: Symbol
+          Id: g=c52f34399893f3b5da7117ac4f63cac1
+          Type: BaseDataVariableType
+          DataType: VirtualKeyboardKeySymbolEnum
+          ModellingRule: Optional
+          Value: 2
+        - Name: ImagePath
+          Id: g=d816ba4e9fd1bb789d644075dfc30332
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          ModellingRule: Optional
+          Value: "ns=38;%PROJECTDIR%/res/Backspace_Outline_24x.svg"
+      - Name: TopMargin
+        Id: g=6b81e2169f6fe967688126c1b674a3f0
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+    - Name: KeysRow4
+      Id: g=ad0417f752a5806fdf86f41f48742b3e
+      Type: RowLayout
+      Children:
+      - Name: LeftMargin
+        Id: g=3143f59be9591e465919d4caf9d4eec8
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 160.0
+      - Name: HorizontalGap
+        Id: g=961dedcc690efa67d0c9dfa42cf7989c
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: Space
+        Id: g=df32296c13469f8ff12279678e8afc3d
+        Type: BasicSpaceButton
+        Children:
+        - Name: Text
+          Id: g=c038471d347aaf9303794c6e1d996f43
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+      - Name: Enter
+        Id: g=392df4363d8881d5f3ab68f8db38114c
+        Type: BasicSymbolHorizontalButton
+        Children:
+        - Name: ImagePath
+          Id: g=d9ce03d745859ebb962bdee593c1c942
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          ModellingRule: Optional
+          Value: "ns=38;%PROJECTDIR%/res/Enter_Outline_24x.svg"
+  - Name: HorizontalAlignment
+    Id: g=c7ec852cc5af4347adbc6a6d1532ff5b
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=55166abbabe3ea126f2525317fff11da
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3

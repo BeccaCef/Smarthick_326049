@@ -1,0 +1,341 @@
+Name: RemoteRecipeVar
+Id: g=915c4ed578d6c9d36f916a01167aae9a
+Type: FolderType
+Children:
+- Name: RecipeName
+  Id: g=1d1112579e010e9f336506de534eec6e
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "0"
+  Children:
+  - Name: DynamicLink
+    Id: g=54b06b83dbb6ebd2fd963126910d8395
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../NetLogic/MyRecipeLoader/Recipe"
+    Children:
+    - Name: Mode
+      Id: g=ded54ef42b70f1079e883e4ecf84611c
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Apply
+  Id: g=bdeb520b0e179c43e639ed4599386411
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: Result
+  Id: g=57b98405d7cc00bcab49eb1589bc7388
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=be9375af314f2ca312e6751d1bfe4932
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../NetLogic/RecipeController/Result"
+    Children:
+    - Name: Mode
+      Id: g=1bd3d37dfeab59320314a518e4315741
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: LastRecipeName
+  Id: g=e6b74a84d0fcc3ad26619870eb9536e2
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "0"
+  Children:
+  - Name: DynamicLink
+    Id: g=18fb4c8c62ab2b47c846b22e16878fb0
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../NetLogic/RecipeController/LastAppliedRecipe"
+    Children:
+    - Name: Mode
+      Id: g=0c5d7296a89b81e1a252b0646681c1b6
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: ApplyTransitioned
+  Id: g=7fde04f238da9354b15855750352b25f
+  Type: VariableTransitionEventDispatcher
+  Children:
+  - Name: Value
+    Id: g=84ed94884c9c6cbd7a0a0371e894ee2b
+    Type: BaseVariableType
+    DataType: Double
+    Value: 1.0
+  - Name: Transition
+    Id: g=9a934fd22d2f34136bea2880f6a2374b
+    Type: BaseVariableType
+    DataType: VariableTransition
+  - Name: VariableNodePath
+    Id: g=35f630b495282d1906ba2a80e1f32845
+    Type: BaseVariableType
+    DataType: NodePath
+    Value: "../Apply"
+  - Name: VariableTransitionEventHandler1
+    Id: g=67a13cc1fdf1b6235de359df7c1adee1
+    Type: EventHandler
+    Children:
+    - Name: ListenEventType
+      Id: g=95e8ed4ff6b247a3fcf5241ced754c3f
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/EventTypes/BaseEventType/VariableConditionEvent/VariableTransitionEvent"
+    - Name: MethodsToCall
+      Id: g=4e40d541ae4ed752ad566c975350db8c
+      Type: BaseObjectType
+      Children:
+      - Name: MethodContainer1
+        Id: g=b53890e07096270783b03f10e00ba019
+        Type: BaseObjectType
+        Children:
+        - Name: ns=7;ObjectPointer
+          Id: g=58e1c436d5c692b41ca14c26a507c892
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Id: g=13badc8926ba93abe7155c0f0670d837
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType"
+          - Name: DynamicLink
+            Id: g=bccd8ae961f1f10bfcd1ea1994e1421e
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../../../../NetLogic/RecipeController@NodeId"
+            Children:
+            - Name: Mode
+              Id: g=19701f5cf4b55ae7bb4e81a8f81e2392
+              Type: BaseVariableType
+              DataType: DynamicLinkMode
+              Value: 2
+        - Name: ns=7;Method
+          Id: g=8e360c3144cf9c09441ec28fc83a07a1
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "ApplyFromEditModel"
+        - Name: InputArguments
+          Id: g=b55ef164f9a88dba4df122765a1604fc
+          Type: BaseObjectType
+          Children:
+          - Name: ErrorPolicy
+            Id: g=aca5b2924f81e90a2d7bf0d56eccd4b1
+            Type: BaseDataVariableType
+            DataType: CopyErrorPolicy
+    - Name: EventArguments
+      Id: g=a0e3cce3be618262f557a9f45646b96c
+      Type: VariableTransitionEvent
+      Children:
+      - Name: VariableNodeId
+        Id: g=a79e671713700deb8ee134a4bef6d7df
+        Type: BaseVariableType
+        DataType: NodeId
+      - Name: NewValue
+        Id: g=78e5ef3a9b64fcf61ecf1911f82dea76
+        Type: BaseVariableType
+        DataType: BaseDataType
+      - Name: OldValue
+        Id: g=95482ea4c5b74869f71c96e2361735a9
+        Type: BaseVariableType
+        DataType: BaseDataType
+      - Name: EventId
+        Id: g=8c0191802704389f789baf7372e2c7c2
+        Type: PropertyType
+        DataType: ByteString
+      - Name: EventType
+        Id: g=67e3832329e463ac1135bac4c1edfadc
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceNode
+        Id: g=b79c9236ecefbb74e0bf70c9bcfef73a
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceName
+        Id: g=913694613e6c2729e6a6f6d09d865435
+        Type: PropertyType
+        DataType: String
+      - Name: Time
+        Id: g=8f2b90f4c2b8819a6d2f46b3c7ec79aa
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: ReceiveTime
+        Id: g=effdff51486afecf13cdfb274fd4e105
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: Message
+        Id: g=aaf708fc302b2efca4c20dbb2e346922
+        Type: PropertyType
+        DataType: LocalizedText
+      - Name: Severity
+        Id: g=d9bcb1045ae5acbb61e3cd14951b83a8
+        Type: PropertyType
+        DataType: UInt16
+- Name: ResultTransitioned
+  Id: g=1b068287b0f70002c334ca83b8e3c852
+  Type: VariableTransitionEventDispatcher
+  Children:
+  - Name: Value
+    Id: g=a2465441afbd376387a7d6e3ee922ed7
+    Type: BaseVariableType
+    DataType: Double
+    Value: 1.0
+  - Name: Transition
+    Id: g=e726536158627990ad9ae8ea86c9e9d7
+    Type: BaseVariableType
+    DataType: VariableTransition
+  - Name: VariableNodePath
+    Id: g=2c3310ca911a56d11a01e1c00b86be47
+    Type: BaseVariableType
+    DataType: NodePath
+    Value: "../Result"
+  - Name: VariableTransitionEventHandler1
+    Id: g=a05dbe9cfe2df3447577eed5f21bc6c8
+    Type: EventHandler
+    Children:
+    - Name: ListenEventType
+      Id: g=f5da899b9add697b5721f914fd1545ef
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/EventTypes/BaseEventType/VariableConditionEvent/VariableTransitionEvent"
+    - Name: MethodsToCall
+      Id: g=3d8c18387a2c818a6b7f6a220ec7b3fe
+      Type: BaseObjectType
+      Children:
+      - Name: MethodContainer1
+        Id: g=b940ae8a193ef5abf98badf287ff3d80
+        Type: BaseObjectType
+        Children:
+        - Name: ns=7;ObjectPointer
+          Id: g=c7eef005df3cc2a9c2aaf3cc928f0c1d
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Id: g=f58dcab1ab574434b452c2fcfdc44668
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType"
+          - Name: DynamicLink
+            Id: g=dc8ad674426de2fea2793f4d0ef4e1a6
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../../../../../Commands/VariableCommands@NodeId"
+            Children:
+            - Name: Mode
+              Id: g=bf0158a8588e39a50bb6d950fa6148cf
+              Type: BaseVariableType
+              DataType: DynamicLinkMode
+              Value: 2
+        - Name: ns=7;Method
+          Id: g=756d71c532b88de712d7f10c0b45e930
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "Set"
+        - Name: InputArguments
+          Id: g=9ed633ddf60b7fac353602e640c89a9d
+          Type: BaseObjectType
+          Children:
+          - Name: VariableToModify
+            Id: g=096fa53e8a9202ff55e1f29790138ede
+            Type: BaseDataVariableType
+            DataType: VariablePointer
+            Description: {"NamespaceIndex":7,"TextId":"SetVariableToModifyDescription"}
+            Value: "/Objects/Smarthick_326049/Model/RecipeName"
+          - Name: Value
+            Id: g=24f62512c77d010b284d9e001acfa131
+            Type: BaseDataVariableType
+            DataType: String
+            Description: {"NamespaceIndex":7,"TextId":"SetValueDescription"}
+            Children:
+            - Name: DynamicLink
+              Id: g=0be8bd488bd44f050440da5913536520
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../../RecipeName"
+          - Name: ArrayIndex
+            Id: g=bc7e4ea0a126f3c5ed32634f5a1b83cc
+            Type: BaseDataVariableType
+            DataType: UInt32
+            Description: {"NamespaceIndex":7,"TextId":"SetArrayIndexDescription"}
+            ValueRank: ScalarOrOneDimension
+      - Name: MethodContainer2
+        Id: g=9d25f9601d8b8318579cc2058bc0c252
+        Type: BaseObjectType
+        Children:
+        - Name: ns=7;ObjectPointer
+          Id: g=bd880742f9168053a8c551560fdba91c
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Id: g=f494fd54d638bf4396eb798933a2edd9
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType"
+          - Name: DynamicLink
+            Id: g=54674391caf7b3e7e44cd69f5f2f2ff9
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../../../../NetLogic/myQuery@NodeId"
+            Children:
+            - Name: Mode
+              Id: g=741885bf66c3b804ae29ea50a545aa2c
+              Type: BaseVariableType
+              DataType: DynamicLinkMode
+              Value: 2
+        - Name: ns=7;Method
+          Id: g=b7d2102e010e5b47e337e55e8f0dd2ad
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "SelectRecipeID"
+    - Name: EventArguments
+      Id: g=9415185cf69b6d62ef73c2329d6bf29b
+      Type: VariableTransitionEvent
+      Children:
+      - Name: VariableNodeId
+        Id: g=42d2d447d518cfadeae5d24d6b3d8a10
+        Type: BaseVariableType
+        DataType: NodeId
+      - Name: NewValue
+        Id: g=c73c1aca002d2c173cdd7074d2578804
+        Type: BaseVariableType
+        DataType: BaseDataType
+      - Name: OldValue
+        Id: g=417cc2f2c009698427163a3e7f4c2bac
+        Type: BaseVariableType
+        DataType: BaseDataType
+      - Name: EventId
+        Id: g=067ef5dd3cc4d0038a61695f8b425388
+        Type: PropertyType
+        DataType: ByteString
+      - Name: EventType
+        Id: g=59245f5fec10b1ca12a999c07d25de1a
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceNode
+        Id: g=7d68ca0ae23503ffb7cfa9d603d9a3a8
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceName
+        Id: g=f35dac3c80b4abfc595265d48551404d
+        Type: PropertyType
+        DataType: String
+      - Name: Time
+        Id: g=03d51298b5f7cc867d62d3f29b9cdd0e
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: ReceiveTime
+        Id: g=ff10fe76292e193e16662a8150357a6e
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: Message
+        Id: g=99c24b18881ad06fcfe97d8f4dcfe4bd
+        Type: PropertyType
+        DataType: LocalizedText
+      - Name: Severity
+        Id: g=578a02ac887498457e7559e83d09b0d8
+        Type: PropertyType
+        DataType: UInt16

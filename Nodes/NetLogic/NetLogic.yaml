@@ -1,0 +1,1204 @@
+Name: NetLogic
+Id: g=da29155b21900159b1753d4ab939209d
+Type: NetLogicCategoryFolder
+Children:
+- Name: ClockLogic
+  Id: g=db978fea5ffda728b83705b9bc325dbd
+  Type: NetLogic
+  Children:
+  - Name: Time
+    Id: g=c2191cc23de094bf72c6af6ebac1ca70
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Children:
+    - Name: DynamicLink
+      Id: g=2412b6ef6aff20184c468925bcc2c5a2
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/DateTime"
+      Children:
+      - Name: Mode
+        Id: g=c641efbde5c498b678d1c22377a77f64
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: TimeString
+    Id: g=305b6ca3871595df13822e781b2823d0
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+  - Name: UTCTime
+    Id: g=0f58224ecbe10194551fe899b472702f
+    Type: BaseDataVariableType
+    DataType: DateTime
+  - Name: TimeForFile
+    Id: g=d6d1dc35d81097d7bb3a18deff93abc9
+    Type: BaseDataVariableType
+    DataType: String
+    Children:
+    - Name: DynamicLink
+      Id: g=2ca5f9ac5b74548fa4eb53fe25ca6ec0
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/DateTimeForFile"
+      Children:
+      - Name: Mode
+        Id: g=f9c9051f9a9afd105fa6b9eca9c7f2b4
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Second
+    Id: g=bd80a876a9f88be430b5c8e9a0214e73
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: TimeStringShort
+    Id: g=b1f14ad89f778e7be3c7b9a0dd0ea7e8
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+- Name: AlarmNotificationLogic
+  Id: g=c0223cab34376d5609d7295d551753cd
+  Type: NetLogic
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Description: {"LocaleId":"en-US","Text":"Serve per contare gli allarmi attivi"}
+  Children:
+  - Name: AlarmCount
+    Id: g=2e36f2ef13a2e9e13d4d3b382f9d63f5
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: LastAlarm
+    Id: g=9db838d403c0c7c9262988707ffa606d
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=59994fd6d6e80ae764ac1e4cad83450e
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/EventTypes/BaseEventType/ConditionType/AcknowledgeableConditionType/AlarmConditionType"
+  - Name: AlarmCountChanged1
+    Id: g=0ed850790578dbe51ff92b9a69be3589
+    Type: VariableChangedEventDispatcher
+    Children:
+    - Name: VariableNodePath
+      Id: g=e6d379cb8fe6bcb997fe5328835357b8
+      Type: BaseVariableType
+      DataType: NodePath
+      Value: "../AlarmCount"
+    - Name: VariableValueChangedEventHandler1
+      Id: g=c6d8ddfb1c7b0d6b650d4a9464d496a5
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=663a03150ab7faafa2ec42ea76d6b1f0
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/VariableConditionEvent/VariableValueChangedEvent"
+      - Name: MethodsToCall
+        Id: g=9746fad9779ef8db6e7d4f654ee4b2dd
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=9bdfc5f3e6fdf41166e53c975cea7d93
+          Type: BaseObjectType
+          Children:
+          - Name: ns=7;ObjectPointer
+            Id: g=5a86b56affadea0a1908984bef9b1f5a
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=1bc496fbc4a03161268c8cbc6f58dfb5
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=9a916ef582056f5a34ecb69f6cbf2567
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../..@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=8112da0afb2099056ba29717b1990279
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                Value: 2
+          - Name: ns=7;Method
+            Id: g=83fb22c5c3302e4fe9db83d4a5b69395
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "InitializeAlarmObserver"
+        - Name: MethodContainer2
+          Id: g=f3f44d486bdbfdc8546f8e50d982169a
+          Type: BaseObjectType
+          Children:
+          - Name: ns=7;ObjectPointer
+            Id: g=9f8d8ed6a59a8e242b3e3c3844516e8c
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=1c7b0b4ef7e87d86b8ef588a9d22144f
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=cb7f6d649582d09f4148bff8a1803f68
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../../../../Commands/VariableCommands@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=22e55948fcc884165e100c4e0dddba8f
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                Value: 2
+          - Name: ns=7;Method
+            Id: g=c16ce71255e42474a529b8aafcc1dd95
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "Set"
+          - Name: InputArguments
+            Id: g=e7aaeaa8579267197947b62875002de4
+            Type: BaseObjectType
+            Children:
+            - Name: VariableToModify
+              Id: g=e4d1c25f440f0fc29b15254556aace32
+              Type: BaseDataVariableType
+              DataType: VariablePointer
+              Description: {"NamespaceIndex":7,"TextId":"SetVariableToModifyDescription"}
+              Value: "/Objects/Smarthick_326049/CommDrivers/ModbusTCP/PLC/Tags/HMI_allarmi_non_tacitati"
+            - Name: Value
+              Id: g=e59c8a84258b783eacd3d4bb60572e5f
+              Type: BaseDataVariableType
+              DataType: Int16
+              Description: {"NamespaceIndex":7,"TextId":"SetValueDescription"}
+              Children:
+              - Name: DynamicLink
+                Id: g=74428dd1db15fb1bf68f9142c0244617
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../../AlarmCount"
+            - Name: ArrayIndex
+              Id: g=0c331d2364c9ead01442ba658eff2c6f
+              Type: BaseDataVariableType
+              DataType: UInt32
+              Description: {"NamespaceIndex":7,"TextId":"SetArrayIndexDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=81587f5eeac2d4c8e745eefc3103a8ee
+        Type: VariableValueChangedEvent
+        Children:
+        - Name: VariableNodeId
+          Id: g=ce061504fdcbfcb67a60da4490e39c97
+          Type: BaseVariableType
+          DataType: NodeId
+        - Name: NewValue
+          Id: g=9c0884d233029f699f911ba724462016
+          Type: BaseVariableType
+          DataType: BaseDataType
+        - Name: OldValue
+          Id: g=d2de494b6d974fe49690f7864094dc69
+          Type: BaseVariableType
+          DataType: BaseDataType
+        - Name: EventId
+          Id: g=c7a3917da42f3dc2ae40584e393fb171
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=ec96e14f288a25df222e1c478755187b
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=9233931e5b6597d5fdd4b5f32b20072f
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=efbfb45e96c4c6ab3f7b5ad643e06f1b
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=07df59f1cfb80e24421e047342e18169
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=4090dacec62770680f16ab2aa76403a9
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=ee707ef197097fa2403657e7410f3697
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=c3533eb984d0c07444ba29c78f1a6ff4
+          Type: PropertyType
+          DataType: UInt16
+  - Name: AlarmCountTransitioned1
+    Id: g=52c82dc4f1c681554ddd9e93d4375492
+    Type: VariableTransitionEventDispatcher
+    Children:
+    - Name: Value
+      Id: g=f577d7d4f2a94240db59cbae75571ad7
+      Type: BaseVariableType
+      DataType: Double
+    - Name: Transition
+      Id: g=c85109889f3c121d00b888eae13e5876
+      Type: BaseVariableType
+      DataType: VariableTransition
+    - Name: VariableNodePath
+      Id: g=fa35b48dc10c2a8eaa793c45dd59bff7
+      Type: BaseVariableType
+      DataType: NodePath
+      Value: "../AlarmCount"
+  - Name: CountSeverity_1
+    Id: g=f8cf79bc1a29b81a358b178a839cb865
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: CountSeverity_2
+    Id: g=4c4af59eccc909b7b4b9be9fec07eb21
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: CountSeverity_3
+    Id: g=7ec410b2fce89b677d94e0f0879276ab
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Class: Method
+    Name: InitializeAlarmObserver
+    Id: g=7dc7e986a0611648f2813e6530fbbe35
+- Name: myQuery
+  Id: g=a05236c7125427510720de25ded11463
+  Type: NetLogic
+  Children:
+  - Name: RecipeName
+    Id: g=df2e87f1c3d09772b8d66bf6d5ea7b4d
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: NumRic
+    Id: g=1d462a61f89a9f7a0338306f347057b0
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Class: Method
+    Name: GetColumnValue
+    Id: g=6a736432ee873e19a5e62cd5ab1f1442
+  - Name: CreationDate
+    Id: g=1b60b454d69722dcdced4d05d9c241f4
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "1 gen 1601, 00:00:00"
+  - Class: Method
+    Name: ToggleFavorite
+    Id: g=421ed02c54a97a6d028e02635f3592aa
+  - Name: Favorite
+    Id: g=361f013897a4d920f4a14fbd8190d52f
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Class: Method
+    Name: ToggleIsFactory
+    Id: g=09a3192dca34b5194cb053a0a18d2488
+  - Name: rowCount
+    Id: g=e18e0311a2ae945a0968629fd8172170
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Class: Method
+    Name: CountRows
+    Id: g=0536c4b4a438be9df5dfd44e3b73d7ef
+  - Class: Method
+    Name: SelectRecipeID
+    Id: g=a02acb53774a3d07e839b752387c00cb
+  - Name: FindName_IdRicipePLC
+    Id: g=291de739fa9f5e842294b36f58403182
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=dc3575ab133c1ebb9d7f1fb7414d5896
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Modbus TCPIP/RecipeIdPLC"
+      Children:
+      - Name: Mode
+        Id: g=8c46595e6ee04623613b8aba2e8d4b99
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Class: Method
+    Name: OttieniIdRicetta
+    Id: g=0bddbd3f49b65a35f91d60a85fdd487b
+  - Class: Method
+    Name: OttieniNomeRicetta
+    Id: g=e299826dc91f4a782e8e9053967d68ec
+  - Name: FindName_RecipeName
+    Id: g=e3003ce773157812c2beab4f55394e86
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+  - Name: FindID_RecipeName
+    Id: g=d6b8d7a88655632f26587a7a0a8606bb
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+    Children:
+    - Name: DynamicLink
+      Id: g=ebdbb10a14216bf1134e1b95a84e7003
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/RecipeName"
+      Children:
+      - Name: Mode
+        Id: g=4539f8baa99b142fc4b75f7153ababaa
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: FindID_IdRicipe
+    Id: g=3a783bb2a42dd4569b30d707f512d417
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=0324de4cc6ec91d9a978955ca9daeb0c
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Modbus TCPIP/ActualRecipeIdHMI"
+      Children:
+      - Name: Mode
+        Id: g=37803ab4fa82369393c3feb33354e7cc
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: RecipeController
+  Id: g=e5ad51f9f0540a33d082c8a63805d8eb
+  Type: NetLogic
+  Children:
+  - Name: Result
+    Id: g=2d4c8885e3578c1feb5efb7fb1bc984d
+    Type: BaseDataVariableType
+    DataType: Byte
+    AccessLevel: Read
+  - Name: Message
+    Id: g=c9514f8e17545d68124d5983a40aba15
+    Type: BaseDataVariableType
+    DataType: String
+    AccessLevel: Read
+  - Name: LastAppliedRecipe
+    Id: g=0763e1ec6ecfc03b7d925d825247f041
+    Type: BaseDataVariableType
+    DataType: String
+    AccessLevel: Read
+  - Name: RecipeSchema
+    Id: g=aa0bdbf6fefd4453636e33f7e389546c
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=16c2f566e1e9793e83c7879b653ac4f4
+      Type: PropertyType
+      DataType: NodeId
+      Value: {"Id":2,"Namespace":27}
+    - Name: DynamicLink
+      Id: g=df79019b0196d72d9e8453e4a885ec10
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "/Objects/Smarthick_326049/Recipes/RecipeSchema@NodeId"
+      Children:
+      - Name: Mode
+        Id: g=46c81bd99449ad4fb883e6933154288a
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: CSVFile
+    Id: g=8f91ee1bce131b321096402fcdd52a5a
+    Type: BaseDataVariableType
+    DataType: AbsoluteResourceUri
+    Value: "%PROJECTDIR%\\CSV\\Recipes.csv"
+  - Name: CSVSeparator
+    Id: g=5a1e9626b010d3ef074d63f1192f63cb
+    Type: BaseDataVariableType
+    DataType: String
+    Value: ","
+  - Name: WrapFields
+    Id: g=fa19faaf5ce64df8874a4041c5723b24
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Class: Method
+    Name: Delete
+    Id: g=f398ac8bd7dff9b89fd6bb469ef3d6bd
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=7c361adf1ee58d75ef289552f4ee5726
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"RecipeName","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: Export
+    Id: g=74aca98819fce7b78223f68f99c71809
+  - Class: Method
+    Name: Import
+    Id: g=f0a9725d5e2ff1485f98b6b970c06289
+  - Class: Method
+    Name: ApplyFromDB
+    Id: g=9d91741fd3efe9a236dbf709a27b1e8a
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=0a2c728b8ce7d6308e9daa2638da29e2
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"RecipeName","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"ErrorPolicy","DataType":{"Id":40,"Namespace":27},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: ApplyFromEditModel
+    Id: g=36b8950ab2433eba956a046a39bf020e
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=d2a46b75813ab3273b0b39082721bb38
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"ErrorPolicy","DataType":{"Id":40,"Namespace":27},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: LoadFromPLC
+    Id: g=8dfe5bebd0c1ac6320f1a97811915aaa
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=d719e29e7dc625e4d9ff784ab76cecf6
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"ErrorPolicy","DataType":{"Id":40,"Namespace":27},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: SaveToDB
+    Id: g=ed85d30501cdd49edb60e2217a8f7d41
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=85519de368d5dc5447b0bc0acee270ad
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"RecipeName","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"ErrorPolicy","DataType":{"Id":40,"Namespace":27},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: SelectFromDB
+    Id: g=f588d65aca88993ab75d34e1ff6f81aa
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=5b0995041ff2919855ea03d8192603c5
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"RecipeName","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"ErrorPolicy","DataType":{"Id":40,"Namespace":27},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Name: RecipeName
+    Id: g=c9e41d7f600f982d8748d90de37f4cc3
+    Type: BaseDataVariableType
+    DataType: String
+    Children:
+    - Name: DynamicLink
+      Id: g=c1d148e6a52318c988ea4982683ff178
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../MyRecipeLoader/Recipe"
+      Children:
+      - Name: Mode
+        Id: g=11941756fc31308ac2d62058f3bceb3d
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: ErrorPolicy
+    Id: g=87ca144fa53cb8b75c44f1b971e2c379
+    Type: BaseDataVariableType
+    DataType: CopyErrorPolicy
+  - Name: ApplyFromDBTrigger
+    Id: g=55f48b3765ad0642a460531e04c1fa30
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: ApplyFromEditModelTrigger
+    Id: g=289ec5ccf3abd1fcfe4b6fd3ac5bb64d
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: DeleteTrigger
+    Id: g=21975ec16d9dac78e1ef766963e63023
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: ExportTrigger
+    Id: g=e072df3ea6a676bdaedfbe009f1b96ec
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: ImportTrigger
+    Id: g=038e079aa058c0adc391cde73e3d7d9d
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: LoadFromPLCTrigger
+    Id: g=eccee35815d203a7975334591d3db36a
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: SaveToDBTrigger
+    Id: g=98ac3f683659eba5e1fa02b68d3d2495
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: SelectFromDBTrigger
+    Id: g=16ec72db4784ff4292878c5d05f59f9f
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: RecipeControllerCreatedAndSaved
+    Id: g=18900830dbf49a9ada4f85f8bb50677a
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipeControllerCreatedAndSaved"}
+  - Name: RecipeControllerDeleted
+    Id: g=1e591203e15694bf2ff1b8c9afec02f1
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipeControllerDeleted"}
+  - Name: RecipeControllerEmptyRecipeName
+    Id: g=76eefa133673685ae47b813566e6582e
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipeControllerEmptyRecipeName"}
+  - Name: RecipeControllerRecipe
+    Id: g=dd5d0334cd62c9684de3cb8bc22390d7
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipeControllerRecipe"}
+  - Name: RecipeControllerRecipeApplied
+    Id: g=edc0d4482c2c32e04229b4601c427e26
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipeControllerRecipeApplied"}
+  - Name: RecipeControllerRecipeLoaded
+    Id: g=94a0dd2712fb5f3b161784666b2ff8a2
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipeControllerRecipeLoaded"}
+  - Name: RecipeControllerSaved
+    Id: g=19a524048b5128d94a43877688520feb
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipeControllerSaved"}
+  - Name: RecipesEditorRecipeSchemaNotFound
+    Id: g=3818b727f418258c65b8f3c017c5fbae
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorRecipeSchemaNotFound"}
+  - Name: RecipesEditorRecipeSchemaNotSet
+    Id: g=3858e32c42cf77cd2984503a849ef1ee
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorRecipeSchemaNotSet"}
+  - Name: RecipesEditorRecipeNotFound
+    Id: g=21b83b1045dfc2d87231e0be9879b3a0
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorRecipeNotFound"}
+  - Name: RecipesEditorNotARecipe
+    Id: g=c8e4336cb38f34941b3df971b16b06de
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorNotARecipe"}
+  - Name: RecipesEditorStoreOfSchema
+    Id: g=f1d246ffbd115e0a47449ac136e1bbad
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorStoreOfSchema"}
+  - Name: RecipesEditorNotSet
+    Id: g=07192678c8b8d402d1d5b870ebc78175
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorNotSet"}
+  - Name: RecipesEditorStore
+    Id: g=f0b9891ac2363183d8407a2793dec131
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorStore"}
+  - Name: RecipesEditorNotFound
+    Id: g=d5e5f3b915fb71965a0e23a678531aab
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorNotFound"}
+  - Name: RecipesEditorNotAStore
+    Id: g=e13ae6fc0efb53094213287f09cb5c44
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorNotAStore"}
+  - Name: RecipesEditorEditModelOfSchema
+    Id: g=9bd6b6da0e02b4339bb44f7e46d36996
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Value: {"NamespaceIndex":38,"TextId":"RecipesEditorEditModelOfSchema"}
+  - Name: RecipeIsApplied
+    Id: g=d63408fe5333dd9d78fdc55c5c1f1813
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: RecipeIsAppliedChanged1
+    Id: g=6c7d0a33dff395c5cdb63f0c7b7a9da2
+    Type: VariableChangedEventDispatcher
+    Children:
+    - Name: VariableNodePath
+      Id: g=a813581c264bc34de6df13b3d06e9ffb
+      Type: BaseVariableType
+      DataType: NodePath
+      Value: "../RecipeIsApplied"
+    - Name: VariableValueChangedEventHandler1
+      Id: g=5b7432b1d7da4e6ea80c2652424cb851
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=c009ae5e87ebee22adf21adf44a7da49
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/VariableConditionEvent/VariableValueChangedEvent"
+      - Name: MethodsToCall
+        Id: g=bc15e756298de1d0697a1a2e09494a51
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=3f417c90ac783b2b8ef5c6b55e8e139a
+          Type: BaseObjectType
+          Children:
+          - Name: ns=7;ObjectPointer
+            Id: g=8905927c30ee3e9cf1b502df504e19ef
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=d988a0d8694d5f967cc70595365ebd96
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=a8d5ea033bf879072fbd17a505d0acf6
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../../myQuery@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=73d4eb0122410c82092ea9874a600267
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                Value: 2
+          - Name: ns=7;Method
+            Id: g=22ec6a1943983227ea0b361ca44751be
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "OttieniIdRicetta"
+      - Name: EventArguments
+        Id: g=ecf80c6d9ae65d5b98823bad6788b1cd
+        Type: VariableValueChangedEvent
+        Children:
+        - Name: VariableNodeId
+          Id: g=e2db5aa68cb3cc3f7060a3eb0a2e392f
+          Type: BaseVariableType
+          DataType: NodeId
+        - Name: NewValue
+          Id: g=50d51fc59cb7c6586d9e1dcf8861ad9d
+          Type: BaseVariableType
+          DataType: BaseDataType
+        - Name: OldValue
+          Id: g=786ad7ebf2f77042ac6b61fbf65a44cb
+          Type: BaseVariableType
+          DataType: BaseDataType
+        - Name: EventId
+          Id: g=3f0831329e9cc96f695c0c8d8dbe65d2
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=cd78a47d674f1d9e8eb024ceb8707001
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=a0ac90127c68166093bce49f646233ef
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=ee55ec6b2c82a68bc2d7ad5379c9e1c4
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=a154e18ee161d85a319cc705e6901ceb
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=84942667aea15e9e2d57c21072893e06
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=3eccebde534e1077c8bbc27a5ca35fab
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=a2ca4ac274e4623c11b4754aab1e8295
+          Type: PropertyType
+          DataType: UInt16
+- Name: MyRecipeLoader
+  Id: g=5861beda942fe3afb5fec4407e192c3e
+  Type: NetLogic
+  Children:
+  - Name: Recipe
+    Id: g=c28e813d57678264f5e69010653bdb16
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: RecipeSchema
+    Id: g=adf04c5dd2a156a5f41b49e321ac93d3
+    Type: BaseDataVariableType
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/Recipes/RecipeSchema"
+  - Class: Method
+    Name: UpdateRecipeValues
+    Id: g=9cea4a1e80d09fb4f06637a6accbea3e
+- Name: AlarmHistoryFilter
+  Id: g=8cb93e352d38b697c406928efb1d0280
+  Type: NetLogic
+  Children:
+  - Name: From
+    Id: g=b0d7832bd724f97ec196da363b6846ae
+    Type: BaseDataVariableType
+    DataType: DateTime
+  - Name: To
+    Id: g=4b965a7ec77734da94708c0652dad31a
+    Type: BaseDataVariableType
+    DataType: DateTime
+  - Name: FilterHours
+    Id: g=5c86f256fb4320634f456d30db222509
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 1
+  - Class: Method
+    Name: UpdateFilterAlarmHistory
+    Id: g=ed680e93a45a6e8944d9ff1ed80f61ed
+  - Name: CustomFilter_FROM
+    Id: g=5be46ce1d66c7d86b9e39b440881591d
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Children:
+    - Name: DynamicLink
+      Id: g=475ae0e06a0b53ac9bf0a7ad39fb1113
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/AlarmHistory_CustomFrom"
+      Children:
+      - Name: Mode
+        Id: g=34d5738c1b5fda551cfd8c327e08270b
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: CustomFilter_TO
+    Id: g=01b1883363824d0e0d0720f17f6aeed8
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Children:
+    - Name: DynamicLink
+      Id: g=418bf50d740a198b0c3917ff047488ae
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/AlarmHistory_CustomTo"
+      Children:
+      - Name: Mode
+        Id: g=b8430ae94b31743372ea54ac6251ad8e
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: FtpServerLogic
+  Id: g=b4cabc5e02bdc483cc92211ef021077e
+  Type: NetLogic
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Children:
+  - Name: IPAddress
+    Id: g=74a5bd0b75afc771edc540c3ff1615c0
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0.0.0.0"
+  - Name: Port
+    Id: g=e2e9039791473ad70279b050e2bf849d
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 21
+  - Name: FilesystemRoot
+    Id: g=a1fddade885b0917bf0fd93cc358eafd
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Value: "%PROJECTDIR%\\"
+  - Name: MinimumPASVPort
+    Id: g=0427eb17dec486188df0caee9fa187e5
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 1024
+  - Name: MaximumPASVPort
+    Id: g=2644257d51ebc2a33a56a74e065c3368
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 1100
+  - Class: Method
+    Name: StartFtpServer
+    Id: g=f32abe1c99be2444105c767b0139d67b
+  - Class: Method
+    Name: StopFtpServer
+    Id: g=33fd0df1011dd058e34a09bb8305cd78
+  - Name: Username
+    Id: g=2f95e4e9bb6ed6efe6d21c009c5b43d6
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "admin"
+  - Name: Password
+    Id: g=11a7503b83ab9e46a48c54d49ce91589
+    Type: BaseDataVariableType
+    DataType: Password
+  - Name: ServerCertificateFile
+    Id: g=9223461cd8bbd89c43548e7157de52a2
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+  - Name: ServerPrivateKeyFile
+    Id: g=e15fd9fd8fb0eb45f7c982383bd01df7
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+  - Name: UseFTPS
+    Id: g=8c933afbc101db55205ea88b5ece2516
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: ns=21;LibraryReference
+    Id: g=54387211b2c810207ea93c27dd172369
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 21
+      },
+      "Body": {
+       "libraryGuid": "f0701375ee41467993d632db6a8fdaa5",
+       "objectGuid": "beeca82c72c3a39a5518d7152345766a",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }
+- Name: ArrayOfBitToWordConverter
+  Id: g=42bfc6140fa1eb9955170a54785d4c18
+  Type: NetLogic
+  Children:
+  - Name: ArrayOfBool
+    Id: g=51b5584d3cd994ca6cfbae6d37a8e514
+    Type: BaseDataVariableType
+    DataType: Boolean
+    ValueRank: OneDimension
+    ArrayDimensions: [192]
+    Children:
+    - Name: DynamicLink
+      Id: g=b1b9c8c5ea4fb6e2761cdce73ce0c0e3
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/LocalArrayEnableSensorBar"
+      Children:
+      - Name: Mode
+        Id: g=1db2508c530d58ed5ccf3ad934a98856
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word1
+    Id: g=1e9242f187ef018ab22506c33f2908c1
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=93977c592c63a49c704635835f7a2ed9
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[0]"
+      Children:
+      - Name: Mode
+        Id: g=19c75c40701be7f2bf0e4c75631c4545
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word2
+    Id: g=d747010fa9c55f7901c18d6752581b15
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=f517c834f15285d23b9ec7681625fd83
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[1]"
+      Children:
+      - Name: Mode
+        Id: g=9f9db8caaa0b46e72f5753ef8f4dba5e
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word3
+    Id: g=24923c92a9ea1ed4f5d2a560ef1113b4
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=f31ebe9f21c30649b896cad492ef0f79
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[2]"
+      Children:
+      - Name: Mode
+        Id: g=8c1f24dc3bee8a9500e92973a9e204b3
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word4
+    Id: g=562c16e29cb7dbcc63440098a67287f9
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=09228f8834fba920a69c5bd0364d3dd3
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[3]"
+      Children:
+      - Name: Mode
+        Id: g=50859c80286fa0aedaba31ccf74991d8
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word5
+    Id: g=4911129712faa46d191ec8ee6ce08557
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=8c1e6a785c2ddc1d14c6ec636f4f1065
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[4]"
+      Children:
+      - Name: Mode
+        Id: g=04c3680f70ba3ec3e6a5d8296a7a037e
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word6
+    Id: g=ad9f5eed674d476c0f22f873e6512d25
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=6c1dcf642dbad1542f1f272a8dc8a22b
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[5]"
+      Children:
+      - Name: Mode
+        Id: g=ada2eb6f7d864242d4adbd10f1b16cf8
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word7
+    Id: g=bde802e1a12a320076af3318abfcdbb0
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=36d05e6481dce3672ae1cb54b712a437
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[6]"
+      Children:
+      - Name: Mode
+        Id: g=f732a7ec17ba1c38ef817970d40154b4
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word8
+    Id: g=6a6ea194eab4c3f04f161287ecafd5f7
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=6459f549631f0ac77e3d07cf5f55416c
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[7]"
+      Children:
+      - Name: Mode
+        Id: g=8edf9d977bb3a8a59a648b0c75f5be83
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word9
+    Id: g=83d0393f78356b87a381bd3ce7064389
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=f417323887b8e773e4e8102db8cb2597
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[8]"
+      Children:
+      - Name: Mode
+        Id: g=feb5c7a111b0a7ee734c74b46ef15d45
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word10
+    Id: g=1b37f03ed65401bdbcea82f533f3c76d
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=b67e7bc3bca29e43a6fedbcbd746f777
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[9]"
+      Children:
+      - Name: Mode
+        Id: g=aa79f2dd7b94d8f676a703e66fe89fd1
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word11
+    Id: g=1adbd56b1a5e63f08d4fcd5207b80992
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=40365a234d9c4c7aea3670ea1b73d2c6
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[10]"
+      Children:
+      - Name: Mode
+        Id: g=c9be23a724c0b35fba9ae43e447bef16
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Word12
+    Id: g=a6bf3f880e4457b00dbcc9f589072644
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=beee98683fa26426f02146bf1233649c
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/M_maschera_fotodiodo[11]"
+      Children:
+      - Name: Mode
+        Id: g=2658e39b2db8f4bb6bfe08de83167689
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Class: Method
+    Name: UpdateArray
+    Id: g=104dcf731868bd3454931a32bc58d1dd
+- Name: Permanent
+  Id: g=db8a496d36282ade7b7ee34fd7c2a6f6
+  Type: NetLogic
+  Children:
+  - Name: Recipenum
+    Id: g=f3f404812cafebdd7bb8659d78f88283
+    Type: BaseDataVariableType
+    DataType: Int16
+    Children:
+    - Name: DynamicLink
+      Id: g=f916f607e1c9540511d236ecf706b730
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Modbus TCPIP/RecipeIdPLC"
+      Children:
+      - Name: Mode
+        Id: g=6190066e40ef617c754be6309038180d
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Recipetrig
+    Id: g=60b57bfc2a020693fe3446dfae5b06e2
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: DynamicLink
+      Id: g=7cc10b3fc3698f80bc073051d4602d58
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Modbus TCPIP/RecipeChangeRequest"
+      Children:
+      - Name: Mode
+        Id: g=74352addecc79c197738b8e431c267a8
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+- Name: UnusedTranslationKeys
+  Id: g=5a13b9f88c7bb035b63394813d8eae97
+  Type: NetLogic
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Children:
+  - Name: BehaviourStartPriority
+    Id: g=2c5f10490a3ba801bc3dc7aba455ecd9
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Name: LocalizationDictionary
+    Id: g=c2e0462df4af4ac7216ef18df9bb207e
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/Translations/LocalizationDictionary1"
+    Children:
+    - Name: Kind
+      Id: g=f04c9e0918b7386a3ebb98059384a82b
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/LocalizationDictionary"
+  - Name: RemoveUnusedKeys
+    Id: g=6c733359c6e2b51b0da7dcef7b775d62
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Class: Method
+    Name: SearchForUnusedKeys
+    Id: g=1da244b963579b19c4f005f72f31b986
+  - Name: ReportPath
+    Id: g=6a2901ac68c5576436b52108ce28ddd4
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Value: "ns=38;%PROJECTDIR%/UnusedTranslationKeys.txt"
+  - Name: ns=21;LibraryReference
+    Id: g=a69599399d88186485b3ff90af7befa2
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 21
+      },
+      "Body": {
+       "libraryGuid": "f0701375ee41467993d632db6a8fdaa5",
+       "objectGuid": "4ecc886710db27dcf55c6ed3a604fda9",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }

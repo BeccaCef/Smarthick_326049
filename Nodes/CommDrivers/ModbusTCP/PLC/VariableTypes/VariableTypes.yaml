@@ -1,0 +1,500 @@
+Name: VariableTypes
+Id: g=4f16cf561da747bfe04ddbd6401b1d94
+Type: FolderType
+Children:
+- Name: ATV_param_strutt_r002
+  Id: g=7bc781c4e7f440578d65b22744d1ac03
+  Supertype: TagStructure
+  DataType: ATV_param_strutt_r002
+  Children:
+  - Name: Value_list
+    Id: g=c5d4afc4cbae455f98c8e04f8f095c8f
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"lista dei valori (21 battezzati + 9 extra)"}
+    ValueRank: OneDimension
+    ArrayDimensions: [30]
+  - Name: Param_list_extra
+    Id: g=f141ba8307b649728fed475427a24fb7
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"lista degli indirizzi di eventuali parametri non standard"}
+    ValueRank: OneDimension
+    ArrayDimensions: [9]
+  - Name: ParamSub_list_extra
+    Id: g=ce6c8c96b62545adb91adb52f94b187a
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"lista dei sub di eventuali parametri non standard (solo CAN)"}
+    ValueRank: OneDimension
+    ArrayDimensions: [9]
+  - Name: Last_index_busy
+    Id: g=58712550ff1e4518bf211e2415515de9
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"indice dell'ultimo elemento usato della lista"}
+  - Name: Drive_type
+    Id: g=dd9ac2732bf74f5a8078ede1993e43cf
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"0=mai usato / 1=ATV320 CAN / 2=ATV320 MODBUS / 3=LENZE CAN"}
+- Name: Canopen_debug_strutt
+  Id: g=d0430d52c6db4eb1b32ae9042d5198f8
+  Supertype: TagStructure
+  DataType: Canopen_debug_strutt
+  Children:
+  - Name: Stato_master
+    Id: g=c0d1374c286b4534950ed4d486de5003
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Bus_load
+    Id: g=8856da97f2cd447d9b2da63fd0a882c3
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Bus_load_max
+    Id: g=7f0672b46a794325aa91b24597e56223
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Quality_rx
+    Id: g=6c98d7835fd6472f947ab6fbd92781ba
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Quality_tx
+    Id: g=6c4d2e06db3d4d36a2f44ec8201f15a5
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Quality_error
+    Id: g=b44fa87e85194312811464491f0daa39
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Quality_error_max
+    Id: g=9936748b5d23428294a161d1b93d94a4
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Reset_bus_load
+    Id: g=01a3f77b0ba04ed98ef865a4eceb4443
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Reset_quality
+    Id: g=11804231bf95479197e805dd66d9d7c3
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Mask_slave_remote
+    Id: g=916d4375a40b47b9b1b7286deee8d931
+    Type: ModbusTag
+    DataType: Boolean
+- Name: Speed_data_strutt
+  Id: g=aab9bf54225840549449f2dfd3790fc2
+  Supertype: TagStructure
+  DataType: Speed_data_strutt
+  Children:
+  - Name: Rrpm_max
+    Id: g=94219b546eb44aa49e79309ef71ff28b
+    Type: ModbusTag
+    DataType: Float
+    Description: {"LocaleId":"","Text":"rpm"}
+  - Name: Rspeed_max
+    Id: g=e09725f00a334115b9effba97a555e26
+    Type: ModbusTag
+    DataType: Float
+    Description: {"LocaleId":"","Text":"m/min o cm/min o mm/min o % o Hz o ???"}
+  - Name: RK_max
+    Id: g=d7ed0c327fd448fe96ee1dff18fa4043
+    Type: ModbusTag
+    DataType: Float
+  - Name: Rrpm_nom
+    Id: g=30034c9ab140485aa506f1a7707661bf
+    Type: ModbusTag
+    DataType: Float
+    Description: {"LocaleId":"","Text":"rpm"}
+  - Name: Rspeed_nom
+    Id: g=5b089b69ed074b298bb03567903a4a23
+    Type: ModbusTag
+    DataType: Float
+    Description: {"LocaleId":"","Text":"m/min o cm/min o mm/min o % o Hz o ???"}
+  - Name: RK_nom
+    Id: g=cf220de8459e4c14a484df4b734c5c24
+    Type: ModbusTag
+    DataType: Float
+  - Name: Rrpm_min
+    Id: g=6c09fb17bad04725a1ce93f63dd59447
+    Type: ModbusTag
+    DataType: Float
+    Description: {"LocaleId":"","Text":"rpm"}
+  - Name: Rspeed_min
+    Id: g=7997cde9c88b4346b878d483a09f1013
+    Type: ModbusTag
+    DataType: Float
+    Description: {"LocaleId":"","Text":"m/min o cm/min o mm/min o % o Hz o ???"}
+  - Name: RK_min
+    Id: g=73983ca108af4e25a60debcaeaeed710
+    Type: ModbusTag
+    DataType: Float
+- Name: Inverter_data_strutt
+  Id: g=be99e32d04a14c02b12036b455ef9f4c
+  Supertype: TagStructure
+  DataType: Inverter_data_strutt
+  Children:
+  - Name: App_rpm
+    Id: g=7fa5c99197314d5db6957e4203a43aec
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Rpm_read
+    Id: g=0cdfa4cf28d24f1d8eff49fa7e2e1a07
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Velocity_to_convert
+    Id: g=39e3f21a368b4761854d0a1fc11c8da6
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Write_velocity
+    Id: g=24b3eecf7cb74431a14514ddeb15ce9b
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Tune_data
+    Id: g=85d3e12304e644948dbbb60f6a77694a
+    Type: Speed_data_strutt
+    DataType: Speed_data_strutt
+    Children:
+    - Name: Rrpm_max
+      Id: g=2ec61bc7fce01154a0d853805f400e4d
+      Type: ModbusTag
+      DataType: Float
+    - Name: Rspeed_max
+      Id: g=f08e463a4b063940313e32e36b0a3fb2
+      Type: ModbusTag
+      DataType: Float
+    - Name: RK_max
+      Id: g=eb74edd6b4181751bcc41cb680d9be9c
+      Type: ModbusTag
+      DataType: Float
+    - Name: Rrpm_nom
+      Id: g=52a7f2d28f759fd39e9cd6b6e6b8c466
+      Type: ModbusTag
+      DataType: Float
+    - Name: Rspeed_nom
+      Id: g=67a2fd1f7c70af8cf1efcaf4b43fed8e
+      Type: ModbusTag
+      DataType: Float
+    - Name: RK_nom
+      Id: g=76e42532744bda685af35420395537cc
+      Type: ModbusTag
+      DataType: Float
+    - Name: Rrpm_min
+      Id: g=31269e79f473dac2bfa56d36556ed2fc
+      Type: ModbusTag
+      DataType: Float
+    - Name: Rspeed_min
+      Id: g=371b2999de596290c02abda437febdf5
+      Type: ModbusTag
+      DataType: Float
+    - Name: RK_min
+      Id: g=9ba4fe9f1cf0ab31913617357286669a
+      Type: ModbusTag
+      DataType: Float
+  - Name: Manual
+    Id: g=1f5c3cbd41c94d8288f3fe0a589a1f41
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Tune
+    Id: g=7f00d5117fab4c77b897410ad450d5c1
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Motor_rotation
+    Id: g=b9391e40c5284ec49a004a8d5e040ff5
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Button_Kmin
+    Id: g=eb984e14d16e41e89969936051458e54
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Button_Knom
+    Id: g=27efcacfb60a40cfbb0915f5bf1fa067
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Button_Kmax
+    Id: g=0a3b649b06764652a405d4efa6865c28
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Running
+    Id: g=048fd5ccebc74143a277f87bea2da639
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Fault
+    Id: g=a9c21235498e46fab326b7a8c32e6a9b
+    Type: ModbusTag
+    DataType: Boolean
+  - Name: Errore_code
+    Id: g=bc71cbe980804ebc95639a5d8294b273
+    Type: ModbusTag
+    DataType: Int16
+  - Name: CAN_node
+    Id: g=7de074f3e09c4403a497e86a73e40dc9
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Inverter_use
+    Id: g=2bd025f1f3b94c418a647eaa93a2cd40
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"0=non usato / 1=trasp / 2=vent"}
+  - Name: Speed_read
+    Id: g=c581a59d4dcc48af880c47b3427d6d75
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"di solito dm/min, ma dipende come fatta taratura"}
+- Name: ATV_pdo_strutt_r007
+  Id: g=aff0088055f5403093c14eb58faf3c23
+  Supertype: TagStructure
+  DataType: ATV_pdo_strutt_r007
+  Children:
+  - Name: Extended_status_word
+    Id: g=fabbb14e762f4aaab36efe72756e19cd
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"ETI"}
+  - Name: Digital_input
+    Id: g=ba21360beb9844adbfd6b75de7fd4930
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"IL1R"}
+  - Name: Analog_input_1
+    Id: g=37acd912d9bb4d6ab71a2ba31a1f3a9d
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"AI1C"}
+  - Name: Analog_input_2
+    Id: g=cdc7b74e01234f7d82d4184fe377477c
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"AI2C"}
+  - Name: Analog_input_3
+    Id: g=8c28c773a8624b7f97f3921571f69099
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"AI3C"}
+  - Name: Last_fault
+    Id: g=b518f212710e4846afe3cb522bfb7fcc
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"LFT"}
+  - Name: Output_frequency
+    Id: g=57c4ad0e970f41fd8d7e20187da807c1
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"NM1 (RFR)"}
+  - Name: Motor_current
+    Id: g=50770434d5004bd2a82c035246db21d9
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"NM2 (LCR)"}
+  - Name: Motor_power
+    Id: g=a4d3ed8aeee5422cbec9c67321d95214
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"NM3 (OPR)"}
+  - Name: Consumption
+    Id: g=923620223ba14ce198a355f09aa0151d
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"NM4 (APH)"}
+  - Name: Safe_torque_status
+    Id: g=ffb93153079341ed997f9a04c4f5f966
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"STOS"}
+  - Name: Status_word
+    Id: g=d772396caaf44a97b61bb7a32b737147
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"ETA"}
+  - Name: Control_effort
+    Id: g=97d035803d9049b4ac9f685baf7b2065
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"Control effort"}
+  - Name: Digital_output
+    Id: g=280162f2cb1b40a380ad64e580b518e8
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"OL1R"}
+  - Name: Analog_output
+    Id: g=5b2b762111844f1aaee7f04936e1cd8a
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"AO1C"}
+  - Name: NC1
+    Id: g=49c211095f5f4cd5870ffef64764a355
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"NC1 (?)"}
+  - Name: NC2
+    Id: g=8c1f7da8d4954b7885ab1bccf34093f5
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"NC2 (?)"}
+  - Name: NC3
+    Id: g=582d6179c5a84f0b98c91dbbfe14c6df
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"NC3 (?)"}
+  - Name: NC4
+    Id: g=ff3ec2f08a724114b9b89070b63eac9c
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"NC4 (?)"}
+  - Name: Control_word
+    Id: g=3e40a31f504245919d5ded74c4ee9b09
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"CMD"}
+  - Name: Target_velocity
+    Id: g=5f6623d4645b4d32b6a38a30577c6ec5
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"Target velocity"}
+- Name: T_M_NOC0401_2_IN
+  Id: g=cb9d57a966ef4226ac36f793827bb67a
+  Supertype: TagStructure
+  DataType: T_M_NOC0401_2_IN
+  Children:
+  - Name: HEALTH_BITS_IN
+    Id: g=e4fbbdbeaa9c4f139e11aa2bfac318c5
+    Type: ModbusTag
+    DataType: Byte
+    ValueRank: OneDimension
+    ArrayDimensions: [32]
+- Name: PID_plus_data_strutt
+  Id: g=9449eeee390d48e1b12d3ef06e25881e
+  Supertype: TagStructure
+  DataType: PID_plus_data_strutt
+  Children:
+  - Name: SP
+    Id: g=4b32ac06213344b59fd1148a539a8d6b
+    Type: ModbusTag
+    DataType: Int16
+  - Name: PV_anal
+    Id: g=07f69dfbe9fe48e68ab20e4939f8f7d9
+    Type: ModbusTag
+    DataType: Int16
+  - Name: PV
+    Id: g=443ae2222d044703aceeb0afd66572a6
+    Type: ModbusTag
+    DataType: Int16
+  - Name: OUT
+    Id: g=51e45961330c49588dc28fa0f611aad5
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Force_MAN
+    Id: g=df94f5fc84e44a4d9100b738d4249b75
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Out_MAN
+    Id: g=298fcf5cb96340ceae804ae8c21ca75b
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"valore (%) dell'uscita in funzionamento manuale"}
+  - Name: Kp
+    Id: g=3a5418cc0b014076b3491bdb449fcb21
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"-10000 / +10000"}
+  - Name: Ti
+    Id: g=a92a680660f44888b21ccbd59f91229c
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"100ms"}
+  - Name: Td
+    Id: g=ecf95d45d2db4df09d5b14a83f450f26
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"100ms"}
+  - Name: Sample_time
+    Id: g=26e5af1286b248efa622773df6097075
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"10ms Sample_time = Task_time * X"}
+  - Name: Out_max
+    Id: g=5c82d597c03445f2a1c01d0b38236fd1
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Out_min
+    Id: g=8c45694b4cd441afb02f8410956a7a58
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Option_derivative_on_deviation
+    Id: g=5b7b968245594c749b3fd21f981f3e63
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"0 = derivativa sul PV, 1 = derivativa sulla deviazione"}
+  - Name: Option_bumpless
+    Id: g=2dad1e8b8db54b559c0225709e625107
+    Type: ModbusTag
+    DataType: Int16
+  - Name: Tolerance
+    Id: g=e776a8c712c749f1a2052abf1fd7606e
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"tolleranza del PV rispetto al SP"}
+  - Name: PV_max
+    Id: g=d0e0655ab9ff4129a6a01d90c615736e
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"massimo valore ingresso (serve per scalare SP e PV in 0-10000)"}
+  - Name: PV_min
+    Id: g=317877cfea574ae4a7afcf5e7333f3ac
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"massimo valore ingresso (serve per scalare SP e PV in 0-10000)"}
+  - Name: Analogic_max
+    Id: g=f0e66d998a124c4fbbdd4dd1d6355eb8
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"analogica max"}
+  - Name: Analogic_min
+    Id: g=b04a2e723c00476e86718b786148f63f
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"analogica min"}
+  - Name: Spare2
+    Id: g=8340e5d186ff4a6981dc046847540b9b
+    Type: ModbusTag
+    DataType: Int16
+  - Name: PV_filter
+    Id: g=59f9d7bac6644d4da3fb08d568155c48
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"filtro sul PV per evitare cambi non possibili, analogica"}
+  - Name: Dead_zone_low
+    Id: g=72ac457fa8a74a7586d3ba4d2c5380fd
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"limite inferiore correzione lenta"}
+  - Name: Dead_zone_high
+    Id: g=c6adcc330dbc491bb5bf2e00954d77ad
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"limite superiore correzione lenta"}
+  - Name: Td_cut_band
+    Id: g=64b2c5488e3e41bab7123928c609f901
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"banda morta per la derivativa"}
+  - Name: Kp_multiplier
+    Id: g=2900031368304874a37d7f1be2d62c1a
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"moltiplicatore del Kp, per velocizzare risposta quando sono lontano dalla banda morta"}
+  - Name: Precharge_value
+    Id: g=1bab08b279494513a3bc881e1cb405ef
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"valore % dell'uscita che viene forzata finchè non si entra nella banda morta"}
+  - Name: Precharge_timeout
+    Id: g=6ce34f820f414d5185eaab77488da2d1
+    Type: ModbusTag
+    DataType: Int16
+    Description: {"LocaleId":"","Text":"tempo massimo di precarica (sec)"}
+  - Name: Spare
+    Id: g=99f7f557757c47e090ccf620f708e797
+    Type: ModbusTag
+    DataType: Int16

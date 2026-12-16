@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="16"
+   height="20"
+   viewBox="0 0 16 20"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="starting-small-button-home-security_BK.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="40.65"
+     inkscape:cx="8.0073801"
+     inkscape:cy="10"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     d="M6.32031 14.1797L13 7.5L11.8281 6.32812L6.32031 11.7969L4.17188 9.64844L3 10.8203L6.32031 14.1797ZM8 0.820312L15.5 4.17969V9.17969C15.5 11.4974 14.7839 13.6198 13.3516 15.5469C11.9193 17.4479 10.1354 18.6589 8 19.1797C5.86458 18.6589 4.08073 17.4479 2.64844 15.5469C1.21615 13.6198 0.5 11.4974 0.5 9.17969V4.17969L8 0.820312Z"
+     fill="white"
+     id="path1"
+     style="fill:#000000" />
+</svg>

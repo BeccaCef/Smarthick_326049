@@ -1,0 +1,36 @@
+Name: ModbusTCP
+Id: g=c50319d21c062f5ad178829107f6bda1
+Type: ModbusDriver
+Children:
+- Name: Protocol
+  Id: g=e503571633e28ed578022ce17fe95bd6
+  Type: BaseDataVariableType
+  DataType: ModbusProtocol
+- Name: SerialPort
+  Id: g=5af2e9088596b5955e2e70dd8ba6601d
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "COM1"
+- Name: Baudrate
+  Id: g=1ff871e64661046c54a4363a315174d6
+  Type: BaseDataVariableType
+  DataType: UInt32
+  Value: 9600
+- Name: DataSize
+  Id: g=e2dbbb32376170040f755be4260c58b4
+  Type: BaseDataVariableType
+  DataType: Byte
+  Value: 8
+- Name: Parity
+  Id: g=00e023b0ab1479f666e6d3f401eb8c48
+  Type: BaseDataVariableType
+  DataType: Parity
+- Name: StopBits
+  Id: g=339451bb455eeb602201ce11e65c6b96
+  Type: BaseDataVariableType
+  DataType: StopBits
+- Name: FlowControl
+  Id: g=7bce9178719b3f5b8fe96d9bbe9f8991
+  Type: BaseDataVariableType
+  DataType: FlowControl
+- File: PLC/PLC.yaml

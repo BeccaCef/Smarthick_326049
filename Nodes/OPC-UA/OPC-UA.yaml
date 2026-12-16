@@ -1,0 +1,54 @@
+Name: 'OPC-UA'
+Id: g=3cf40f0750136533f65e5fe8c59925f2
+Type: OPCUACategoryFolder
+Children:
+- Name: OPCUAServer
+  Id: g=fe0e32739a82d33e8821deda0727f0ea
+  Type: OPCUAServer
+  Children:
+  - Name: EndpointURL
+    Id: g=36c80602354a40039c98af8ced3902dd
+    Type: PropertyType
+    DataType: ResourceUri
+    Value: "opc.tcp://localhost:59100"
+  - Name: NodesToPublish
+    Id: g=c0ceb85a477b9da6b47daca5829439f9
+    Type: BaseObjectType
+  - Name: MinimumMessageSecurityMode
+    Id: g=6a93616f2e3bde509663ee8050b126e6
+    Type: PropertyType
+    DataType: MessageSecurityModeEnum
+  - Name: MinimumSecurityPolicy
+    Id: g=8f3c17818173ad3abcb8c5e6598cfb73
+    Type: PropertyType
+    DataType: SecurityPolicyEnum
+  - Name: MaxNumberOfConnections
+    Id: g=0cc0653d5f03c94f2e44694724df02ac
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 2
+  - Name: ManufacturerName
+    Id: g=47dda82cc4af94d5d417058ba1b18d10
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Cefla Finishing"
+  - Name: ProductName
+    Id: g=ad7bc34b728647a252d05a9bb1daef25
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Cefla Mito HMI"
+  - Name: ProductURI
+    Id: g=1373088b8bf976edda1f7fc32985e482
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "urn:Cefla:Mito_HMI"
+  - Name: CertificateIsExpired
+    Id: g=ff144d6486d6638ef55a4fe6712a8c3c
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: EnableAnonymousAccess
+    Id: g=7344dcfa0f1576003c6f7b875ccf8b5e
+    Type: PropertyType
+    DataType: Boolean
+    Value: true

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="29"
+   height="29"
+   viewBox="0 0 29 29"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="dashboard.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="28.034483"
+     inkscape:cx="14.5"
+     inkscape:cy="14.036285"
+     inkscape:window-width="2560"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Layer 1">
+    <path
+       d="M16.2881 0.687744H28.8125V10.0627H16.2881V0.687744ZM16.2881 28.8127V13.2122H28.8125V28.8127H16.2881ZM0.6875 28.8127V19.4377H13.2119V28.8127H0.6875ZM0.6875 16.2883V0.687744H13.2119V16.2883H0.6875Z"
+       fill="white"
+       id="path1" />
+  </g>
+</svg>

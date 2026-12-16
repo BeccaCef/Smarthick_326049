@@ -1,0 +1,14 @@
+Name: Screens
+Id: g=c65586acf8625be3e48ef6ed71b4525b
+Type: ScreensCategoryFolder
+Children:
+- File: Menu/Menu.yaml
+- File: Various/Various.yaml
+- File: 'GenericPop-up/GenericPop-up.yaml'
+- File: Home/Home.yaml
+- File: Alarms/Alarms.yaml
+- File: Recipes/Recipes.yaml
+- File: GeneralSettings/GeneralSettings.yaml
+- File: MotionSettings/MotionSettings.yaml
+- File: SpraySettings/SpraySettings.yaml
+- File: Test/Test.yaml

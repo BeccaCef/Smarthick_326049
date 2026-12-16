@@ -1,0 +1,2391 @@
+Name: Converters
+Id: g=fb64a65a000d269775af3a88af33e12f
+Type: ConvertersCategoryFolder
+Children:
+- Name: EngineeringUnitDictionary
+  Id: g=963c30d68b3629f5932fd02b07299155
+  Type: EngineeringUnitDictionary
+  DataType: EngineeringUnitDictionaryItem
+  ValueRank: OneDimension
+  ArrayDimensions: [0]
+  Value: [{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":0,"DisplayName":{"LocaleId":"it-IT","Text":"dm/min"},"Description":{"LocaleId":"it-IT","Text":"decimeter per minute"},"PhysicalDimension":12,"Slope":600.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":1,"DisplayName":{"LocaleId":"it-IT","Text":"cs"},"Description":{"LocaleId":"it-IT","Text":"centisecond"},"PhysicalDimension":4,"Slope":100.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":2,"DisplayName":{"LocaleId":"it-IT","Text":"SPM"},"Description":{"LocaleId":"it-IT","Text":"strokes per minute"},"PhysicalDimension":8,"Slope":60.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":3,"DisplayName":{"LocaleId":"it-IT","Text":"dSPM"},"Description":{"LocaleId":"it-IT","Text":"deci-strokes per minute"},"PhysicalDimension":8,"Slope":600.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":4,"DisplayName":{"LocaleId":"it-IT","Text":"%"},"Description":{"LocaleId":"it-IT","Text":"percentage"},"PhysicalDimension":0,"Slope":0.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":5,"DisplayName":{"LocaleId":"it-IT","Text":"dbar"},"Description":{"LocaleId":"it-IT","Text":"decibar"},"PhysicalDimension":10,"Slope":0.0001,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":6,"DisplayName":{"LocaleId":"it-IT","Text":"ds"},"Description":{"LocaleId":"it-IT","Text":"decisecond"},"PhysicalDimension":4,"Slope":10.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":8,"DisplayName":{"LocaleId":"it-IT","Text":"cm/min"},"Description":{"LocaleId":"it-IT","Text":"centimeter per minute"},"PhysicalDimension":12,"Slope":6000.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":9,"DisplayName":{"LocaleId":"it-IT","Text":"dC°"},"Description":{"LocaleId":"it-IT","Text":"decidegree celsius"},"PhysicalDimension":3,"Slope":10.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":10,"DisplayName":{"LocaleId":"it-IT","Text":"dHz"},"Description":{"LocaleId":"it-IT","Text":"deci-hertz"},"PhysicalDimension":8,"Slope":10.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":11,"DisplayName":{"LocaleId":"it-IT","Text":"dA"},"Description":{"LocaleId":"it-IT","Text":"deci-ampere"},"PhysicalDimension":7,"Slope":10.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":12,"DisplayName":{"LocaleId":"it-IT","Text":"daW"},"Description":{"LocaleId":"it-IT","Text":"deca-Watt"},"PhysicalDimension":14,"Slope":0.1,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":13,"DisplayName":{"LocaleId":"it-IT","Text":"dmm"},"Description":{"LocaleId":"it-IT","Text":"deci millimeter"},"PhysicalDimension":1,"Slope":10000.0,"Intercept":0.0}},{"TypeId":{"Id":239,"Namespace":1},"Body":{"UnitId":14,"DisplayName":{"LocaleId":"it-IT","Text":"cmm"},"Description":{"LocaleId":"it-IT","Text":"centi millimeter"},"PhysicalDimension":1,"Slope":100000.0,"Intercept":0.0}}]
+- Name: ImageRelatedToIdPage
+  Id: g=a07a2ebfd1351d9caea6a0736818e5e0
+  Supertype: ValueMapConverter
+  ReferenceType: HasComponent
+  Children:
+  - Name: ns=7;Pairs
+    Id: g=b540cdd235aa013531f3ab675497c3df
+    Type: BaseObjectType
+    Children:
+    - Name: Pair
+      Id: g=e23af6db29995e73a5f5232deeb66a56
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=fae644fe417acd945033a8b12659a644
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=78a3809293cc8b973df9d244b5a4fbe8
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=419a3c1feb8a59f20dd2421190b49879
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=e33064f737032bb901880df0437a1c22
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=69e18c2d652f5620473db2ef7d907f54
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Documentation/DocumentationPDF/IdPage"
+      - Name: Value
+        Id: g=236dd88da9b3a991860659ae5c5aaa00
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/documentation.svg"
+    - Name: Pair1
+      Id: g=e0a34d69d85f70d1e846f4f46affdad9
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=379093b21899d799760c3f6728f0f8da
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=47ca3202e0976f8ab1a66a47f33b7199
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=1df644e017081abf6787cb95f502dadd
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=f146f82f26230f2aced9672ac89ea571
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=aaad5e3b7a59396607a4ae2bdfd46de9
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/SensorBar/SensorBar/IdPage"
+      - Name: Value
+        Id: g=51bbba584c630899a7dc0fcdb07c84a1
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Pictures/big-menu-sensor-bar_BK.svg"
+    - Name: Pair3
+      Id: g=ddc04ea14a69d6c263c21dbbefcae0b1
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=1d150d35be2e2f95a774f46a7ed075d0
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=e1058e066918937e9ded86a5bbd998f6
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=a4064c17701f8904276ade2af40233f3
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=f68bc755a1c8c6967085511a0304c472
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=09e40129674de2ca10d930c66d021930
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DataControl/I_O/IdPage"
+      - Name: Value
+        Id: g=945178b7c90817e542a708b25e442510
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Pictures/big-menu-data-control_BK.svg"
+    - Name: Pair5
+      Id: g=cb716c10350d6c739ce27b91406089a2
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=c85e4863102e4c405a293e799dd37055
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=d9efdc43a1ea9f1c00b55bbcedf0bc7d
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=e14af153726cd7eda924b0f6d3618b67
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=0e6b70241b036ea84d6bcbd1f4bb4b6f
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=745b31cf689fb8258eaf8fdf1420a579
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/DeviceSettings/IdPage"
+      - Name: Value
+        Id: g=eb7bdb72012dd469889af4a356045432
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Pictures/settings.svg"
+    - Name: Pair8
+      Id: g=0bf960cfec123895986ebcea919d39b2
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=553e5bb1e51bfbfa2f14438a6d079981
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=a6a94351c70d2e141ac54788319f82a6
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=8acabe78df14b4c0eafbdb661ab3260a
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=d9bab1cdb8023ca8f0774cb85efdb81b
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=90fde521c89b347030426fe5c641509f
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Teleassistance/Teleassistance/IdPage"
+      - Name: Value
+        Id: g=a59d4df371837270c38705ecccdeecb9
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/satellite.svg"
+    - Name: Pair9
+      Id: g=ccc58d77769104fddcdbe49f78f328ae
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=33b916520e9218d98dc771aa22970ad2
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=9c5952938f29d7fd16cd5b6e1b0c281f
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=3db84c6f5f6bb3986ab01cebebccf8c9
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=8601055ff2c9b774ee3171cc8791ab07
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=787e967775e663af9d215b1e59126442
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/Conveyor/Conveyor/IdPage"
+      - Name: Value
+        Id: g=6663d23f237984c017253987d187f8e4
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Pictures/big-menu-sbandamenti_BK.svg"
+    - Name: Pair11
+      Id: g=2782737957764a8f4db254086a516653
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=275a3cbd86e25340c5e35acf2a0e09d3
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=0ab628bcf684008b5317b77ecd5f867b
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=5fce0e87744a7bfd894fc56c418168bd
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=e499c3da63ae9a347d55d3f47377cd52
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=0a3a392079fb4642664df1f999320c7f
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/Z-Axis/Z_Axis/IdPage"
+      - Name: Value
+        Id: g=d9cb5cd31ef189387be69af16109a77a
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Pictures/big-menu-z-parameters_BK.svg"
+    - Name: Pair13
+      Id: g=641f2fc71bc8ec59f5c5e49b6c2e1c18
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=5edc52a0509c048e68c3f761d3915de3
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=38ed9852a92346fdcaed78cfd15b19a9
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=77b6a65b9d07c62f8023a73f963213cd
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=6769bdccc1f97eb85b652e29f2cdb28d
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=ea904baa7589368ad0fd1ed1357032b8
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/SpraySettings/SprayGuns/SprayGuns/IdPage"
+      - Name: Value
+        Id: g=5e52c7aaf6132ad7c13081b980e7f49e
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Pictures/big-menu-spray-guns_BK.svg"
+    - Name: Pair14
+      Id: g=4675347acd9df74e0052baa9d43bef92
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=fc344e9d2c8e2292b0b49bc3218c2294
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=4d39cb9526615da85a167a14da7e64e2
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=4d99fd62cf1624737425bac9279e13d3
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=be7d1ab42c6877b7fb2287bf24a3c6b7
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=90a170bca717e043c55af43ceccd4f34
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/SpraySettings/Enlargements/Enlargements/IdPage"
+      - Name: Value
+        Id: g=a80f089ad5b1fea84559d69554950d44
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Pictures/big-menu-enlargements_BK.svg"
+    - Name: Pair15
+      Id: g=ee7135045a4322af03ce0c664584b205
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=703810dfb93955a8f48f55242547b83d
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=74a1a0abf52c51686a6393d31f78b039
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=6ff225794fe6e487f947d21b223538b3
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=f1e2931e6f5151fa3837843d11d059b7
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=f551857c5b9b07f14c7822daa435db7e
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Ventilation/Dry/IdPage"
+      - Name: Value
+        Id: g=3af54650c20be3302887fe4f2d771836
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Pictures/big-menu-ventilation_BK.svg"
+    - Name: Pair16
+      Id: g=867cf188b1c904e53707ce87ba3b81e3
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=40c596bac2ca77f88badca78785fe919
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=e976fa2298df8e849c271608ca3669d3
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=39485eedd6425aae50a3785b4a81ab54
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=dd41f1db78eaf79085d5f3384f6ff76e
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=d2589438b417e4de1a1f39480dfbd6bd
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/PartialStatistics/IdPage"
+      - Name: Value
+        Id: g=203f37f8b4bc2a4ba1edc2907d564801
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/statistics.svg"
+    - Name: Pair17
+      Id: g=9ec4ef664027d05a1bff20b23c0c8989
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=4e945807fe60b73874a54f022f9c5172
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=b059b27867dfebfea303d27d8b83d18d
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=d05495f86fe1cf30e3a531e15cfef245
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=01882998302ef967ede3460f09d5a26e
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=c328059ea86275808cb5df3235b8cfb9
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/CanStatus/IdPage"
+      - Name: Value
+        Id: g=62339ac13a035bb83cb7dbb3b15924bf
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/test.svg"
+    - Name: Pair12
+      Id: g=9491f48694e05563cb89340d64b707a1
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=39941968508d2e494c06c5a1f7a20da9
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=fc8c68fd7d3fe0aad87ac9265b192e9c
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=932d0e1df734af5960e92eda0d58a057
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=a920b24551a302995fd319bafacdf591
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=18c874b927dbbdca3559a9e293a51cd0
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/MachineConfiguration/MachineConfiguration/IdPage"
+      - Name: Value
+        Id: g=0f1dde077b5c6956e617722bad6aa56d
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/machine-configuration.svg"
+    - Name: Pair18
+      Id: g=daba19ef04799eefdbb147b762081ebb
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=e64ec11133e42554385d20060b080eff
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=c8b863c228a2b071a33e8a80503f33c2
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=c1381c92646363bdfe8ac16f3f55b8b6
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=291ec7ba1342c318311184d45bec0d0e
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=427f8cbe2127ded459e969053ce19f07
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/WorkParameters/WorkParameters/IdPage"
+      - Name: Value
+        Id: g=16186a50659c6e1dd33ed6d6147b18b6
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/work-parameters.svg"
+    - Name: Pair2
+      Id: g=e754d7b85ba7f5f81e63250e8dd0f347
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=a0d839d096b3651e9ff5c38435ddfbda
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=03920150a70327af7498ef76f7a2fd70
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=fb1cd2a9821beed904dded415572ad44
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=ebec0832858f837d8eb4864187f73a27
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=6908a91889d5d0334dfc95e4fa1c0cdc
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/ChangeColor/ChangeColor_old/IdPage"
+      - Name: Value
+        Id: g=40fa319b27d11bbae6ce0ea1dfff162d
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/change-color.svg"
+    - Name: Pair4
+      Id: g=896e894eefa7d721b50c504dc1b3b600
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=19118661cf04c082a9cc197f72032d14
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=57813ba23151c8d8e82c8d206b127c6e
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=3e70d37b43ee193e70f5c1d6e1ea1ffe
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=adafbddcb4774a1376d2b031c6680b98
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=a4221215853cf0cbf51d4e827abe7201
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/SpraySettings/GunsManual/GunsManual/IdPage"
+      - Name: Value
+        Id: g=a1eb627fdfb2a9340608181564979af5
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Pictures/starting-big-button-home-manual_GY.svg"
+    - Name: Pair6
+      Id: g=29d35657af6066e26446d4ed4b521431
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=b73407ddfffbfd8b33d3fe116cf0399b
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=a072f75f2ba0780b3b3c5647ef269e58
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=2191ca4bc6dd53e97bf5269679b2f142
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=885f41f2c93003e9c35dfbb4fdbabc76
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=bff9cd66810defb7e7af21cf277abc4d
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/AI_320/AiPage/IdPage"
+      - Name: Value
+        Id: g=1380ac451f2389cf7dfc15ea2d3d2735
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Ai icon.svg"
+    - Name: Pair7
+      Id: g=fcbab28df198940cd8b031001265a8db
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=8780757918ed911dbbdaccd202b8ec5e
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=ed77b2fc3ed7e0a70605029d24757a08
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=fff5e65c5e152658f2e29a93c9883e1c
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=6dede08017f52b4626b051824bc4a71a
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=4f748c25d11d67a9bc0ee1408011dfe3
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Language/ChangeLanguage/IdPage"
+      - Name: Value
+        Id: g=52c7171c54ae51b19cc9abcc8d6ec012
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Lingue.svg"
+    - Name: Pair19
+      Id: g=f3694c7f5b7e8e7ba5dc03526adef6e6
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=0e1e114dc0947a07b485706b2cfabe78
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: ExpressionEvaluator1
+          Id: g=9fce89b8513a0717c02e5cf462898475
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Id: g=3b296e69a7db1c503993146e2b5cedc6
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "trunc({0}/10)"
+          - Name: ns=7;Source0
+            Id: g=587c27102065efced1b9998267f39cbe
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=3c08a395e0343f5dd992a5a0013b07a8
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Filtration/Filtration/IdPage"
+      - Name: Value
+        Id: g=2e9bccdac0629beb59530b3b0b80d7d9
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        Value: "ns=38;%PROJECTDIR%/Filtration.svg"
+- Name: StateCircle
+  Id: g=453d245796553f10f49df6eae44fa5c5
+  Supertype: ValueMapConverter
+  ReferenceType: HasComponent
+  Children:
+  - Name: ns=7;Pairs
+    Id: g=8aa5c5e25a242fdb873bbf072f403325
+    Type: BaseObjectType
+    ModellingRule: None
+    Children:
+    - Name: Pair
+      Id: g=2e2a95b8526fbbcade159b59585cbc1e
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=f979566da7686faee3c376cac6dafa50
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+      - Name: Value
+        Id: g=6418d0d2d141e9e7e5d7766d7b56c23c
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: None
+        Value: "ns=38;%PROJECTDIR%/state-circle_red.svg"
+    - Name: Pair1
+      Id: g=73b3e705c8e5311b8b21f7ad96546b87
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=bd19b04e1bf5b542487efed0e0cd1c36
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 1
+      - Name: Value
+        Id: g=f8f15904004a47e533682325a54d2ed6
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: None
+        Value: "ns=38;%PROJECTDIR%/state-circle_green.svg"
+    - Name: Pair2
+      Id: g=8b33ed0bf82f5b23063a708f0cb9d58d
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=b07ca568ea7f814a044215f9d8529263
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 2
+      - Name: Value
+        Id: g=f5bee2a493151797bab71ed161740cfb
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: None
+        Value: "ns=38;%PROJECTDIR%/state-circle_orange.svg"
+- Name: InvIndexToInvName
+  Id: g=c097168bdf25a69db6a139b0f202d0bb
+  Supertype: ValueMapConverter
+  ReferenceType: HasComponent
+  Children:
+  - Name: ns=7;Pairs
+    Id: g=ad707f4d3f9bc4fbb6d5ca411ae2cc8f
+    Type: BaseObjectType
+    ModellingRule: None
+    Children:
+    - Name: Pair
+      Id: g=fffb15fc76020b9304bf09f04de9aabd
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=6bad1dffa453dc3448785ac48deb0441
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 3
+      - Name: Value
+        Id: g=d490556efe883ed56723ed7ce30a5b95
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "03_A201_Conveyor"
+    - Name: Pair1
+      Id: g=4df26d7ea980f7508a6631c37dfa3e5e
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=8d9b01581072bfebc7d064d1c47d2dd2
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 4
+      - Name: Value
+        Id: g=e897e73102a55d3db600411960d32d97
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "04_A331"
+    - Name: Pair2
+      Id: g=d36281f29551b58a01ccc24d7fafd665
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=05cf518d810317ce9079e2b37578de1e
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 5
+      - Name: Value
+        Id: g=06b909f79f0b575289dbccb5259dde83
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "05_A221_Carr_Avv"
+    - Name: Pair3
+      Id: g=fba8be043e6246e8da134a130041b383
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=60c22e4a9d4eb77adc6957847a563c8d
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 6
+      - Name: Value
+        Id: g=5a57c484965500795f94013362cff73c
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "06_A301_scarico"
+    - Name: Pair4
+      Id: g=3e396e32db5f752f2a23da3cfc7fb18e
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=4e57a541a94dd9e2dadabb72274157e6
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 7
+      - Name: Value
+        Id: g=c04b9f4af196c189d6c4afc9e53b93cc
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "07_A321_mandata"
+    - Name: Pair5
+      Id: g=a27c5f91c22cdd0f29144365403681df
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=da6d22aad589709f71872767cac4b1e4
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 8
+      - Name: Value
+        Id: g=2f3c43be0b05c01526ee2a3aefde19e4
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "08_A341_TrExt"
+    - Name: Pair6
+      Id: g=5bfabfae7659bfc4bd6c8ea46c7c570c
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=b4c973d47650d543c7dab397faddc28e
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 9
+      - Name: Value
+        Id: g=eddc7a5e5241578d7b2c4e5a138d16d2
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "09_A211_Flex_Depr"
+    - Name: Pair7
+      Id: g=ba2bb15378e73c8b64336b1d3be8971c
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=05a879fec2325c6e1fe433ab8db19395
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 10
+      - Name: Value
+        Id: g=e137b54e9252d9804243443ea8179c83
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "10_AXXX_Tr_out"
+- Name: InvIndexToInvIndexPDO
+  Id: g=6d131504e3d4e1833bc1287ed4a255f6
+  Supertype: ValueMapConverter
+  ReferenceType: HasComponent
+  Children:
+  - Name: ns=7;Pairs
+    Id: g=77eacb9b5d36083982032c87f99dbbbe
+    Type: BaseObjectType
+    ModellingRule: None
+    Children:
+    - Name: Pair
+      Id: g=b3b848548e2ab346c95c6874ec4c8312
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=44106dedcfb6ed227592eace7802500d
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 3
+      - Name: Value
+        Id: g=0f4b4e4f1e42fd2b70c3ad225a529104
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "03"
+    - Name: Pair1
+      Id: g=4f820c2b8b7453e7e5bad7f413929c7b
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=fcbf59cd078bf9f56bcf14b7ec02e26a
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 4
+      - Name: Value
+        Id: g=f7464119c37a6dd1a5cce03ad35a985a
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "04"
+    - Name: Pair2
+      Id: g=7ecb2dc1bfb7cae69cac2276598d3140
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=e10661365b2c822362b284c835c7804b
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 5
+      - Name: Value
+        Id: g=eb9f27eaa529a54f656d82e722d2fcef
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "05"
+    - Name: Pair3
+      Id: g=bc111ed446d9fd907a1d8022c55a14c7
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=bc4d7a3f9b3bb91c66e42955b3dd6b3e
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 6
+      - Name: Value
+        Id: g=2a9ff45c8aa1b7e70a76b19637d1765e
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "06"
+    - Name: Pair4
+      Id: g=c6b6de254a4b785dfa45c300b51a8704
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=53f131598460b4d0168c9eeeea733f8e
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 7
+      - Name: Value
+        Id: g=0a390825bf1f42d5a85ec79567a02880
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "07"
+    - Name: Pair5
+      Id: g=1b89800456a9948894f3d911403b4574
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=263fb4abda4c8b78736f688ccb1ad96e
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 8
+      - Name: Value
+        Id: g=4c7ed03da5350dc0d868d14d58010a42
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "08"
+    - Name: Pair6
+      Id: g=8ce3050aa601731064e9cf9332359ae4
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=10b64c90959c77fb5a45f8d5fe7ad7cb
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 9
+      - Name: Value
+        Id: g=f050d5dfa3e630fc298bd0afdea2da6e
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "09"
+    - Name: Pair7
+      Id: g=18ee153347e624c674e1144b7f4da041
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Id: g=465c8daf4e43f5a79038f0eaacc5b51e
+        Type: BaseDataVariableType
+        DataType: UInt32
+        ModellingRule: None
+        Value: 10
+      - Name: Value
+        Id: g=d4eb386cd915a1a6c25c9273c18475c3
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: None
+        Value: "10"
+- Name: PageIdList
+  Id: g=37e9afb51c633005cfa7195738f4fd14
+  Supertype: ValueMapConverter
+  ReferenceType: HasComponent
+  Children:
+  - Name: ns=7;Pairs
+    Id: g=6915df2f4973bebfe8222dbf63bb1d1c
+    Type: BaseObjectType
+    Children:
+    - Name: Pair
+      Id: g=b421b150d7c9bed6a073778bc8c01ba8
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=a564ecdf7b5287d3495ecd9176c936e9
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=a57cf8d7a95cd5ff3c7bc48086e01891
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/Home/Home/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=448c4a0b5c42803444550dcc8b7ca4c1
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=c28a9805360521b510d2795121d05f5e
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/Home/Home"
+    - Name: Pair1
+      Id: g=be2a1b4a7bc71c07fa785d152d2ce299
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=cfa96ef8b9026728b7fa7e467064f239
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=556546c952c71a171dbab0e610d222cd
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/SpraySettings/Enlargements/Enlargements/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=693b00a47f41e77402f17552de4ba78c
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=530e51566016a24b4402d2dd4eb204a8
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/SpraySettings/Enlargements/Enlargements"
+    - Name: Pair2
+      Id: g=eb58fe80468171a483250bba7eb5e8da
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=e9a73d77b5f45924a345f7bfcbbe2e2d
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=627940e4625075c3edf714ff5449259c
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/SpraySettings/SprayGuns/SprayGuns/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=07a9d0e58e9db1042a3696af0cd6cfac
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=56b8d92752425c660a9c0b89b7955055
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/SpraySettings/SprayGuns/SprayGuns"
+    - Name: Pair3
+      Id: g=aaa62fe45507131603423357d143a8ed
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=ef6bce5c72530d8287ce21ee5b5abfc2
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=a4fe4f3f4cc01fe7405caf7493a195d0
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/Conveyor/ConveyorSpeedSliding/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=fb7df53f9fe3d26174770708f17961a5
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=ff82998313adfc6073908535774db516
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/Conveyor/ConveyorSpeedSliding"
+    - Name: Pair4
+      Id: g=5a9ad2fe29e0df3116e5cf530005a5e4
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=adc6012d6ec9f489ceb3efb6757485c7
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=3f4c46e243088797af29124d04891a46
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/SensorBar/SensorBar/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=5d342f6bdc9f727d7c763d7db6eb01cd
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=2e64b3645e5569ca216cd4dd0035af64
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/SensorBar/SensorBar"
+    - Name: Pair5
+      Id: g=b697b47a7c71518ec1359e9167c0769d
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=d2d771c6985fb2fbbc9635edfb1c6a73
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=d4f6bb99f848d51019f3cdd9a05b59e6
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/DeviceSettings/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=906fe821d8a058fdad3580d2524d1832
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=4bcde62c946bc85a8c32c0ea39951116
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/DeviceSettings"
+    - Name: Pair6
+      Id: g=f044fa6682367eb23b65e31aed43524d
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=8a8269f11645eef14a10903907421f33
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=20ee35ef3cdd26cfa1e70ba80ef5a5a8
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/SensorBar2/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=fbce40b87ececc848f5cf24230169e0c
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=c3ccccb3dbc8a010fc3ce4c109fec526
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/SensorBar2"
+    - Name: Pair7
+      Id: g=9b070becd66b490a43a040139e382f86
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=9ff8b30e359ccce5adb5b43d84495f2f
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=a9b82ca7538c03e280db0df2cc1f45ae
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/Various/Bookmarks/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=6637205cc1bd9ca9943efe0a8f4a1ae0
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=bce12a0c07e0ac02dff7f2b8eff06026
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/Various/Bookmarks"
+    - Name: Pair8
+      Id: g=c9eda45dab25e826aa1005329ab06468
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=257c99256a1d5393cf72c271d5fa066b
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=2174eb5de9e66f3a04e30a61ac47d460
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/Alarms/ActiveAlarms/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=17effd0fbad614b9378e7ee29f6b03ce
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=45589634c92bb8221fe974056a439dcb
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/Alarms/ActiveAlarms"
+    - Name: Pair9
+      Id: g=144dcc44d06f9970930f3cbb00e051c0
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=76f3957aeb53370e1558abe4a2cb4638
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=c4db09e7b551b226cb1bffafbb5ac4ab
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/AxisParameters_GunsPosition/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=f17612f86ed1336c605b59ac7247d396
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=10500a2a364acf635d6d4808c2bf8db8
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/AxisParameters_GunsPosition"
+    - Name: Pair10
+      Id: g=ebe2db3cec02fc25b65961dd5f4b6f54
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=1c70b03aff1fc79f356de3c26132f65b
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=572dfcfbbb9b107c308275ca06fa77c8
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/Alarms/AlarmHistory/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=4ae2fb9c8d40e48aa19b4157c6452d51
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=e4e0b9240d881ed5ff8af1162acf84b3
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/Alarms/AlarmHistory"
+    - Name: Pair11
+      Id: g=80be7ea05624aed83604dbef72b49b40
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=c193740997f6d7e7665e96ed6843c857
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=b6745548a042126d97cf8f7898158bdb
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/AxisParameters_AxisZ/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=2ce6d0a4c1dc415a91d4db20925ee994
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=f68e44fc972b38a7fe68f31fba1564f0
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/AxisParameters_AxisZ"
+    - Name: Pair12
+      Id: g=72b83d1538e34b29bf893e586de7335b
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=79dce6dc50e7270b6750d0d036454f0a
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=48f52bcec2b3d84f1445bc31c5958c37
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DataControl/ServiceTrend/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=baecb5b6e103eea2884e10233922e0f4
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=711cce92955bf0f1230e7bc2d0719df9
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DataControl/ServiceTrend"
+    - Name: Pair13
+      Id: g=bc152937f6be1ca8a6028ebec896e01c
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=afc0f1b50d04422259ae9cb078a7c097
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=80a20a2e0cb978f2f9ca8f53d83af2be
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/TotalStatistics/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=fd0204682b2596e69e21ff65601ccef6
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=1ac3816f53ba9529cd448e75f1d0625c
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/TotalStatistics"
+    - Name: Pair14
+      Id: g=1724bbc1a87534ab6953770c04edaf3b
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=1d836e63217f37eca990865fd5483fb4
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=b6f662ec1a3220efd64dcf71e184d4e2
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/Recipes/Recipes/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=3025b2cb801d8ec042196b1dc4f045f6
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=867353aaedbe4dfe31491e1ded219d10
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/Recipes/Recipes"
+    - Name: Pair15
+      Id: g=be80de4ded274472a4089abe7dc9fe39
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=0a74d0cd5921c002603707f88d323129
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=ec61595a43cc0102845e595251e1dec4
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/Recipes/Recipes_edit/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=32d31f25610e09e2ab60d158bdb8c766
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=00e2c2c3e4abf29f44555b6ecabca089
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/Recipes/Recipes_edit"
+    - Name: Pair16
+      Id: g=a4b295e465db74ccc86097c36f25ef44
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=2a625a7223577b70b58aa0444e8a777a
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=4a40be232f47bacc4019283fcca42572
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/Configuration_AxisZ/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=778113e693e2aeddead2296ad4baefcf
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=f3c7e401b4429228c0197ed386656969
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/Configuration_AxisZ"
+    - Name: Pair17
+      Id: g=39ecd8707c44462f98cd646008408075
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=c9c72fed2734bb5be8ec635f76668898
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=3cedbafa82ba824ae7957130e2d02b05
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/Various/SplashScreen/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=8fddd0781c20504808f4620a90fb521a
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=c119f70c44cb8549b12e3ca4f0009682
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/Various/SplashScreen"
+    - Name: Pair18
+      Id: g=9996bb1167605e6ed751b0102d0c6c0d
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=773d57001a83063cc799853bdce44be0
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=ce475625414b0ad3604134b3392449e3
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DataControl/AuditTrail/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=9643201df4ed4d1b3239551d96a7abf0
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=2cbcd1a928c3a2d9a9f8f0c9021c3a6e
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DataControl/AuditTrail"
+    - Name: Pair19
+      Id: g=6935fb631c72d7f7f6bbfca70fd06236
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=637a6d0647d1a3c0d10b3aaac3956edf
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=0c1446d62ed9b831be2c8fe7154827a6
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Documentation/DocumentationPDF/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=397ce419069df19d0b259be1cfcbf2c2
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=5e6d8cc7a4ab1e0f344c46c435ce23e9
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Documentation/DocumentationPDF"
+    - Name: Pair20
+      Id: g=c27ddd088556a3f38b2c48dc1421c4d1
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=1fcd1d3c7e9698298f7ed0770472cb4c
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=1099388b04863a3d90423d6cf507f08a
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/DeviceSettings_2/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=46073302d851f4b5a543739abb2a9e56
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=0d43d4d41caa304748f21c02363af493
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/DeviceSettings_2"
+    - Name: Pair21
+      Id: g=61ec4f334a06f7be2af0e100c2a271c5
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=697e031c1d5968150a8fa761b90bb4ca
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=ef685b49a49532a5a6524640b744a2d5
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/Statistics/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=56e0ef86c8b76637fa751bdb826bc642
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=54b4bc70f3daa95e54efb8319d179185
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/Statistics"
+    - Name: Pair22
+      Id: g=c894bc00108094bfc4678a1a8d80d768
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=7b97683bd980b6fcf7a7a7d067ba0d77
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=b43c71b1d92a3f16fbeb5e4763d27222
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Teleassistance/Teleassistance/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=05225de565cb8b9a617206740ca96254
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=dccefe063c375e8fb0a9f60859b4bf69
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Teleassistance/Teleassistance"
+    - Name: Pair23
+      Id: g=fcdcfe4ef50803b6dd15f11dfc5ada59
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=cd0ab00b21f4c738e77a7f458819c271
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=c7dc9ffefb71d31ff65eab0013b3d077
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/eChart/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=d57e4bd78268312173299be5bed672ec
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=c379e30c02319a06817c49fcb100cf3c
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/eChart"
+    - Name: Pair24
+      Id: g=6f58ff4af024ad7e67df3382b802caeb
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=016514a2e2370b4e83bbf6a8be1b2e6c
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=504ef18b059abb3117c977ae3fc9c97f
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/eChart1/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=d277704f48483ceb4484d8c6bf1e37a1
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=3d8467f34169f023642c2bb289926e8a
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/eChart1"
+    - Name: Pair25
+      Id: g=7ed49d315bf5e8f9d18b5a789e72de7c
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=70c6245a6d645c0f1e4d0f6854d43f6b
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=5d2d24e83b4134e92057c58ce3e93ccd
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/CanStatus/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=c9829f70a0043f876a64e74adfea3f3b
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=71029aaea19ec0d084ccae49ecbfd338
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/CanStatus"
+    - Name: Pair26
+      Id: g=44fe2935d8c9ee1130bf52a54feba76d
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=90c89e25eddf1096bb9dbe2df051bbb4
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=7a8391740492b27b67c1edcf589cfa1e
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Ventilation/Dry/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=a91e3d6e0872d449003a39d4700a9ec8
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=9d89fbbf5c9019f6c85a13bb6c5d88d5
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Ventilation/Dry"
+    - Name: Pair27
+      Id: g=c48298f05bdbc88d7b6bc4429d7e7315
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=f9e8247c46569ad4365d980590062cd8
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=6aedafe25d0d687d61fbc4b348294812
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/Conveyor/Conveyor/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=e69a96ffdd6a9c5eba8ea945a8016811
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=53bdb1bf3edf743ed5765fae5d11ae0c
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/Conveyor/Conveyor"
+    - Name: Pair28
+      Id: g=fa05e2b82774269252e871128481381f
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=a231787f95f9629f9c9f989aa2d0aea9
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=ce4ad2c1ab39590c1b09e43713138596
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/BatteryPID/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=a80bc4d4094e6e011c7bb220069f7613
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=6a8b9a6bce1867a6c11b230297e47707
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/BatteryPID"
+    - Name: Pair29
+      Id: g=7a84d1483a5a48b1a5067cfb697232a5
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=dff05e55c7b59135b892774a2b32a81a
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=c16cf61484d66a358a47d587cac2142b
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/DischargeFlowRatePID/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=9cace31d2b59ad4aab588ef26a59d1a7
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=5191106a04a63bd1f8d3297550353867
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/DischargeFlowRatePID"
+    - Name: Pair30
+      Id: g=8e6ecb50d1bf78026198b0bd8a1e3e5b
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=5224da5e0d22c7313be06a1258fe4196
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=f6ad17eb1f04c78cea4413ce50f6ae28
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DataControl/I_O/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=3feeb13597655a641e9c4f7e45c84d51
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=2ccc22119195ee5c6bcbb24b07e135f8
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DataControl/I_O"
+    - Name: Pair31
+      Id: g=121e63f5ec8da670eb901979626700b1
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=7f32b27183138b0ed5a6ab896d098e31
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=98c7bd269d43fc01916747aca1cedb69
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DataControl/DriveDiagnostic/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=eba4a05fefd1cf28b61265631dad0427
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=91674477d2cab9ef957d270bfb5b4a30
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DataControl/DriveDiagnostic"
+    - Name: Pair32
+      Id: g=d92cf679849cc9b3018992c4c3757c47
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=48f566735778505e445fea518f75d687
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=ed501afa2c19ea0e530a8f663260b6b2
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/Skimmer_Scrubber/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=ffdcce1ba0a98e4fb1884d1f35db835f
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=1cb692f45e1d74b82e1e4da137c2ecd7
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/Skimmer_Scrubber"
+    - Name: Pair33
+      Id: g=556e23e7b60d24f58153dc19678d345d
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=5877f22cab8389873440d25e73ac60cd
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=aeaec5853118e5e1528ad9c1ca110bab
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/InverterParameter/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=fb050c637d6517537ecbecf0d1ff23f6
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=4985b8d332d3a1cb22dcc653b9b4ffe3
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/InverterParameter"
+    - Name: Pair34
+      Id: g=47116838fc9ad519c8c3f31c61220c6d
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=d12f62cfc64d42c5d2275ccb944b146c
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=8ce09a0a81644c106b7a1e8ebfe3823c
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/TuneSpeed/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=160293735ef5bece1d124a16cdaa69ae
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=4cddb87175bb6b2c47ebde27a50b1f6b
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/TuneSpeed"
+    - Name: Pair35
+      Id: g=2026d345302dd83c5d0c8dc971d8e192
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=044594cf8e7fb6dfae7efb6705ddafab
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=75294749cdc787f4e4036bc1fa1e5818
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Documentation/DocumentationVideo/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=6cbfb3d7efac4e55183dfa2fd948c15c
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=575a6ea08f062f497b3077e1792d5df9
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Documentation/DocumentationVideo"
+    - Name: Pair36
+      Id: g=dda5eafdeb0c9419062aa79543f1b2ba
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=dae6b2f16ae8f63211430e95d365283a
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=783b99d892e47008d4b1c8c2eb3ecd18
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/InverterParameterExtra/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=f4a7bf1699fb1536d1984a92ea3b9e22
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=7b218caed099eccde3dc17b186de1c80
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/CanStatus/InverterParameterExtra"
+    - Name: Pair37
+      Id: g=f2a29336c28a48c93f375714fac5a525
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=059639e1a565f2bd2a13e1fb3a657a9d
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=3c41b2e0e5e6214e61db30ec1722824e
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/MachineConfiguration/MachineConfiguration/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=0db6a7f8ed3ecfa811ae2e102dbcd4e5
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=45639843f414c6900d9566d732c2f575
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/MachineConfiguration/MachineConfiguration"
+    - Name: Pair38
+      Id: g=4dc6592384cb89e98a0d11db3a09a142
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=7e4bf0438ecde18cf20528cf555bfe67
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=67b97cf82fe0b4fcec86d930175b8964
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/WorkParameters/WorkParameters/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=4ff657fbcf0de7cb398f7e1fe659f33c
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=73955947de610e692412b62df16b1cff
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/WorkParameters/WorkParameters"
+    - Name: Pair39
+      Id: g=6ec62a507d25ee4c3a76a19224832f2e
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=709b5640abe3ad434dd264a49e183b80
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=7393955e95d0dfb14fbc9d984c005fe7
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/Z-Axis/Z_Axis/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=f26c5f5cdc6b127b590effb6b0f8029d
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=45d486b4db8cf320586dc18ab3886549
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/MotionSettings/Z-Axis/Z_Axis"
+    - Name: Pair40
+      Id: g=62a97bccb2ff9a1feab826e66ce2792f
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=d37ae21b7b3898ec29ac68aa31bb822d
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=247437c7e896a0b7b59cc2f41276e063
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/ChangeColor/ChangeColor_old/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=5ab62f682c833f53a7418dfbfa884316
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=5bfdb94e7d6dae08a904e49ef6bb896e
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/ChangeColor/ChangeColor_old"
+    - Name: Pair41
+      Id: g=e1db6ea4558d9585b8e4ac400da48b30
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=2cae9c4539d3c7230465235bcd560ab0
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=886ed26f9c5ee525e5139ac3b3280fa6
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/SuperConfig/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=ade17ed69c373260f26ccb65bf0abe8d
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=f5977c00e7a22c91b371f28d4e3526e1
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/SuperConfig"
+    - Name: Pair42
+      Id: g=9de91f6b99e9ddaf4e549f4acbfcb45e
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=4720e9c59179316ee3809e879fd80aac
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=b080e5dc122a160d722d023b6b2d621e
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/SpraySettings/GunsManual/GunsManual/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=c8cf355d88ed0f74e13464c3cf1a10c1
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=a6dbc25268471d680a963ce26c14a3ac
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/SpraySettings/GunsManual/GunsManual"
+    - Name: Pair43
+      Id: g=d1171e042da0fa7d8b1550a7ddd82259
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=01bb0f01f95f654b568abedf97fc8ee0
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=53539b063d044db54c800c698202d9d1
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/DeviceSettingsWidgetPage/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=24cca88f8685fb8ba1c13ee25197a88f
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=569123debfddbe71ec486d8de7fd2424
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/DeviceSettingsWidgetPage"
+    - Name: Pair44
+      Id: g=6bb7ac0bd600853aab10d7b4c3123b1b
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=8ab5af0bbb6bd971f77ba553ad5f21de
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=3aa4958a10ad9070a45a5c022b84703a
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/NetworkSettingsWidgetPage/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=7862cfeb612bc863dbf21a632fe03b27
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=7664423153ca2f0191e89050957b259a
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/DeviceSettings/NetworkSettingsWidgetPage"
+    - Name: Pair45
+      Id: g=467a3f5ced42d8e6ddb05f4ef35aecb5
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=e4a43fb4d1136480be5c504350d55872
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=53998b3a2df645d452399ed8ee14548a
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/Menu/BigMenu/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=6c59ddb4d1f70dc83862dfcca1ae1214
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=a0575a7b1e27bd1cfa13f5da8179ac59
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/Menu/BigMenu"
+    - Name: Pair46
+      Id: g=d9a9f98162f0ea25d229d56650dc7758
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=44b278cfaececb158a35b4be6be72eee
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=702ea296fba679e81cf99fc92ce8be9c
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/PartialStatistics/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=0ecbe7203c8ae604051ff0f83e2f29bd
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=998099d30b921b13202cb019dd6fa840
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Statistics/PartialStatistics"
+    - Name: Pair47
+      Id: g=d043ee9a43f2c941d6c24bf7d2d64624
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=cc83c6ad5a44555223377838d5db8bf2
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=055345101e8a2d71df465a87c1f1b76f
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/Test/TestPage/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=1d225cf3e33ad268712aeee70db194aa
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=644b38d96c5043a17ab5e6ba2c90ceca
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/Test/TestPage"
+    - Name: Pair48
+      Id: g=7732b38953d3e492f9a5d9a105cbbe40
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=b14778417f34c15faa490a32035d1554
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=fcea440f7ea4431f6914dbe364b202f2
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/AI_320/AiPage/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=2e5e1d3c2de0e59df8a571086fe75bee
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=c30cc2b62ca861656cbe26f03cb6cd43
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/AI_320/AiPage"
+    - Name: Pair49
+      Id: g=c9d05729e5cf5d4354b26bceba058e47
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=9663734ca41ef1a8e1900219a62165dc
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=35387c1e7bec3a69bcfd76b910838e2a
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Language/ChangeLanguage/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=3a266a5b604ed98b53902ac59e4d36b7
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=4baddfdc3a9beefd9d9760c2281f90b5
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Language/ChangeLanguage"
+    - Name: Pair50
+      Id: g=a6cee630bd9a071598a43c54636c9ac4
+      Type: ValueMapPair
+      Children:
+      - Name: Key
+        Id: g=c0cc688e6ac89df36a450658f1465058
+        Type: BaseDataVariableType
+        DataType: UInt32
+        Children:
+        - Name: DynamicLink
+          Id: g=c38ca9786fd880f7c7140170385d1a01
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Filtration/Filtration/IdPage"
+          Children:
+          - Name: Mode
+            Id: g=a2a41df5f7acd97e1e85d0fd21d112fa
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            ModellingRule: Optional
+            Value: 2
+      - Name: Value
+        Id: g=8fbab466cc92494a3b6c52e161c85344
+        Type: BaseDataVariableType
+        DataType: NodeId
+        Value: "/Objects/Smarthick_326049/UI/Screens/GeneralSettings/Filtration/Filtration"

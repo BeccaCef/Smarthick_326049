@@ -1,0 +1,34 @@
+Name: Stored_Locale_Language_MS
+Id: g=d651cae7cc13c6ffd7c88e16f3c9ee7a
+Type: FolderType
+Children:
+- Name: NPE_StoredMeasurementSystemId
+  Id: g=3a0df94fcf88804f27b6c26cd8914d98
+  Type: BaseDataVariableType
+  DataType: MeasurementSystem
+  Value: 1
+- Name: WPE_StoredMeasurementSystemId
+  Id: g=c701b34e4e22ccb1db3cb9361c7dfa06
+  Type: BaseDataVariableType
+  DataType: MeasurementSystem
+  Value: 1
+- Name: NPE_StoredLocaleId
+  Id: g=388c3e7edce015fa00e11fabcb0899f6
+  Type: BaseDataVariableType
+  DataType: LocaleId
+  Value: "it-IT"
+- Name: WPE_StoredLocaleId
+  Id: g=08589a9bf9e2dc8e4895bda03534b95b
+  Type: BaseDataVariableType
+  DataType: LocaleId
+  Value: "it-IT"
+- Name: NPE_StoredLanguageId
+  Id: g=94d5202cdc98961e4200fac1cb29bd09
+  Type: BaseDataVariableType
+  DataType: LocaleId
+  Value: "it-IT"
+- Name: WPE_StoredLanguageId
+  Id: g=94b6857b5d8aad84a08aa43d31acb8b3
+  Type: BaseDataVariableType
+  DataType: LocaleId
+  Value: "it-IT"

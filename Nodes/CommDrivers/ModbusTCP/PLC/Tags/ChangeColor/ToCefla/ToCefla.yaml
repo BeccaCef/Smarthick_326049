@@ -1,0 +1,409 @@
+Name: ToCefla
+Id: g=a402f0f75860c0eb3bcd3c0b758bec9a
+Type: FolderType
+Children:
+- Name: Watchdog
+  Id: g=319c8ec0496198e853d683d792affd59
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=642395a6b9d62eefb4a9372c24743d26
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+- Name: SystemON
+  Id: g=d3e250859f491973e5264f68fd8ceb69
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=ae8a9457a3b350b8ea278d30c6556d6b
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=7ec12aa7ebcfa4badd60ebc9f212644d
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: RemoteControlEnabled
+  Id: g=9740430aa4a86a458c31aaf5b4ec63d4
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=5809def3ebaa75ff457718ffeae3409f
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=1419618e2cc7e686dfab34d8c534cd17
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 3
+- Name: System1_RequestDUMP_arm1
+  Id: g=0b347706698ed6673f3597f2909cd236
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=c99c932579bb56b24bd90ccadba476ad
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=657a826eb0b811e7abb73fc574d3e5b3
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 8
+- Name: System1_RequestDUMP_arm2
+  Id: g=2fdf7d599b9cbbc0131511a32569b40d
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=889203a66a8924e1c4882ef71667e3af
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=b52bf99e3052a74b3612ea619103e860
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 9
+- Name: System2_RequestDUMP_arm1
+  Id: g=e3ef6b11c149d346a4ea3a1c2c635340
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=d0fde1a6f2ac3f8e08695581a9d4c97a
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=85f91170ed3d6cb2701d7f2db9fcba7b
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 10
+- Name: System2_RequestDUMP_arm2
+  Id: g=0f82b2d4ed41e42bcf21e67fae18c197
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=676aad379b646ec05ec2f70a962537b4
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=6b3e932b49f65082cdeded25742a484c
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 11
+- Name: System1_RequestGUN_arm1
+  Id: g=243c906c388ab9a7946e1b7bec80978b
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=ad608f04e978d4c71725497f3bbb80a5
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=9467aa91754bbcc78c284b02f62c4b0c
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 12
+- Name: System1_RequestGUN_arm2
+  Id: g=44cb2fc62b6173a90b8bbb7a56d42c86
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=9012122292fe18f5617ffa7eb2a0884b
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=146de00c742ed5031666241d3958b91a
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 13
+- Name: System2_RequestGUN_arm1
+  Id: g=0ed4df7995544ac1fca50400e7efb92f
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=ffc90b7d697de69847754a9c92f6dca9
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=338160613b89ed176cd4bb3da246c3da
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 14
+- Name: System2_RequestGUN_arm2
+  Id: g=72cd5a5bb631ca2ad70c4e33ff482cd3
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=a8e5af9defd28f7356dec8622f8897d9
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11164
+  - Name: BitOffset
+    Id: g=6cc0fcc271247df049ae897441c3639b
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 15
+- Name: System1_ColorReady_arm1
+  Id: g=4d51e1be48ff22d12416067982481bc8
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=79876c7c65934dfa538de39b67c7ab70
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+- Name: System1_ColorReady_arm2
+  Id: g=5e364d9064bd91cfd3652e0d55c4ca21
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=d47c6d0368f3cfc80a2d552333c11f0f
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=e30bb26c6958f67a7692a1e005733624
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: System2_ColorReady_arm1
+  Id: g=a902557dcf744616c6bd9445ada32c12
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=9d17d3bb3d1824ce8b57fdb0cc1ae5a8
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=69b771b63312c68ceeb14912bebe8c3f
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 2
+- Name: System2_ColorReady_arm2
+  Id: g=189b2d3d001e231a3a045a0272d673a1
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=b3c08e612b9ec36e43d62a6391de5ce1
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=06a5e535fc2f3c46cbecd5d3e48be306
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 3
+- Name: System1_Cleaned_arm1
+  Id: g=ec694f0e52e5354cf1b3b1b85554416a
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=dda9800df8fa1be6369dcf92f5b984ba
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=88cd4283e8e72320efdc4fd5ca51035a
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 4
+- Name: System1_Cleaned_arm2
+  Id: g=517e3d5d689e93c89ef51fda8978a6d5
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=24703c19b7851df4ba7a1faac070cdd5
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=bb8c2ee721c69d7dde2a5f86f4c4a264
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 5
+- Name: System2_Cleaned_arm1
+  Id: g=df7d014c1871760e731600d7ed89f254
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=93ab48691854eea1199d3f9213bc4d13
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=2d76efd990b319b4eacd6ac76aedc1f4
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 6
+- Name: System2_Cleaned_arm2
+  Id: g=bfdfac4b9a47bda5ecc8e18ea0b5511a
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=5915b652a50991ed52f3a694f7a8d52d
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=ddf427b7cc5b06884df148e15fd9a00e
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 7
+- Name: System1_Alarm
+  Id: g=a687977a84a3b6e5aabdbf656e7c7bbd
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=04cff724b92fcd41569f21afb8c7041f
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=8e97f6fbb63c6765e4f1844558d2848e
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 8
+- Name: System2_Alarm
+  Id: g=e631f084f213ddd8f703fadf0ba1654e
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=d4e21f05cf8bd0434624a8d15b129fdc
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=8addbde6db4973d1407a504071921945
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 9
+- Name: System1_PotlifeBeingEnded_arm1
+  Id: g=a36cd656204d26a0c6536fcbe049db4e
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=6bd934711f254a6539abf096b1641ce9
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=80feed66fa5e5810e9aff323f99b269c
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 12
+- Name: System1_PotlifeBeingEnded_arm2
+  Id: g=6065cf3dd03f9645ceec28d6232388d1
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=55e52a181ad1aeb175a4edd87a765f3d
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=c867f543e2a3cb479c82ec8e24348910
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 13
+- Name: System2_PotlifeBeingEnded_arm1
+  Id: g=1d62e9cabc25a4b025aa2aa84b13c059
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=fb0202c1b82e856a6bbf029eee542460
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=aa399cb7a993d41101266bd8156fe86d
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 14
+- Name: System2_PotlifeBeingEnded_arm2
+  Id: g=d8d209f3f32b0c3003cfcb7f51536dbb
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=e2048899b0145b9ba76868e55b8fd746
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11165
+  - Name: BitOffset
+    Id: g=20684790e8df1e6a7491b47137f2993d
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 15
+- Name: System1_Recipe Nr
+  Id: g=757e2ed7d5e9f736a082f37bb74a3129
+  Type: ModbusTag
+  DataType: Int16
+  Children:
+  - Name: NumRegister
+    Id: g=1e557b311e5fd08309c7eb0889f5313c
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11169
+- Name: System2_Recipe Nr
+  Id: g=b7cbc098b03f1ad78fcd50f2ea5283a0
+  Type: ModbusTag
+  DataType: Int16
+  Children:
+  - Name: NumRegister
+    Id: g=3db22efe0c58845f52379f4a949cef20
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11170
+- Name: System1_Color Circuit Nr
+  Id: g=905cd6909251646488341ba66429f6c1
+  Type: ModbusTag
+  DataType: Int16
+  Children:
+  - Name: NumRegister
+    Id: g=930e3fba375d3b39e7634360b7730d2b
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11173
+- Name: System2_Color Circuit Nr
+  Id: g=9ebced48ed83a2e1f0bb3e5ac76eb4bb
+  Type: ModbusTag
+  DataType: Int16
+  Children:
+  - Name: NumRegister
+    Id: g=7ba113d48502073b1fe4c7e198c93d57
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 11174

@@ -1,0 +1,1316 @@
+Name: AuditTrail_Tags
+Id: g=1b67fb76cfdea7aff5d6cf222c8e5b09
+Type: FolderType
+Children:
+- Name: PlcTag_Int
+  Id: g=7f76efd2a1338e734efdc9da0e0db0c3
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: PlcTag_Float
+  Id: g=5a77a0755729721e11a51015783a95dd
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: PlcTag_Bool
+  Id: g=55bb238dc40a810eeeed95223caca713
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: PlcTag_String
+  Id: g=de1ebe3f8f56e1f0ca37a48cef8ab528
+  Type: BaseDataVariableType
+  DataType: String
+- Name: A401_PosTargetBw_Setup
+  Id: g=7d46fb1c08768b2b08ec9f9c5af3792d
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=a4ee260f8ee42c6c03014b3dc900706b
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/A401_PosTargetBw_Setup"
+    Children:
+    - Name: Mode
+      Id: g=95007967e6bf21d35bf84cbbac3617a2
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: A401_PosTargetFw_Setup
+  Id: g=a66d4a13a6a3cfaf181d0ceb8e6490c1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=01160745722ca7474b20e5c73629e021
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/A401_PosTargetFw_Setup"
+    Children:
+    - Name: Mode
+      Id: g=95c30ef63f85f324949f90ac100758f0
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: AxisX_Speed_Setup
+  Id: g=d171f92a708caf1973d5669f9318808c
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=e4666226023f700ae02f27491afd9df1
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/AxisX_Speed_Setup"
+    Children:
+    - Name: Mode
+      Id: g=a23736128fec427d343339318f4ca723
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_allarg_x_attivo
+  Id: g=99bd12929b672b4431dbf09d99483d9c
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=024ca676563e0121b4e7bab891057dd3
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_allarg_x_attivo"
+    Children:
+    - Name: Mode
+      Id: g=107ed2eb20b5559cbda31282a2e8d06b
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_allarg_x_passivo
+  Id: g=60441393125b4d2fb3f546d85e75c7be
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=6ab4dcbbc881cc35e150fb05c0bbccee
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_allarg_x_passivo"
+    Children:
+    - Name: Mode
+      Id: g=de4a827a6cc1ddfa12e189a4ce796163
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_allarg_y_attivo
+  Id: g=38b10727264988eed77c6afd37a4d583
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=f70cd38fe3f23ea5733c71997dbe1fa1
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_allarg_y_attivo"
+    Children:
+    - Name: Mode
+      Id: g=1a4ae9a52ab85d01fc6db433d9b2af5c
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_allarg_y_passivo
+  Id: g=7da236d784761f31c7d0743cbe17c0e0
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=2689884e7854f9129225691e83a0b79c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_allarg_y_passivo"
+    Children:
+    - Name: Mode
+      Id: g=d72c67cd8448d6a32bd7d056588c2fad
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_1
+  Id: g=5489b1241d85012abae6233f33ad0c56
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=683fa726e7f2abe3b7a0893140a18de1
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_1"
+    Children:
+    - Name: Mode
+      Id: g=15be14a29aa55f3363243f64de8feb61
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_2
+  Id: g=6d693962a55888ae4f9f8e6fed93872e
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=337968bf3203fa4397cb5feb25f39540
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_2"
+    Children:
+    - Name: Mode
+      Id: g=39b30d4417ddda23a3200302b81e58e9
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_3
+  Id: g=42ff8612e694ad3a4ce93105e2161b1b
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=5e69f78a4f8e2ad45b15e8c448966bd4
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_3"
+    Children:
+    - Name: Mode
+      Id: g=c0140985da6488ff4b0fb8c8aa6827fa
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_4
+  Id: g=0d585f3b3ca9221e5d71e08f6f700f2c
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=62f91d3828096d7a98eed49a39e51e15
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_4"
+    Children:
+    - Name: Mode
+      Id: g=3bc5b775f79673249eebe49a632e688f
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_5
+  Id: g=6e03eefd7c2418fb85857933589eb31c
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=8c3de3bc667e097f5af0ba9a7e22fe6f
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_5"
+    Children:
+    - Name: Mode
+      Id: g=3e119f67806f2b974de6d118f2bb9b7b
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_6
+  Id: g=6b399be88b47c4db9fe6072cfc1ccdc7
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=c76d1fd9b687bd6168afbfad9a8d4060
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_6"
+    Children:
+    - Name: Mode
+      Id: g=3776e1201bb8f75e0bc3e0687b45d04e
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_7
+  Id: g=5887673fa904361b46c477da542e2e3c
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=c34abb0bdb903b82ee6f5a9da7346ccf
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_7"
+    Children:
+    - Name: Mode
+      Id: g=c160c012084603f7f614c3b330e09731
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_8
+  Id: g=106901f08e7b7fa9beaffa7002f955e2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=088ff514ba926bb84769e8e5d2f2de23
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_8"
+    Children:
+    - Name: Mode
+      Id: g=56aae3587e069dd74154217cc9eabf7a
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_9
+  Id: g=fda06a0c5aa65af0c005b25c3ed77c34
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=3a4790939450b28510cf9304570664c2
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_9"
+    Children:
+    - Name: Mode
+      Id: g=f520e0491b8270b4388ce78e12b69ec0
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_10
+  Id: g=bb4ea5899357f6e2e87279293af03f46
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=de0f593dd70b498113747cd28bd93e06
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_10"
+    Children:
+    - Name: Mode
+      Id: g=545ab3989f3e2ceae8c673dc2cc9948c
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_11
+  Id: g=e174a9ff8a2a4f49772a8d99bc7adc41
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=3fba2585c41d690c1be5c8413937e3b1
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_11"
+    Children:
+    - Name: Mode
+      Id: g=9afc7106de01088c1447d0bfd8165f29
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_12
+  Id: g=206ab0c2bad787a13bb6c502dddff53f
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=ef50264707a5dc990bf6ad9ef0bb8693
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_12"
+    Children:
+    - Name: Mode
+      Id: g=5859a6d47cd88c45220f844dc39ee954
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_13
+  Id: g=4aca3e2fda11615c23be3ee79f3bc78f
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=59aa2e7d6740acfa532d34afdddd4b6d
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_13"
+    Children:
+    - Name: Mode
+      Id: g=43cbcefbcf69e0956eda1d7256d5f787
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_14
+  Id: g=fc9cfd10c840820f890744e2d7b0ae51
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=d5ef646e443a12481f07d776f5c3ad14
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_14"
+    Children:
+    - Name: Mode
+      Id: g=d4dcaaf4ea079fe2d12efca5f2ae8d4b
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_15
+  Id: g=e1fe8f65a458557ac6ea76b5bfd673b3
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=c16350fdad64a86034f7a728a83c49f2
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_15"
+    Children:
+    - Name: Mode
+      Id: g=5ec1f0391306c5e35538fb17f7f25029
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistola_16
+  Id: g=b25f6c3e5727916b5115fc1adb4c0543
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=8cfa497eb23bfe0b704f7edf89583812
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistola_16"
+    Children:
+    - Name: Mode
+      Id: g=d46a0592b02d66310e348f9b5b637997
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_selezione_pistole_WashMode
+  Id: g=817d2aa7e2bd33716bc01b7514f8d418
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=188e100a07f2867970a123b875080ebf
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_selezione_pistole_WashMode"
+    Children:
+    - Name: Mode
+      Id: g=1280407c677d7d291b3dd9ae23cbb5be
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_anticipo_ev_back
+  Id: g=711c58808aa8fcb8fc72504ad893f765
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=f45a80f20a9c4e16f65fb911718da455
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_anticipo_ev_back"
+    Children:
+    - Name: Mode
+      Id: g=b559f165ed2730571e603a8b1a70229b
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_anticipo_ev_forward
+  Id: g=7e775c917cf381d99a07fb0725a1357a
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=aaa09c5b065b79db7aa436d00319974f
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_anticipo_ev_forward"
+    Children:
+    - Name: Mode
+      Id: g=9f8daa74d80c4ef8f44ea2bad242d523
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_1
+  Id: g=a37d47bb87dcc34c32bb10e3e8cf95ca
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=ea23dee2bba686a3fd47ac65d39b990e
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_1"
+    Children:
+    - Name: Mode
+      Id: g=37fc9241c9c148569d916eba1800d43c
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_2
+  Id: g=4a8f84b47891e9a0093b53567bbb47d3
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=c077a0620d38834bb3317c93bb57c898
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_2"
+    Children:
+    - Name: Mode
+      Id: g=678bc681bfb30812259f1763fd6f943d
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_3
+  Id: g=1b8ea6f599f948dae630cf69090ed829
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=291ef266b5e389a3cf32b83a9af5debe
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_3"
+    Children:
+    - Name: Mode
+      Id: g=b5bf074a507cbee8b620bea053fdb30a
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_4
+  Id: g=b39af52f4bb37050d5ba8a33a5319524
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=cf466ed0cb86a65f3ca47f27cce8b55d
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_4"
+    Children:
+    - Name: Mode
+      Id: g=319947bf2f66d740df243c520f0c05af
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_5
+  Id: g=72a33031c2f8ca71813d53bbe0e58a8d
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=6c6cf42f92830978fb0b796b61c11bb7
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_5"
+    Children:
+    - Name: Mode
+      Id: g=93e2cfaee29328abf96f64ff941ea0c1
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_6
+  Id: g=d71813a2ab2db74a6da025668de9b3ae
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=79d4908585bff7ec961788ff139f33f2
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_6"
+    Children:
+    - Name: Mode
+      Id: g=0830a58de2b9412cd307e49d90b033b9
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_7
+  Id: g=f984f18200d54e821fa6df921dc18ddd
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=3c1397ae3736101ad9763a8d76b24d89
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_7"
+    Children:
+    - Name: Mode
+      Id: g=6b05d32e810030acf6b8416c691840cf
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_8
+  Id: g=72d03b8f6d58fd4b71348bacad3ca8be
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=47ac573590d367d164a1c6d57054e72c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_8"
+    Children:
+    - Name: Mode
+      Id: g=d04bb37f9fe90d674f99895c19c3a3d6
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_9
+  Id: g=efcfbe6d8866af5454c038dfd6e579bd
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=9f8f2e2505f62423eddacc6f9098d46c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_9"
+    Children:
+    - Name: Mode
+      Id: g=70636f48daf381f6a082e359883fe65f
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_10
+  Id: g=35303d04daf5b2aaafb10589bd7ae549
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=7d7f8e91361ebd440bf40426c8c34c06
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_10"
+    Children:
+    - Name: Mode
+      Id: g=9ed6d242c8f70c7890ba36d078eded09
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_11
+  Id: g=cdc4f0b111cd1448e092dab16b2a2185
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=181d585da43b116f487dba977978653b
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_11"
+    Children:
+    - Name: Mode
+      Id: g=677955ac98372600446f2f92b853968d
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_12
+  Id: g=0befb26240b9d46cae0bb4815b5a3223
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=9d2801e67ebfb251298ea37c53300c3b
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_12"
+    Children:
+    - Name: Mode
+      Id: g=983915ab51eb3acec897a0d30da37ef0
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_13
+  Id: g=25b2915092ac1cb64b13affc1c2870e2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=09e9532fd321979a6d433c6d69d9c205
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_13"
+    Children:
+    - Name: Mode
+      Id: g=54a298d480747140808184b0aa54b6f7
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_14
+  Id: g=0f64013959198a0458be5bcae406bbff
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=52e7b95eebd1225dd50b4f6fae32d137
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_14"
+    Children:
+    - Name: Mode
+      Id: g=3a71fe51ecb23b76da8405cb0d502721
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_15
+  Id: g=ac21d06b8d7bdc0d18b8b845a9df1950
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=eb3f1a4a9b4b74739965e969ea02043d
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_15"
+    Children:
+    - Name: Mode
+      Id: g=d5192e720c3a3bad0fa9313babbb7d87
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_x_pistola_16
+  Id: g=50ed495bcec7f310612ed401cac4ac7a
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=97556c6364c3e733c457fda036c4dd0a
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_x_pistola_16"
+    Children:
+    - Name: Mode
+      Id: g=1428c2686917002c335688c9ccfb5abe
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_1
+  Id: g=4fcfecae65271095d513a5dc5a283d90
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=c66af9410a5deb0c19ad0e4bbcabcc4c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_1"
+    Children:
+    - Name: Mode
+      Id: g=4e734e67d19c9fad118662bcb7706ab2
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_2
+  Id: g=9f689b96aca3d813e755bed2792f1c13
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=c5cc369b28face5a7c8bec97f16fabcf
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_2"
+    Children:
+    - Name: Mode
+      Id: g=f2c814d472084e97d6630e5e94b18bc8
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_3
+  Id: g=87205c184a6ed0a42c2d5dc21dfd68ac
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=778b2cf683a42e9133540f4c95d9119c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_3"
+    Children:
+    - Name: Mode
+      Id: g=a27481b3e5034d44e91f84e4084c4d92
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_4
+  Id: g=a0b6a9207d36a1016ef629800a739fd7
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=444164d64dee2fe70a955dd567634a7b
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_4"
+    Children:
+    - Name: Mode
+      Id: g=7caa5629810bfe7a9a13a2bfab9cbc5a
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_5
+  Id: g=1914fd83433722a5b33b2d8a5559903a
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=e103bc7a9afb511dcb9194e384f65fe5
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_5"
+    Children:
+    - Name: Mode
+      Id: g=4a5bf3f1a2ea0c96b2b42ee24bf537e4
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_6
+  Id: g=49ae8532ecd58b4842468b84a7fefc9f
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=4e9142578ed834ff1203a5b15e00f7df
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_6"
+    Children:
+    - Name: Mode
+      Id: g=cd37d5c863dcd201a27e8f634ead509d
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_7
+  Id: g=b846597246716e799d01b05022388b41
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=28feeeecb66c9971ab4c7cafd1e7a4c6
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_7"
+    Children:
+    - Name: Mode
+      Id: g=5b9a18eba05189c619cc788e7a9a1996
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_8
+  Id: g=475c84e436d97d652036b29181b95fff
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=907e1713caee7811e17661f651ee5207
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_8"
+    Children:
+    - Name: Mode
+      Id: g=6b5e404849b01ecb221fbb9d9397f360
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_9
+  Id: g=f4cb27dce13b050d289e2c330c9b7450
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=ea0044e1f9a0c5fd6a800f362af00b5c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_9"
+    Children:
+    - Name: Mode
+      Id: g=124f4f10a8ff1df9afd41bcde244c83a
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_10
+  Id: g=531e813fd3471a8d4c443bf1784d0a23
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=522c982e0b45cecb8830e84aed59c0be
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_10"
+    Children:
+    - Name: Mode
+      Id: g=5b96c55098b30c5b244900fbabd039aa
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_11
+  Id: g=e9b4632dc01457842b2a521f9f8c9a02
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=b8c2ff045f8e481cb484f849b82d06ac
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_11"
+    Children:
+    - Name: Mode
+      Id: g=c2444b423fb3fc6e15135f11913b899c
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_12
+  Id: g=a4095d0e12b327c49d5df195e768352b
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=9b39f0a60f8b296abf42ee22f9fa0783
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_12"
+    Children:
+    - Name: Mode
+      Id: g=41f81a8c1f937e5248473d943cb30a72
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_13
+  Id: g=65c62d541b9094004711f3637046639b
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=33b1f2afa3d4d37a2d594064961f19ff
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_13"
+    Children:
+    - Name: Mode
+      Id: g=dde3ef38ce9c38c5e13a4a6b8e37f96c
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_14
+  Id: g=b9a0a846775754d46a5de0e7dfc50edf
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=0a8542d3cc66baf7e45582a62eae03f7
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_14"
+    Children:
+    - Name: Mode
+      Id: g=c08c0e90b42f0fd969df857fe373c9cf
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_15
+  Id: g=66abc13cd4af26071ffa8a5da8e3ce67
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=a97a9cd8c93aa90769cdfd6630a9d8f6
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_15"
+    Children:
+    - Name: Mode
+      Id: g=6a8c4cebec0b58520bbee855a8590457
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_y_pistola_16
+  Id: g=35374e3a183a55d5c1c193fad8abc24c
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=cf0ab5b07fc23eba7195915666478483
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_y_pistola_16"
+    Children:
+    - Name: Mode
+      Id: g=f491c2e1073823fa44e354bb3211cccf
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Posizione_impostata_assez_in
+  Id: g=acddfd1362711c8f5e5323c63a1c6cda
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=07e60b5144ddeeabeb26c40e34e4f1c3
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Posizione_impostata_assez_in"
+    Children:
+    - Name: Mode
+      Id: g=9bf19f3ad5c0823dc9a0b0b17b32453d
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Posizione_impostata_assez_out
+  Id: g=bfd5110d3b17425808ef82afefc3fa21
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=4dde1207e5a0f3c00e916ecd19ee33e9
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Posizione_impostata_assez_out"
+    Children:
+    - Name: Mode
+      Id: g=4ed7832ed6ee0629f2d65d4b4799d321
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Quota_pist_in_lavaggio_lato_oper
+  Id: g=e2c2b7c7066cae8405fc16fbf1218140
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=25dad259fcd47b2386b762c4ac7bf959
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Quota_pist_in_lavaggio_lato_oper"
+    Children:
+    - Name: Mode
+      Id: g=fce1bb8aacb843ce4a4936504fd53ee8
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Quota_pist_in_lavaggio_lato_torr
+  Id: g=9ea6c769150cf34091ef141a5cbaa9cc
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=41f8de562f62190581d1328835ceb4bf
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Quota_pist_in_lavaggio_lato_torr"
+    Children:
+    - Name: Mode
+      Id: g=ce34be850902e84cd6d12713f88419ee
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Vent_IntakeSpeedP
+  Id: g=64e0c45402548e970ca8ac6411fabd56
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=2b6f530fc6ab131fb52d7c8430f7e954
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Vent_IntakeSpeedP"
+    Children:
+    - Name: Mode
+      Id: g=5a680ccdde0b211b3b778fde6f2e9ed2
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Vent_ExhaustSpeedP
+  Id: g=7b0b6ed1e79a9ccf93df8656930ea518
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=b8dfb0978bd2f3ef9e032fc712a5f8cc
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Vent_ExhaustSpeedP"
+    Children:
+    - Name: Mode
+      Id: g=8d395f1a123e63d0ae23266c581c4213
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: TrSpeed_p_hmi
+  Id: g=3093f17ba623d7207a0b238cd81a8513
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=307bab98d7ccde572b9344a1946c4631
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/TrSpeed_p_hmi"
+    Children:
+    - Name: Mode
+      Id: g=2f14e8b660031344ea2f267fc14712cf
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Vent_ExcludeForce_req
+  Id: g=2717e38572c87b4d64c3b7cd878a03c6
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Id: g=f52f6787d1cc1b0b7ddd10efffa9995c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Vent_ExcludeForce_req"
+    Children:
+    - Name: Mode
+      Id: g=6f4a4e639e8f395e88c9a364aa544ef1
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: PreWashing_time
+  Id: g=28702354921307bdee196823d6118cb7
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=9682ceb769bb19c714c96366ed93f237
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Preset_tm0"
+    Children:
+    - Name: Mode
+      Id: g=60c875430879a22c0125e2fbb404eeac
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: PostWashing_time
+  Id: g=d97babd1eec41a042a14d8dfc3a2c0fe
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=4c9066143b41c9ea87b2f4944d73c37c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Preset_tm1"
+    Children:
+    - Name: Mode
+      Id: g=2c344601de2c0841b82a83a21de15621
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: CFG_energy_saving
+  Id: g=d651e3ad6073d383eebec77729c413e9
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Id: g=1692760443276c555024bf1a7fd1678c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/CFG_energy_saving"
+    Children:
+    - Name: Mode
+      Id: g=6d93bed3b0fdb91ca6945c7e833beeda
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Vent_IntakeSpeedESP
+  Id: g=be51c3d34f49fae11a818cab8e501a19
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=f35ee82bc964db7ca434f39cbb8fcc9c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Vent_IntakeSpeedESP"
+    Children:
+    - Name: Mode
+      Id: g=b33b8371f5472c203805313b377bc148
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Vent_ExhaustSpeedESP
+  Id: g=dd9eb670295d7272e54fbbd551c869a8
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=5f9b472e0675bde176dfcae3f90b4bf2
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Vent_ExhaustSpeedESP"
+    Children:
+    - Name: Mode
+      Id: g=ad98da87baa606745ab6e0408e4178b4
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: TrEmpty_p
+  Id: g=fe4bf7d3e67f78b9bde8273833c1848d
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=30e8350e47785475d19e33867c997b62
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/TrEmpty_p"
+    Children:
+    - Name: Mode
+      Id: g=ee4787f7e178b5b4b9b500d225a3a1ef
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: AxisX_SwingStop_p
+  Id: g=24bc382031b96531e60f64f86d69c9c0
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=df5796fcf88394718e37707724586167
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/AxisX_SwingStop_p"
+    Children:
+    - Name: Mode
+      Id: g=227bbf2162f732472f2034c852a158ee
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: A401_PosMin_Setup
+  Id: g=d700f1d27b0ceafecaff1a0055217bb3
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=08c8d65ddf64183fd78c7f670d09a43c
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/A401_PosMin_Setup"
+    Children:
+    - Name: Mode
+      Id: g=994900c47909315905dc0e43f8688e34
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: A401_PosMax_Setup
+  Id: g=9b04130c75af62e4d4a8dcc85f0bfd75
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=d24255c55fc87d3c914bb1b2695e81e8
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/A401_PosMax_Setup"
+    Children:
+    - Name: Mode
+      Id: g=d1879267bba407972e1d2c6f4b78b115
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: CFG_r1_y_centro
+  Id: g=605c8b4028fe44104ef39362e66351ca
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=023706dbcce5fd0e1637af663522017d
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/CFG_r1_y_centro"
+    Children:
+    - Name: Mode
+      Id: g=cbba699ba8e8b9beee413bc8ac1df24b
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fam_dist_barra_lett_ftc_virt
+  Id: g=378af212081199b36bc96ff77e797ff1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=7db061a076be6e2c8dac29ee57a0e788
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Fam_dist_barra_lett_ftc_virt"
+    Children:
+    - Name: Mode
+      Id: g=d2f4e354a96c308c0215a6a7f82af888
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: CFG_r1_x_fotodiodo_1
+  Id: g=0d367473e3c5bdb8c30d5f78b543ddd2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=09f765a5bfa931872a4acf192be253ec
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/CFG_r1_x_fotodiodo_1"
+    Children:
+    - Name: Mode
+      Id: g=0c8c98fea7f193350e55f9f71ab5b04d
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: PaperWinderManExclude
+  Id: g=bb771a6f1e913bfb0c1a45e49d12e0d9
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Id: g=5ee767ea14a76529a64770ee635fdfc6
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/PaperWinderManExclude"
+    Children:
+    - Name: Mode
+      Id: g=ee4277cf9ee4de83c68a97efed1e8fba
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: PaperVacuumSpeed_p
+  Id: g=402658bf70f3ed602e36eaad7ffa0565
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=c9a3cbc75d5416601cbdc3dc01ddea82
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/PaperVacuumSpeed_p"
+    Children:
+    - Name: Mode
+      Id: g=7325c0336fb117046dc3c5063ad4e39a
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Warning_paper_out_of_stock
+  Id: g=30aef08e1570de4a7ecf072429a68f83
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Id: g=2ac648080e1acfb9f198a4104ad25807
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusTCP/PLC/Tags/Preset_tm2"
+    Children:
+    - Name: Mode
+      Id: g=590360ada77a7d0bfcbe0748c8b1ed56
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2

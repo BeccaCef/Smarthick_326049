@@ -1,0 +1,983 @@
+Name: AuditTrail_Types
+Id: g=f2dd4c567bf47a6ec2c7edf7f454f7d4
+Type: FolderType
+Children:
+- Name: Users
+  Id: g=2064b81a51e02bede35a2400a3940dda
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: DataGrid
+    Id: g=e05427b7eff542b69e2c8f0626205461
+    Type: DataGrid
+    Children:
+    - Name: Model
+      Id: g=c6dc2df62e6fc498addf5e73c16464f8
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/DataStores/Historical"
+      Children:
+      - Name: ItemKind
+        Id: g=dba1933c7e1a2e981d585ed7732305df
+        Type: PropertyType
+        DataType: NodeId
+      - Name: Kind
+        Id: g=10edb375319dc42efbd7062130e6efba
+        Type: PropertyType
+        DataType: NodeId
+    - Name: Query
+      Id: g=725091d69ad5379ecf350b90c8dde8c0
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "SELECT * FROM \"AuditTrail_Users\""
+    - Name: Columns
+      Id: g=52f9534c9800ad1845a6d0cc4ec25ca7
+      Type: BaseObjectType
+      Children:
+      - Name: LocalTime
+        Id: g=9f0739d00afc41a7b752a3f089efcd34
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=42ce66125bc9681db61584875d414e92
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"Timestamp"}
+        - Name: Width
+          Id: g=b41d1e1466e9ca6eccba3eb9242c5767
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: -1.0
+        - Name: Visible
+          Id: g=23235cc0b8cade1128fb4edfc648841c
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+        - Name: HeaderAlignment
+          Id: g=83d7ee5b86730e5f0fcf4cb4d5de2341
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=71713aed5fb41ded374d92db4911fd0c
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=2f6bf2487bd1de17cbc76caebd251a22
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/LocalTime"
+        - Name: DataItemTemplate
+          Id: g=141adbb7fe21b0a17f939eb5af7f3af4
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=e3a6a9ccd4f2af8a65841cf40bf93c40
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: StringFormatter1
+              Id: g=5f9cc663f474fe66e993e19fcfb5eb83
+              Type: StringFormatter
+              Children:
+              - Name: Format
+                Id: g=9e730aa2fd1ec42260b970ec7f9ee566
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ReferenceType: HasParameter
+                ModellingRule: Optional
+                Value: {"LocaleId":"it-IT","Text":"{0:g}"}
+              - Name: ns=7;Source0
+                Id: g=d574a734e493d02b7103ae527c102820
+                Type: BaseDataVariableType
+                DataType: BaseDataType
+                ReferenceType: HasSource
+                Children:
+                - Name: DynamicLink
+                  Id: g=2c0f6c90ef9a8ba254cba8167c70e945
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "{Item}/LocalTime"
+      - Name: ClientUserId_IT
+        Id: g=c0c19c2f1c6d8307ec103815a2c8bb58
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=f5ecf76e3f046004c4c95f56c748dd71
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"Nome utente"}
+        - Name: Width
+          Id: g=df5d6cf891697e21d8f1c6b8650ca3fb
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: -1.0
+        - Name: Visible
+          Id: g=2caec4feb8c4ab4ec96ffabb416284d1
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+          Children:
+          - Name: ExpressionEvaluator1
+            Id: g=f4fc951aa55504fcdd4e9afce7373d5d
+            Type: ExpressionEvaluator
+            Children:
+            - Name: Expression
+              Id: g=29954592471681063feb27906ef8caab
+              Type: BaseDataVariableType
+              DataType: String
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: "{0}==\"it-IT\""
+            - Name: ns=7;Source0
+              Id: g=8e6f621da823cd2bf722160a084dab7a
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Id: g=8b2321e56d6a4d97942e2aa61bdffd96
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "{Session}/ActualLanguage"
+        - Name: HeaderAlignment
+          Id: g=e603ffccfef390c8cade004ce5f41485
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=aa040dce0186e7b93461ce56b4e7fffb
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=17b5dbd36f893d22b78be015ded81cd0
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/ClientUserId_it-IT"
+        - Name: DataItemTemplate
+          Id: g=402958c41d743be811d33c6d15f4767c
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=ff57b7d2803b80c9af584c910bbbaa1f
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: DynamicLink
+              Id: g=357787bf7926cbc7cb1fb098284a65da
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}/ClientUserId_it-IT"
+      - Name: ClientUserId_US
+        Id: g=149d41a6a5b08e3c7bc9a8c56ca75c7c
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=8235a2bd809c61ab4d1f0ce21232236b
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"User name"}
+        - Name: Width
+          Id: g=970c073c30db3dc09877f71cb312d96b
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: -1.0
+        - Name: Visible
+          Id: g=0e0ecf2a84f200fafc706ece8d588262
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+          Children:
+          - Name: ExpressionEvaluator1
+            Id: g=6dc080a0344208144dc0fec0b98af073
+            Type: ExpressionEvaluator
+            Children:
+            - Name: Expression
+              Id: g=c73c3bde001861fa413e216bbb23e8cd
+              Type: BaseDataVariableType
+              DataType: String
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: "{0}==\"en-US\""
+            - Name: ns=7;Source0
+              Id: g=c717a1c2befbe5ede0f28168942ba574
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Id: g=91ce6256207cfb6e51512a65b73e255e
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "{Session}/ActualLanguage"
+        - Name: HeaderAlignment
+          Id: g=aec1ad94f627c26765942fcc0b94b8d1
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=926a4c4561dc6a08fb73ab03b7c50a10
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=46dc5b79ba49fa69d44b89a7dc457e66
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/ClientUserId_en-US"
+        - Name: DataItemTemplate
+          Id: g=03b1dd718504fdfa865ae569bb7c22cb
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=074d543bf4136b99b109edc872fdcbae
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: DynamicLink
+              Id: g=5c1e12e0e3500a8ddd540eccf12ddfdb
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}/ClientUserId_en-US"
+      - Name: SourceName
+        Id: g=49687ccc02feb9f2967cfda181c3b508
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=6e13a03b30fb27202a85275ce9b7dff7
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"Action"}
+        - Name: Width
+          Id: g=a322a21911fbed68f5cc540596552452
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: -1.0
+        - Name: Visible
+          Id: g=452e9f3b291df59e269584ba2a7aeafa
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+        - Name: HeaderAlignment
+          Id: g=3f5169270b6bb74c5411afa6eda96898
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=ab62ee80dd7f3c443c5116465812c984
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=9fbc76a5544a717411e3f650e15d169d
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/SourceName"
+        - Name: DataItemTemplate
+          Id: g=185a13808b2be7bb5e94e9eb6c4a8cea
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=f40db019553d8e90878edaf368f5f351
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: DynamicLink
+              Id: g=49076f9f2a37975aa4a4f4f7e8cecaaf
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}/SourceName"
+      - Name: Status
+        Id: g=e584b5a70171766152606f5ed003c9cb
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=1170bc33ddb8735db0424acf3606e1df
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"Operation success"}
+        - Name: Width
+          Id: g=7e37e720ac2d9aac244070d8c3ff59d4
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: -1.0
+        - Name: HeaderAlignment
+          Id: g=4c885d7dffc8bc2316f11925fedbeea2
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+          Value: 1
+        - Name: ContentAlignment
+          Id: g=a718dd6058038abb4e16a96b41582d2c
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          Value: 2
+        - Name: OrderBy
+          Id: g=781b67fdbf80162d6be13a1b86d42ed0
+          Type: BaseDataVariableType
+          DataType: NodePath
+        - Name: DataItemTemplate
+          Id: g=9f1504399bead8aca2a3e84f34ed31fb
+          Type: DataGridImageItemTemplate
+          Children:
+          - Name: Path
+            Id: g=03404bc3ec148b964d21730ea211668c
+            Type: BaseDataVariableType
+            DataType: ResourceUri
+            Children:
+            - Name: ConvertitoreChiaveValore1
+              Id: g=39126aef8738fd8404fd11229e5a2a81
+              Type: ValueMapConverter
+              Children:
+              - Name: Source
+                Id: g=481c61feccf61e0d62b646d7d61b9675
+                Type: BaseDataVariableType
+                DataType: BaseDataType
+                ReferenceType: HasSource
+                Children:
+                - Name: CollegamentoDinamico
+                  Id: g=edf9e3392d8c84d8c0d63854bf8b8c80
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "{Item}/Status"
+                  Children:
+                  - Name: Mode
+                    Id: g=60f9b331d027c1a1bfeee917708e1c05
+                    Type: BaseVariableType
+                    DataType: DynamicLinkMode
+                    ModellingRule: Optional
+                    Value: 2
+              - Name: ns=7;Pairs
+                Id: g=dd0816cc3f185876f620489c0efc9e06
+                Type: BaseObjectType
+                Children:
+                - Name: Pair
+                  Id: g=0bb39edd249d9caa8a4cd2a0533b6235
+                  Type: ValueMapPair
+                  Children:
+                  - Name: Key
+                    Id: g=cf5184c352dd753883dfef21f7c558d3
+                    Type: BaseDataVariableType
+                    DataType: Boolean
+                    Value: true
+                  - Name: Value
+                    Id: g=723e487a7835408755d4f328274e13c6
+                    Type: BaseDataVariableType
+                    DataType: ResourceUri
+                    Value: "ns=38;%PROJECTDIR%/ApplyDark.png"
+                - Name: Pair1
+                  Id: g=103062c61957c7e548f2e7b6fffa061b
+                  Type: ValueMapPair
+                  Children:
+                  - Name: Key
+                    Id: g=face78989080c5592f859d71336c7d84
+                    Type: BaseDataVariableType
+                    DataType: Boolean
+                  - Name: Value
+                    Id: g=c8d79d0aad352b92400518b56e4f2a9d
+                    Type: BaseDataVariableType
+                    DataType: ResourceUri
+                    Value: "ns=38;%PROJECTDIR%/CloseDark.png"
+          - Name: Width
+            Id: g=93d2639f710321a8abc0b2099403b4f6
+            Type: BaseDataVariableType
+            DataType: Size
+            Value: 16.0
+          - Name: Height
+            Id: g=b56c17e7f1d9f8bd14193cdc3b9f9114
+            Type: BaseDataVariableType
+            DataType: Size
+            Value: 16.0
+        - Name: Visible
+          Id: g=61baf3e4e0d6631915bd7e7f72c4b727
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+    - Name: SelectedItem
+      Id: g=2d78637dbeb5a4d638a7b58143673108
+      Type: NodePointer
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=ba4fcec931bbabeab525bc135fdcb59a
+        Type: PropertyType
+        DataType: NodeId
+    - Name: UISelectedItem
+      Id: g=33380cf5c8f4b9b364e46d744d45cd2f
+      Type: BaseDataVariableType
+      DataType: NodeId
+      AccessLevel: Read
+    - Class: Reference
+      Target: ns=9;i=504
+      Direction: Forward
+    - Name: Width
+      Id: g=210c4ec15ff4f90a05a5406624b19bae
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+    - Name: Height
+      Id: g=6a7d75dcd8735f473c82cf5463efa85d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 100.0
+    - Name: Item
+      Id: g=fba2ba8829c29fb813d184afb92e0654
+      Type: Alias
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=9eb5a71dda12a328aa31a4211beae4a9
+        Type: PropertyType
+        DataType: NodeId
+    - Name: HorizontalAlignment
+      Id: g=b28bf1bf6d002f49f66e0bc22e5658b6
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=c477a111b7c0d45aee06361a9192dca0
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: SortColumn
+      Id: g=8c19973ffa0bee7bd8c9004610da0a87
+      Type: BaseDataVariableType
+      DataType: NodeId
+      Children:
+      - Name: DynamicLink
+        Id: g=87dde39b185156230778cd5ec2baaf1a
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../Columns/LocalTime@NodeId"
+    - Name: SortOrder
+      Id: g=07da4e90f2b06ddc842a3c95230deef2
+      Type: BaseDataVariableType
+      DataType: SortOrderEnum
+      Value: 1
+    - Name: AutoRefreshTime
+      Id: g=1ffd792a4c15b177444b8163300e936d
+      Type: BaseDataVariableType
+      DataType: Duration
+      ModellingRule: Optional
+      Value: "0:00:00:01.0000000"
+    - Name: DataListStyle
+      Id: g=be9a2d059a1a0b8127bcf5a619202700
+      Type: BaseDataVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "DataGridStyle"
+  - Name: HorizontalAlignment
+    Id: g=d66e4cd39c1d517e4c9fd31333a2489e
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=97378023a679741c1b4165f023f9c9ce
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+- Name: Production
+  Id: g=2a824316d49e2bb0f401a4c07156c485
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: DataGrid
+    Id: g=abba6ae9ed0ef2dc6c0ac7c755a746eb
+    Type: DataGrid
+    Children:
+    - Name: Model
+      Id: g=5535c73d14cd0ffb47fe38e2c9f8f0d7
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/DataStores/Historical"
+      Children:
+      - Name: ItemKind
+        Id: g=ead5cf411e982e006d8f6817ed5a8412
+        Type: PropertyType
+        DataType: NodeId
+      - Name: Kind
+        Id: g=6d393ec9681ce76b544156273f924316
+        Type: PropertyType
+        DataType: NodeId
+    - Name: Query
+      Id: g=08793872eaf282e6cd0c8cbe18ab6398
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "SELECT * FROM \"AuditTrail_Production\""
+    - Name: Columns
+      Id: g=246d906b239fed4dd012c0046439019e
+      Type: BaseObjectType
+      Children:
+      - Name: LocalTime
+        Id: g=72b1ff5f3868fc8d7830e864df23ebd9
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=a21074c510a509dff50ac3e984530dc0
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"Timestamp"}
+        - Name: Width
+          Id: g=b346743dbaed460d06d3fd7aabc0dec0
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 250.0
+        - Name: Visible
+          Id: g=4f3572c4aba5d70a3fc7ef090e99a5ac
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+        - Name: HeaderAlignment
+          Id: g=e3174c4981795ac54eea3e79bdb8069d
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=5d5a3e8919343dd503f5cd99f85dccca
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=9c5dd13240d17eb091c528416dfb8144
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/LocalTime"
+        - Name: DataItemTemplate
+          Id: g=6c6a556afc5cfc11ed8d15b4a0e8e2d7
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=7e0986acd19b92318073a690f1f6039a
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: StringFormatter1
+              Id: g=d2ad9e231acd9f60eaa5d4069000febd
+              Type: StringFormatter
+              Children:
+              - Name: Format
+                Id: g=8eefc59253ac5932067dadc5fba897d0
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ReferenceType: HasParameter
+                ModellingRule: Optional
+                Value: {"LocaleId":"it-IT","Text":"{0:g}"}
+              - Name: ns=7;Source0
+                Id: g=2d363bf3970b2063edc834f356e7d4a1
+                Type: BaseDataVariableType
+                DataType: BaseDataType
+                ReferenceType: HasSource
+                Children:
+                - Name: DynamicLink
+                  Id: g=6ff57a4fc21e6e0f58a4beb8e04caa88
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "{Item}/LocalTime"
+      - Name: ClientUserId_IT
+        Id: g=c33b936bc0bbd31510b54a6b334d44c8
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=4071991fa649e73caf15c6a3b5aa7ef0
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"Nome utente"}
+        - Name: Width
+          Id: g=2f3b94969304302a3c1fc1d339b60f8e
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 240.0
+        - Name: Visible
+          Id: g=f04b8d1946bb7f31b26143879679cfaa
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+          Children:
+          - Name: ExpressionEvaluator1
+            Id: g=c890e04fc8a7cf6fa820ec7bed1447eb
+            Type: ExpressionEvaluator
+            Children:
+            - Name: Expression
+              Id: g=5579c8797f172a15e1f43fb1578cdc25
+              Type: BaseDataVariableType
+              DataType: String
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: "{0}==\"it-IT\""
+            - Name: ns=7;Source0
+              Id: g=e9aeb2fa8fabd2ee32781796c3672f90
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Id: g=3e4719c6ca948b50dfc45dfbfcef57ed
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "{Session}/ActualLanguage"
+        - Name: HeaderAlignment
+          Id: g=a8f77487a3009005bc7dbea9841af6ad
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=524b7f0675c986eb7adce6dd5d4d0c3a
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=7bdcb4695c4f004d42f731612172a33e
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/ClientUserId_it-IT"
+        - Name: DataItemTemplate
+          Id: g=f041f2ef3f7dc1dbe552475eabdb43d2
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=4bd0323e4968f287f80e7b49d07c619e
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: DynamicLink
+              Id: g=41dce89ad1e0754104a75f3aa04d3629
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}/ClientUserId_it-IT"
+      - Name: ClientUserId_US
+        Id: g=9223d620120490bcb5d11e0e03cdb08b
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=e479f78e995bf2b803eda28f3f6df35f
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"User name"}
+        - Name: Width
+          Id: g=f055c70811765e7334b56d438effa720
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: 240.0
+        - Name: Visible
+          Id: g=078250e9ca224ae5c2520808d06af93a
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+          Children:
+          - Name: ExpressionEvaluator1
+            Id: g=8b0319fc3bb5807604b7786f9072a379
+            Type: ExpressionEvaluator
+            Children:
+            - Name: Expression
+              Id: g=029f8ab2823d327e8920297ea8a774a9
+              Type: BaseDataVariableType
+              DataType: String
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: "{0}==\"en-US\""
+            - Name: ns=7;Source0
+              Id: g=18c7c0c96ed24459a45c85854579ba20
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Id: g=3121f1f0332538420a715f257551d5d1
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "{Session}/ActualLanguage"
+        - Name: HeaderAlignment
+          Id: g=874b9bfa1cb134438c3fac571368cd91
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=f5064c5c0079e5e7bb8a2de1f28285c0
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=36d2c7f581aea67fd3222011747bdff1
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/ClientUserId_en-US"
+        - Name: DataItemTemplate
+          Id: g=61ac7e9299b5405b7e103c6ed49fcc7f
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=486ce55ab63f626032499315098e400a
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: DynamicLink
+              Id: g=8873653addf7e24425c35192b4b31eb6
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}/ClientUserId_en-US"
+      - Name: ValueChange_IT
+        Id: g=798548980c1e25380d5bab296a33b15c
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=d5067fddaa2380873bba2d5dc6db028d
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"Valore cambiato"}
+        - Name: Width
+          Id: g=23ff6173e979a0c01428e8ea18eddaf7
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: -1.0
+        - Name: Visible
+          Id: g=9bc4bfc9d3d31a8ef608768b48845f49
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+          Children:
+          - Name: ExpressionEvaluator1
+            Id: g=83c4db5039550537151814181fc3f197
+            Type: ExpressionEvaluator
+            Children:
+            - Name: Expression
+              Id: g=c657fcf4a745bc4acd3043a26453e63a
+              Type: BaseDataVariableType
+              DataType: String
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: "{0}==\"it-IT\""
+            - Name: ns=7;Source0
+              Id: g=64790fe206506f9cec011655611d5509
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Id: g=89654774101142d90d79fb9d272b3272
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "{Session}/ActualLanguage"
+        - Name: HeaderAlignment
+          Id: g=cb6952e5e67ca38f7914141758b6bd3b
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=2b96e6d4ff1f12e85fcd3117434aaf3e
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=61b1cb7f37aeb9cc2d306b2434a657f8
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/ValueChange_it-IT"
+        - Name: DataItemTemplate
+          Id: g=bd8f62aaab719d2b625e441f1a21c056
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=6f2cfc23d51128bfd3788088cd9c1279
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: DynamicLink
+              Id: g=5f3a7c38620ee8a0cc24e4a5e04d8004
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}/ValueChange_it-IT"
+      - Name: ValueChange_US
+        Id: g=8e3fb2aee37228bc0d38db1a242e6ebf
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=d7aff17f46f149539b9fd642cfcab29b
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"Valore cambiato"}
+        - Name: Width
+          Id: g=27353f7ee420ae6e41d47b1b15e83084
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: -1.0
+        - Name: Visible
+          Id: g=17080ad74d5b98b4f30801b5ca06f0ce
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+          Children:
+          - Name: ExpressionEvaluator1
+            Id: g=c806e94b845752275feffb7f333613d1
+            Type: ExpressionEvaluator
+            Children:
+            - Name: Expression
+              Id: g=b02823f45d11bdbdf37006d36d3a9475
+              Type: BaseDataVariableType
+              DataType: String
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: "{0}==\"en-US\""
+            - Name: ns=7;Source0
+              Id: g=8bbafb9686f08bdcedf54cd26c51de66
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Id: g=4446057bc98211948168b72766fdb7c3
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "{Session}/ActualLanguage"
+        - Name: HeaderAlignment
+          Id: g=1a3d74e184f8972b74d670fe8a165107
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=6eb9bea47a3e6ec764c95dfd2cf6e3ec
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=05c44a2cbbf6e7b58c8596acb10a447b
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/ValueChange_en-US"
+        - Name: DataItemTemplate
+          Id: g=49d800218299a5d6a7a3c636dd1093d6
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=f38c6318ff6fe046df3f99acd00292da
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: DynamicLink
+              Id: g=d94471b57cacfb3fe1cf57aacb232191
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}/ValueChange_en-US"
+      - Name: SourceNode
+        Id: g=76d61a3a12e44d9a6456ee7ae653b38d
+        Type: DataGridColumn
+        Children:
+        - Name: Title
+          Id: g=905745d2a5ff88ac50fa9b67bcafdc38
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Value: {"NamespaceIndex":38,"TextId":"Variable changed"}
+        - Name: Width
+          Id: g=e4c0ddbce6f71603dbced3f85fd11e97
+          Type: BaseDataVariableType
+          DataType: Size
+          Value: -1.0
+        - Name: Visible
+          Id: g=76d9c2c315988b139eef8effa54d0e74
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+        - Name: HeaderAlignment
+          Id: g=1497933f8f30b7ae620b360b4dfcac7f
+          Type: BaseDataVariableType
+          DataType: TextHorizontalAlignment
+        - Name: ContentAlignment
+          Id: g=38cad5150fa0b4dbd8481fb8529b6f04
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+        - Name: OrderBy
+          Id: g=d6fd24589084b352da1ac4e4fe48dfa9
+          Type: BaseDataVariableType
+          DataType: NodePath
+          Value: "{Item}/SourceNode"
+        - Name: DataItemTemplate
+          Id: g=4c58b5c19a286e7b3ef84aa6f80d0f43
+          Type: DataGridLabelItemTemplate
+          Children:
+          - Name: Text
+            Id: g=3108b67cb35ada4029625dfa9832a82e
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: DynamicLink
+              Id: g=7fb2f560594d07119358d358ea9ab03f
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}/SourceNode"
+    - Name: SelectedItem
+      Id: g=2fec691cad9d04403305d5aff35a5faf
+      Type: NodePointer
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=1e1dde52bede346ad17f029aeda647b8
+        Type: PropertyType
+        DataType: NodeId
+    - Name: UISelectedItem
+      Id: g=594f1844faf06d224be6743f760ffd89
+      Type: BaseDataVariableType
+      DataType: NodeId
+      AccessLevel: Read
+    - Class: Reference
+      Target: ns=9;i=504
+      Direction: Forward
+    - Name: Width
+      Id: g=8ba3aa41c08a1a763ed9263979f55583
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 200.0
+    - Name: Height
+      Id: g=f8158f80dc1abb4df332dc858071efec
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 100.0
+    - Name: Item
+      Id: g=59f14bf2ef22b7e5e828662079766563
+      Type: Alias
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=6c6a0dfcbffdd57d91c49a04d7f1e082
+        Type: PropertyType
+        DataType: NodeId
+    - Name: HorizontalAlignment
+      Id: g=5e9d462e10354e83929b12666c8dea80
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=c2e9d128adc5f1864d0621b15dc1959f
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: SortColumn
+      Id: g=0367c0c94ce3149b8b28fc4e835e83ad
+      Type: BaseDataVariableType
+      DataType: NodeId
+      Children:
+      - Name: DynamicLink
+        Id: g=4e98f142b916381f280728f1e7794f13
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../Columns/LocalTime@NodeId"
+    - Name: SortOrder
+      Id: g=e191d9832caa6eb0a7cf3d92d62b75ce
+      Type: BaseDataVariableType
+      DataType: SortOrderEnum
+      Value: 1
+    - Name: AutoRefreshTime
+      Id: g=795f211cf498aa8ca5cce35f9afb99b4
+      Type: BaseDataVariableType
+      DataType: Duration
+      ModellingRule: Optional
+      Value: "0:00:00:01.0000000"
+    - Name: DataListStyle
+      Id: g=c955234ede9faf3afec164a3858daddf
+      Type: BaseDataVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "DataGridStyle"
+  - Name: HorizontalAlignment
+    Id: g=fbb211b773834a6f661d812c4b521560
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=01e0dd7213e91f275de5e9e053723a21
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3

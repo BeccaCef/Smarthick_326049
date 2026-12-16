@@ -1,0 +1,1133 @@
+Name: Loggers
+Id: g=2e4a9e617b4638e8a7762f90d6c35826
+Type: LoggersCategoryFolder
+Children:
+- Name: DataLogger_ServiceTrend
+  Id: g=f3bf244b4297e2bc7c0ef69d9a756079
+  Type: DataLogger
+  Children:
+  - Name: SamplingMode
+    Id: g=0cb64c0a1f7406fecfcd86011b226a21
+    Type: PropertyType
+    DataType: SamplingModeEnum
+    Value: 1
+  - Name: Store
+    Id: g=51b91fabf9fa6bba49b8e0d149dd554a
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/DataStores/Service"
+    Children:
+    - Name: Kind
+      Id: g=84459153370e7fff2722853a96bfc614
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/Store"
+  - Name: VariablesToLog
+    Id: g=4c590e3bdbfe709be1eb51d8184d5657
+    Type: BaseObjectType
+    Children:
+    - Name: TrendInt
+      Id: g=b961ffe2d06b99506e55b655e24c50fd
+      Type: VariableToLog
+      DataType: Int16
+      Children:
+      - Name: LastValue
+        Id: g=78d6c94404d18be10ddb77fe235a3d15
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=f1985176dc3c4e2047961931743f90dc
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=6c0cea1575b89262517473d691bb547b
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=73d6d24d8b1213d5c0753b0edca5c39e
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../CommDrivers/ModbusTCP/PLC/Tags/Custom/TrendInt"
+        Children:
+        - Name: Mode
+          Id: g=06b582c5bdb8066b375d2d20b32c6012
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: TrendDInt
+      Id: g=4f0f0b29cd02301f32fd4152e0b1f459
+      Type: VariableToLog
+      DataType: Int32
+      Children:
+      - Name: LastValue
+        Id: g=8fcf5ce840b5c9613ed23d327e5c71f3
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=22f7fee74ccc9aa56225ddff97a366d9
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=41a08c3aad9ea29495b594381de2d671
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=1795a13f99f5e8eacfb75ab443a213cb
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../CommDrivers/ModbusTCP/PLC/Tags/Custom/TrendDInt"
+        Children:
+        - Name: Mode
+          Id: g=89c4079eb4abde539cad2251a4893683
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: TrendFloat
+      Id: g=77e35bb76e4d7c598412b6c65fe190f8
+      Type: VariableToLog
+      DataType: Float
+      Children:
+      - Name: LastValue
+        Id: g=e7020a1ae5d341e25b2c76f3740043c6
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=4b6c9cd89c585dc5af07d7d4fdd83041
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=a6e1780f8bf3c6f4dff9db68ec56cb20
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=0c086265fb2cf3640ca9c8d9223a255e
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../CommDrivers/ModbusTCP/PLC/Tags/Custom/TrendFloat"
+        Children:
+        - Name: Mode
+          Id: g=8c8f675855f9adad3fb584475ce51bc5
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: TrendBoolMW
+      Id: g=0a8d3864fff65520626f10ea99996017
+      Type: VariableToLog
+      DataType: Boolean
+      Children:
+      - Name: LastValue
+        Id: g=f165bb17a278b5f3c3a25dab3e25c5fd
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=574f04d1b9d017554462ec6a07478b21
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=b83783c0d7f355e82dd4d02f5116cd05
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=208527eace062d11bbf700f17da4ad12
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../CommDrivers/ModbusTCP/PLC/Tags/Custom/TrendBoolMW"
+        Children:
+        - Name: Mode
+          Id: g=6837e22c78829ca13e933559a4557d54
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: TrendBoolM
+      Id: g=57575e6e5a033f21632dd5a39afcf6b7
+      Type: VariableToLog
+      DataType: Boolean
+      Children:
+      - Name: LastValue
+        Id: g=04174abe40a71f43d6767dea9479d719
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=3ced64abde458fd9b364f9f0e322061e
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=0f63f5fddda5e8bbf04f6b0fee76f846
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=ba09919d37cbf7526b9442caa886dbfe
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../CommDrivers/ModbusTCP/PLC/Tags/Custom/TrendBoolM"
+        Children:
+        - Name: Mode
+          Id: g=13e222d922a82c4c8f415ba6b05307c4
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+  - Class: Reference
+    Target: ns=11;i=21
+    Direction: Forward
+  - Name: LogLocalTime
+    Id: g=5de93cabe95268e71162c9c1f175490a
+    Type: PropertyType
+    DataType: Boolean
+    Value: true
+  - Name: TableName
+    Id: g=b11a3d6a5c5629c295f356774debe49b
+    Type: PropertyType
+    DataType: String
+    Value: "ServiceTrend"
+  - Name: PollingPeriod
+    Id: g=ea4e9234b889b6e281840c702aa75f41
+    Type: PropertyType
+    DataType: Duration
+    Value: "0:00:00:01.0000000"
+- Name: AlarmsEventLogger
+  Id: g=6b69937f9438cbea3eaaf41677061779
+  Type: EventLogger
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Children:
+  - Name: Enabled
+    Id: g=0551a5e9dfe9b513a27dbcf4a637dafa
+    Type: PropertyType
+    DataType: Boolean
+    Value: true
+  - Name: Store
+    Id: g=21480536d3e85c5ffb8bf49e134c6540
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/DataStores/Historical"
+    Children:
+    - Name: Kind
+      Id: g=ae571432b9a94a06526330a90594bbdb
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/Store"
+    - Name: NodeClass
+      Id: g=3d56846159388a83f08dcdf5ccff28b4
+      Type: PropertyType
+      DataType: NodePointerNodeClass
+  - Name: EventFieldPaths
+    Id: g=2fa857a323a2ccbc42adeeda98d39f34
+    Type: BaseObjectType
+    Children:
+    - Name: LocalTime
+      Id: g=7409af3c37bcf9f483c49e881a723f57
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "0:LocalTime"
+    - Name: Code
+      Id: g=ae1b9ec95f877f34eae33e07846936ae
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/38:Code"
+    - Name: ActiveState_Id
+      Id: g=f94387a81ae2c7360da2750e7b7538ef
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:ActiveState/0:Id"
+    - Name: AckedState_Id
+      Id: g=75f5536e2c464ae16e7e9511efb3b0dd
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:AckedState/0:Id"
+    - Name: Message
+      Id: g=2731fc6924d730b8af98da30a33f4465
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:Message"
+    - Name: Severity
+      Id: g=4b85b6833da62cef399a9ad5e3a1deda
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:Severity"
+    - Name: SourceName
+      Id: g=8cebb4e578d14953dc1eff354d5454fc
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:SourceName"
+    - Name: Time
+      Id: g=fd633755bc10532c9f58b26298d20b02
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:Time"
+  - Name: EventConfigurations
+    Id: g=c219fcdec3bbdda0f7b8afc7deb72b82
+    Type: BaseObjectType
+    Children:
+    - Name: EventConfiguration
+      Id: g=962affbadf3826aef2ed8620021edf01
+      Type: EventConfiguration
+      Children:
+      - Name: MonitorSubtree
+        Id: g=5d2d261579b91dbffabcdee274b408fc
+        Type: PropertyType
+        DataType: Boolean
+      - Name: EventType
+        Id: g=97bad52b696ed7c3df688efb1bbb4d72
+        Type: NodePointer
+        DataType: NodeId
+        ReferenceType: HasProperty
+        Value: "/Types/EventTypes/BaseEventType/ConditionType/AcknowledgeableConditionType/AlarmConditionType"
+        Children:
+        - Name: Kind
+          Id: g=a5f2f51ba0fd8b77b3d8dd7281a096a4
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/EventTypes/BaseEventType"
+        - Name: NodeClass
+          Id: g=020e5fe3fce7a01676abc19ff346dff8
+          Type: PropertyType
+          DataType: NodePointerNodeClass
+          Value: 1
+  - Name: EventArguments
+    Id: g=7f95098d81ae424c18b7d457a1d77ed4
+    Type: BaseObjectType
+    Children:
+    - Name: EventTypeId
+      Id: g=a892392683e007808d8f348276f175b7
+      Type: BaseDataVariableType
+      DataType: NodeId
+    - Name: LocalTime
+      Id: g=e28f6ed9a15b119f607e1bb7a92eb5ba
+      Type: BaseDataVariableType
+      DataType: TimeZoneDataType
+    - Name: Code
+      Id: g=1bd1d2bdb45ee67e7f4d332ce9495d5c
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: ActiveState_Id
+      Id: g=a9743ca3d05b0af7e566130ae13149c6
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: AckedState_Id
+      Id: g=a17d8a74a3c5c74779cacd554c2033e4
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: Message
+      Id: g=0febcc2699a300e8acd2fb3a2fb4afdc
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Severity
+      Id: g=0fbc43a46d33442537c9767b0164aa29
+      Type: BaseDataVariableType
+      DataType: UInt16
+    - Name: SourceName
+      Id: g=c302d61606118618d0e40ee32ccd3edc
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: Time
+      Id: g=0b596bbef25f937fa9ae46542430938f
+      Type: BaseDataVariableType
+      DataType: UtcTime
+  - Name: EventFieldsToLog
+    Id: g=8dbff598706cef3db6eee199ca3328f1
+    Type: BaseObjectType
+    Children:
+    - Name: LocalTime
+      Id: g=4e818b1e3ccc165b393f80ac9529abe7
+      Type: EventFieldToLog
+      DataType: DateTime
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=454318bc42412c21455f0e99f0e5ca79
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=3d65130d5db31857142f5f8a86f227c7
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          Value: "{0} + {1}"
+        - Name: ns=7;Source0
+          Id: g=b0eeeb26575ef8cea8596bfa1247f755
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=26362135df93aadf5b8ef3d44fad8792
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/Time"
+        - Name: ns=7;Source1
+          Id: g=ec3c06be5d7fef70d7cf762066b21ef5
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=508cd62cc0c3b8917ec3beb7751cb608
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/LocalTime"
+    - Name: Code
+      Id: g=e98e50371cc94a875a3821186d5b3187
+      Type: EventFieldToLog
+      DataType: String
+      Children:
+      - Name: DynamicLink
+        Id: g=c6079df39695670f4908d822f541a4b6
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/Code"
+    - Name: ActiveState_Id
+      Id: g=0142bd7483986af73e3353f3622ed984
+      Type: EventFieldToLog
+      DataType: Boolean
+      Children:
+      - Name: DynamicLink
+        Id: g=e3bc0c794b094837e52cdd7a8201e1e3
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/ActiveState_Id"
+    - Name: AckedState_Id
+      Id: g=0095cc6726a11e68ff0cb44d9d2ecd3b
+      Type: EventFieldToLog
+      DataType: Boolean
+      Children:
+      - Name: DynamicLink
+        Id: g=104c50505e01824f4535b5d7d187eca4
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/AckedState_Id"
+    - Name: Message
+      Id: g=51f23615fa50ba5335d189da209c18c1
+      Type: EventFieldToLog
+      DataType: LocalizedText
+      Children:
+      - Name: DynamicLink
+        Id: g=bbded37b3acbf3b0e713b2001ee577db
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/Message"
+        Children:
+        - Name: IsPull
+          Id: g=6709b175f9f9423788277d88bebc6b89
+          Type: BaseVariableType
+          DataType: Boolean
+          Value: true
+    - Name: Severity
+      Id: g=769e3f0d42f7ee047f19883c14648f80
+      Type: EventFieldToLog
+      DataType: UInt16
+      Children:
+      - Name: DynamicLink
+        Id: g=12956c40a607d019d570de94e9db9c12
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/Severity"
+    - Name: SourceName
+      Id: g=bcae3fc8fefb542f1731af4d1c5c5db3
+      Type: EventFieldToLog
+      DataType: String
+      Children:
+      - Name: DynamicLink
+        Id: g=70cb626c56eaf7c3d6d7024e4581a372
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/SourceName"
+  - Name: ns=21;LibraryReference
+    Id: g=ca13cad9051c10b6e789d1d2ce729409
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 21
+      },
+      "Body": {
+       "libraryGuid": "7402740dce8643d69ca9ee0cf46be879",
+       "objectGuid": "df6233508c9f71867893e1293298fdb7",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }
+- Name: AuditTrail_Users
+  Id: g=27ee3c6645383dbee359705c31f16bf8
+  Type: EventLogger
+  Children:
+  - Name: Enabled
+    Id: g=3671ac8c5bc0d66f02abc2985f1f4e7e
+    Type: PropertyType
+    DataType: Boolean
+    Value: true
+  - Name: Store
+    Id: g=20e67737d2067fe9270b475b08fae994
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/DataStores/Historical"
+    Children:
+    - Name: Kind
+      Id: g=175e1c1f24e252af666f08df7ab9214b
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/Store"
+  - Name: EventConfigurations
+    Id: g=46172dfc6d2938185c4a5f31fd14da8c
+    Type: BaseObjectType
+    Children:
+    - Name: EventConfiguration1
+      Id: g=d4f0db7b661401a780cd9fd6a109b763
+      Type: EventConfiguration
+      Children:
+      - Name: EventType
+        Id: g=bbc962db9c5b4d85de5c0c43071087ed
+        Type: NodePointer
+        DataType: NodeId
+        ReferenceType: HasProperty
+        Value: "/Types/EventTypes/BaseEventType/AuditEventType/UserSessionEvent"
+        Children:
+        - Name: Kind
+          Id: g=6a6ca22db180bf80252d528811643b48
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/EventTypes/BaseEventType"
+      - Name: ExcludeNonInteractiveSessions
+        Id: g=1024f2e982189f4b7e36e53ac694cb33
+        Type: PropertyType
+        DataType: Boolean
+        Value: true
+  - Name: EventFieldPaths
+    Id: g=64ffdc3aed4fe7d8133064f3145919ed
+    Type: BaseObjectType
+    Children:
+    - Name: LocalTime
+      Id: g=32852a2a42ad33a1cb8c4873678d0b8e
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:LocalTime"
+    - Name: SourceName
+      Id: g=a8ec9b5736e0dd85748e08914dbb4c46
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:SourceName"
+    - Name: Time
+      Id: g=42536cffadc913b56428dc48dd67dc2e
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:Time"
+    - Name: ClientUserId
+      Id: g=d8249c4f64d3f5516320edd10a3a448a
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:ClientUserId"
+    - Name: Status
+      Id: g=1ab55d850b50219cb94bee03c9e7e009
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:Status"
+  - Name: EventArguments
+    Id: g=9791ef2e9dd6a7c3586f93c2122a2e70
+    Type: BaseObjectType
+    Children:
+    - Name: EventTypeId
+      Id: g=3f4b64345fb30ea04db8edfa3de928ec
+      Type: BaseDataVariableType
+      DataType: NodeId
+    - Name: LocalTime
+      Id: g=e1efd965de3e8dd0e9c9960dd4c4d991
+      Type: BaseDataVariableType
+      DataType: TimeZoneDataType
+    - Name: SourceName
+      Id: g=baf38a032fea82d42ae4cee3925bcd50
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: Time
+      Id: g=c866b189d98968e30182d2e09b8dbc05
+      Type: BaseDataVariableType
+      DataType: UtcTime
+    - Name: ClientUserId
+      Id: g=3e2d3f5092c7cf209448f6ed290ceff4
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: Status
+      Id: g=4abb25c91c431bc9cff79af1769d02f6
+      Type: BaseDataVariableType
+      DataType: Boolean
+  - Name: EventFieldsToLog
+    Id: g=b13e21fac9d9345963d8d98968df95bb
+    Type: BaseObjectType
+    Children:
+    - Name: LocalTime
+      Id: g=aa3a613bbbd004a4694a345664e440bd
+      Type: EventFieldToLog
+      DataType: DateTime
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=3e8b3fd0e0c08f1579d82940f14bc792
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=e22703cd1eff13841b1d4975e6e21c26
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          Value: "{0} + {1}"
+        - Name: ns=7;Source0
+          Id: g=3caa09b5bb0fa6336a4337b143cc5492
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=dd65a8f8cbc5d4602d4372d6dab6362f
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/Time"
+        - Name: ns=7;Source1
+          Id: g=fb3f0c04580528682fb11325e53ca00c
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=29c55ddc42c43d0a1992fa983fc5daae
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/LocalTime"
+    - Name: Time
+      Id: g=65e87007a1e1a7370ecbfda0a5b624d2
+      Type: EventFieldToLog
+      DataType: UtcTime
+      Children:
+      - Name: DynamicLink
+        Id: g=03ea77cf5c949254795578d3f52c1289
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/Time"
+    - Name: ClientUserId
+      Id: g=ed447a0d2f3b47aa1df415090e4f22e2
+      Type: EventFieldToLog
+      DataType: LocalizedText
+      Value: {"LocaleId":"it-IT","Text":""}
+      Children:
+      - Name: KeyValueConverter1
+        Id: g=567ef9195836148d7a12ebd4776acaf0
+        Type: ValueMapConverter
+        Children:
+        - Name: Source
+          Id: g=9fb719f932f38c963ee02ff909c3c60c
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=01a71eca13e0f1bc621b052fc6f262b0
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/ClientUserId"
+        - Name: ns=7;Pairs
+          Id: g=7b7bd8c603f1966ce1409eebfb360111
+          Type: BaseObjectType
+          Children:
+          - Name: Pair
+            Id: g=812d0c04361613bd4d24cec497c13ab8
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=d06a99775e602294c155788588d777e2
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "StartingUser"
+            - Name: Value
+              Id: g=da89c201ed34bdf28c080f7565058da4
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"UtenteBase"}
+          - Name: Pair1
+            Id: g=f0679a814b3d417a420583270908fd67
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=80abd96122369cb6ef065d836bfbe22d
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Guest"
+            - Name: Value
+              Id: g=b7dae50e7585c5f348f446965a3ff0e2
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Ospite"}
+          - Name: Pair2
+            Id: g=42a543d7caf42beffc38379ced88d579
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=a4fea12169ef13ba7e415053a104a238
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Operator"
+            - Name: Value
+              Id: g=d08c943067df5b458983d2bd80431e10
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Operatore"}
+          - Name: Pair3
+            Id: g=a8abd3b72a12ae2101db7831fccbfd60
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=76551a25f8fcba59cb048837127eed45
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Supervisor"
+            - Name: Value
+              Id: g=0d160a3b2df9012bc861761858ce4ec2
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Supervisore"}
+          - Name: Pair4
+            Id: g=35dca8ae0e4d50b8d59dab52e6f3c7b9
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=421d4d5da433a64b1ba4d78ca3ac7a06
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Maintainer"
+            - Name: Value
+              Id: g=57d1e0ba65148a33e957b723dd536414
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Manutentore"}
+          - Name: Pair5
+            Id: g=42ad55fdca31a86c6598406a95eb3af5
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=3eac8533e82172f91f67b91e1103f9db
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Administrator"
+            - Name: Value
+              Id: g=afd633c3d7489d3da3d6515d2814e7ca
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Amministratore"}
+        - Name: IsPull
+          Id: g=c516b2a4b5f277646f0a6fc3ba04651d
+          Type: PropertyType
+          DataType: Boolean
+          ReferenceType: HasComponent
+          Value: true
+    - Name: SourceName
+      Id: g=34dbdac3446adbf4c95d2678562f02a0
+      Type: EventFieldToLog
+      DataType: String
+      Children:
+      - Name: DynamicLink
+        Id: g=7c203c398ebb22b832fc74a198d42ac5
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/SourceName"
+    - Name: Status
+      Id: g=f305088b596ead3d78847ead36a71ac6
+      Type: EventFieldToLog
+      DataType: Boolean
+      Children:
+      - Name: DynamicLink
+        Id: g=a709d94fc067591cf422f10a8268d787
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/Status"
+  - Name: ns=21;LibraryReference
+    Id: g=a850338cb22e5ccd2c1abf43697d083c
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 21
+      },
+      "Body": {
+       "libraryGuid": "7344c8914e1d77b33c807b2e47377af1",
+       "objectGuid": "1c9b8800296a9b8beb360e371c3f5b18",
+       "objectVersion": 2,
+       "highestIgnoredVersion": 0
+      }
+     }
+- Name: AuditTrail_Production
+  Id: g=75c583945390e9747378392cc266b96a
+  Type: EventLogger
+  Children:
+  - Name: Enabled
+    Id: g=63dab40e877c37d6f47555b7cb0e4e6e
+    Type: PropertyType
+    DataType: Boolean
+    Value: true
+  - Name: Store
+    Id: g=08c1a2e19832700eee17f5c09c5591b0
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/DataStores/Historical"
+    Children:
+    - Name: Kind
+      Id: g=f563575d45bcd15b36ba3127be5f0bd9
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/Store"
+  - Name: EventConfigurations
+    Id: g=d49d1af8f13c80372e4433bf4e9c52f5
+    Type: BaseObjectType
+    Children:
+    - Name: EventConfiguration2
+      Id: g=c95cdb2d3866b241db132ea91337c809
+      Type: EventConfiguration
+      Children:
+      - Name: EventType
+        Id: g=4260b8ac19e373d188050b75e10a58de
+        Type: NodePointer
+        DataType: NodeId
+        ReferenceType: HasProperty
+        Value: "/Types/EventTypes/BaseEventType/AuditEventType/AuditUpdateEventType/AuditWriteUpdateEventType"
+        Children:
+        - Name: Kind
+          Id: g=d50e19083b277072cb4d7feaab688883
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/EventTypes/BaseEventType"
+      - Name: EventSource
+        Id: g=700fb0b3f00a9c80e27b60dc020b7ad5
+        Type: NodePointer
+        DataType: NodeId
+        ReferenceType: HasProperty
+        Value: "/Objects/Smarthick_326049/Model/AuditTrail_Tags"
+        Children:
+        - Name: Kind
+          Id: g=ee53ec058970e5931d16e5a970ecb281
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType"
+      - Name: ExcludeNonInteractiveSessions
+        Id: g=28e6f574fa72a28d3e52d15ffbba8eb2
+        Type: PropertyType
+        DataType: Boolean
+        Value: true
+  - Name: EventFieldPaths
+    Id: g=5f60d29dbdc2b26c0644f12fdbe7278e
+    Type: BaseObjectType
+    Children:
+    - Name: LocalTime
+      Id: g=96fc5244e40fa8a1bfceaff8d790266c
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:LocalTime"
+    - Name: SourceNode
+      Id: g=760000c9d54e8be077897240962a4fd4
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:SourceNode"
+    - Name: Time
+      Id: g=aea7edec9dda4ecf00f5678d3e4a4a0b
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:Time"
+    - Name: ClientUserId
+      Id: g=fba4502767a07583a20331a9ff71a069
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:ClientUserId"
+    - Name: AttributeId
+      Id: g=60957539dc3d3f4fd1207d5adc1e4b05
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:AttributeId"
+    - Name: NewValue
+      Id: g=85d96aa09b0c3dadca03f736ccfa4716
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:NewValue"
+    - Name: OldValue
+      Id: g=e2ca89196585139c884f0de7a7280993
+      Type: EventFieldPath
+      DataType: NodePath
+      Value: "/0:OldValue"
+  - Name: EventArguments
+    Id: g=51e46f3c398cd65987000f9c75e7ce47
+    Type: BaseObjectType
+    Children:
+    - Name: EventTypeId
+      Id: g=d138440ef87a81a7b12b833c7da266f2
+      Type: BaseDataVariableType
+      DataType: NodeId
+    - Name: LocalTime
+      Id: g=4743657188a4c4ea67e61636f69c1837
+      Type: BaseDataVariableType
+      DataType: TimeZoneDataType
+    - Name: SourceNode
+      Id: g=4aa805e44d1fb57ad0dff14ae0713507
+      Type: BaseDataVariableType
+      DataType: NodeId
+    - Name: Time
+      Id: g=b1797b79dd65577457588331d5054913
+      Type: BaseDataVariableType
+      DataType: UtcTime
+    - Name: ClientUserId
+      Id: g=ec533e579f2a8e9626d0dd8584303e6a
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: AttributeId
+      Id: g=ba6fbc0142e136d0dec5db83d8731034
+      Type: BaseDataVariableType
+      DataType: UInt32
+    - Name: NewValue
+      Id: g=f3e552cf561464a5939b110c06df502a
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+    - Name: OldValue
+      Id: g=4f9ae3f9bf9d720f74389709949d91af
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+  - Name: EventFieldsToLog
+    Id: g=d279656354005c959a231430dbd043f7
+    Type: BaseObjectType
+    Children:
+    - Name: LocalTime
+      Id: g=51052a38baea6c5b950da8c444228469
+      Type: EventFieldToLog
+      DataType: DateTime
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=68fd83ac0018a654b83cf6292b25ce01
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=33f2b11480744cd22cdb11f4fddd2d57
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          Value: "{0} + {1}"
+        - Name: ns=7;Source0
+          Id: g=ec99f3be3cf379ccb1db1f4fdea1d0f2
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=850657a0ba879d8e7599c4f2de21b3a8
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/Time"
+        - Name: ns=7;Source1
+          Id: g=1e7c93bef128fbd35daa1f2d2a9229b8
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=3b53f18f9822a7609540de4d3feb7cd5
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/LocalTime"
+    - Name: Time
+      Id: g=622c09dca5bded82286bbb6ce84c17c3
+      Type: EventFieldToLog
+      DataType: UtcTime
+      Children:
+      - Name: DynamicLink
+        Id: g=87a5078965a8839d257a7741b4d78be9
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/Time"
+    - Name: ClientUserId
+      Id: g=5b6ef3cbde9548ad15b248122678d4b8
+      Type: EventFieldToLog
+      DataType: LocalizedText
+      Value: {"LocaleId":"it-IT","Text":""}
+      Children:
+      - Name: KeyValueConverter1
+        Id: g=007120edc8ecb2eee0ab86d989a88b25
+        Type: ValueMapConverter
+        Children:
+        - Name: Source
+          Id: g=e0fbc32d8f9c2cfc2d5779a53238b36d
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=c7c3e49c1706243a73294d09f991a3d0
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/ClientUserId"
+        - Name: ns=7;Pairs
+          Id: g=8a6116d987c5dd5322e691e215a06e8c
+          Type: BaseObjectType
+          Children:
+          - Name: Pair
+            Id: g=d858ecf8a77758e7eced0bec8bde2ac5
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=be69ca814e0f21fbf236808935189dc6
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "StartingUser"
+            - Name: Value
+              Id: g=f9eb21a639c6a1a0d557aab00cd8d5d5
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"UtenteBase"}
+          - Name: Pair1
+            Id: g=56b1334a2625b0b538c7b4742c4ca718
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=615ff01712df61d8d1d8525ae63b3c7b
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Guest"
+            - Name: Value
+              Id: g=52566781d88042495e8cb3b338ef90a9
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Ospite"}
+          - Name: Pair2
+            Id: g=62d18fb6ef32c76a24a221677f8f6957
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=17f27b8f2bf86806341e6781669c74a9
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Operator"
+            - Name: Value
+              Id: g=78a960273b99dc8f1a1fdd9135f71bb9
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Operatore"}
+          - Name: Pair3
+            Id: g=d046174dc826c5f6c0ae310b535e3e76
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=57b67d401ff164e6460f7e8784a8df65
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Supervisor"
+            - Name: Value
+              Id: g=cd57370f41f9c0597929198db4b22fe9
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Supervisore"}
+          - Name: Pair4
+            Id: g=e433fc7a6ce088947a15dd91ebe337dd
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=e1d4e2999b9eadaaf93f3b40fc68d91d
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Maintainer"
+            - Name: Value
+              Id: g=49a6968a78724b762253c4046f2426d7
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Manutentore"}
+          - Name: Pair5
+            Id: g=7211b3e3643cad0a511881655ec35eb6
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=8a1ef7dbc0385390a1d60d2398ed2d6e
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Administrator"
+            - Name: Value
+              Id: g=c39319e502a395c62cc5377c5fb4688c
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Amministratore"}
+        - Name: IsPull
+          Id: g=5170301b86c1cf483aaa0b35299dab77
+          Type: PropertyType
+          DataType: Boolean
+          ReferenceType: HasComponent
+          Value: true
+    - Name: ValueChange
+      Id: g=b74090fa592103b1722c90536088334f
+      Type: EventFieldToLog
+      DataType: LocalizedText
+      ValueRank: Any
+      Value: {"LocaleId":"it-IT","Text":""}
+      Children:
+      - Name: StringFormatter1
+        Id: g=5d077125cb6877c1f00e8c48b39ab69f
+        Type: StringFormatter
+        Children:
+        - Name: Format
+          Id: g=47c3639bcc3be6837bd746bbabf4c692
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ReferenceType: HasParameter
+          Value: {"NamespaceIndex":38,"TextId":"{0} to {1} value changed"}
+        - Name: ns=7;Source0
+          Id: g=a16526c33a4e9d5eb45c902a39cf2f71
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=ac817ae2dd9b78333e8ccbcad94996f9
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/OldValue"
+        - Name: ns=7;Source1
+          Id: g=7550938179d96f9ed4571b4408560b26
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=f8b58f34f43aaf4b37f54415adc8b1a5
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../EventArguments/NewValue"
+    - Name: SourceNode
+      Id: g=4c5ec7aeeb61d703e2d6d05d9b9a14fd
+      Type: EventFieldToLog
+      DataType: String
+      ValueRank: Any
+      Children:
+      - Name: DynamicLink
+        Id: g=a0d45c71ef301bbae3c833cc74b6bc61
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../EventArguments/SourceNode@BrowseName"
+  - Name: ns=21;LibraryReference
+    Id: g=978eed48d30a9fc534368b0b6e5830f7
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 21
+      },
+      "Body": {
+       "libraryGuid": "7344c8914e1d77b33c807b2e47377af1",
+       "objectGuid": "9e04a6fc15418fbef097821cebbcdbe5",
+       "objectVersion": 2,
+       "highestIgnoredVersion": 0
+      }
+     }

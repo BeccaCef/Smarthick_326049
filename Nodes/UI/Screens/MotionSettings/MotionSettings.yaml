@@ -1,0 +1,8 @@
+Name: MotionSettings
+Id: g=c6ce81d3c553741ae67eeb8dbec876b6
+Type: FolderType
+Children:
+- File: Conveyor/Conveyor.yaml
+- File: MachineConfiguration/MachineConfiguration.yaml
+- File: WorkParameters/WorkParameters.yaml
+- File: 'Z-Axis/Z-Axis.yaml'

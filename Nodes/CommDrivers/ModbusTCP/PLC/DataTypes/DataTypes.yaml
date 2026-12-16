@@ -1,0 +1,616 @@
+Name: DataTypes
+Id: g=b24ade4f627df96f551b9a0ea1a9dab3
+Type: FolderType
+Children:
+- Class: DataType
+  Name: ATV_param_strutt_r002
+  Id: g=aec4d613bbdd47f6a61be597bc5be741
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "ATV_param_strutt_r002",
+    "DataType": {
+     "IdType": 2,
+     "Id": "aec4d613bbdd47f6a61be597bc5be741",
+     "Namespace": 38
+    },
+    "Fields": [{
+      "Name": "Value_list",
+      "DataType": {
+       "Id": 4
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [30]
+     },{
+      "Name": "Param_list_extra",
+      "DataType": {
+       "Id": 4
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [9]
+     },{
+      "Name": "ParamSub_list_extra",
+      "DataType": {
+       "Id": 4
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [9]
+     },{
+      "Name": "Last_index_busy",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Drive_type",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"ATV_param_strutt_r002"}
+  Children:
+  - Name: Default Binary
+    Id: g=94f6b77acf124b58925d48e70a5afb06
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Canopen_debug_strutt
+  Id: g=c90e5ba4360643babfbb01d425a59052
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Canopen_debug_strutt",
+    "DataType": {
+     "IdType": 2,
+     "Id": "c90e5ba4360643babfbb01d425a59052",
+     "Namespace": 38
+    },
+    "Fields": [{
+      "Name": "Stato_master",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Bus_load",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Bus_load_max",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Quality_rx",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Quality_tx",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Quality_error",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Quality_error_max",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Reset_bus_load",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Reset_quality",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Mask_slave_remote",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"Canopen_debug_strutt"}
+  Children:
+  - Name: Default Binary
+    Id: g=33f4e6b5a1484177bca1fd18b3eb5d0f
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Speed_data_strutt
+  Id: g=1dbb78b47aba4dfcb48b093588c54e01
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Speed_data_strutt",
+    "DataType": {
+     "IdType": 2,
+     "Id": "1dbb78b47aba4dfcb48b093588c54e01",
+     "Namespace": 38
+    },
+    "Fields": [{
+      "Name": "Rrpm_max",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Rspeed_max",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "RK_max",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Rrpm_nom",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Rspeed_nom",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "RK_nom",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Rrpm_min",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Rspeed_min",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "RK_min",
+      "DataType": {
+       "Id": 10
+      }
+     }]
+   }
+  DisplayName: {"NamespaceIndex":38,"TextId":"Speed_data_strutt"}
+  Children:
+  - Name: Default Binary
+    Id: g=65dae178a31e4fee9b6136ed130bcc6f
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: Inverter_data_strutt
+  Id: g=1b023b0009c545cc8f654408d1c295ac
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "Inverter_data_strutt",
+    "DataType": {
+     "IdType": 2,
+     "Id": "1b023b0009c545cc8f654408d1c295ac",
+     "Namespace": 38
+    },
+    "Fields": [{
+      "Name": "App_rpm",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Rpm_read",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Velocity_to_convert",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Write_velocity",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Tune_data",
+      "DataType": {
+       "IdType": 2,
+       "Id": "1dbb78b47aba4dfcb48b093588c54e01",
+       "Namespace": 38
+      }
+     },{
+      "Name": "Manual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Tune",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Motor_rotation",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Button_Kmin",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Button_Knom",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Button_Kmax",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Running",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Errore_code",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "CAN_node",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Inverter_use",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Speed_read",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"NamespaceIndex":38,"TextId":"Inverter_data_strutt"}
+  Children:
+  - Name: Default Binary
+    Id: g=66a94a9217b44262ab00ae014f8882bf
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: ATV_pdo_strutt_r007
+  Id: g=3e4d5f44d4de4b40b69b3f8101e7de42
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "ATV_pdo_strutt_r007",
+    "DataType": {
+     "IdType": 2,
+     "Id": "3e4d5f44d4de4b40b69b3f8101e7de42",
+     "Namespace": 38
+    },
+    "Fields": [{
+      "Name": "Extended_status_word",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Digital_input",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Analog_input_1",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Analog_input_2",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Analog_input_3",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Last_fault",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Output_frequency",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Motor_current",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Motor_power",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Consumption",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Safe_torque_status",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Status_word",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Control_effort",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Digital_output",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Analog_output",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "NC1",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "NC2",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "NC3",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "NC4",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Control_word",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Target_velocity",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"ATV_pdo_strutt_r007"}
+  Children:
+  - Name: Default Binary
+    Id: g=6e4cca34b31d49419ba1460b1fda0480
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: T_M_NOC0401_2_IN
+  Id: g=0ed8ff787e074d9c8aa3b21d37734796
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "T_M_NOC0401_2_IN",
+    "DataType": {
+     "IdType": 2,
+     "Id": "0ed8ff787e074d9c8aa3b21d37734796",
+     "Namespace": 38
+    },
+    "Fields": [{
+      "Name": "HEALTH_BITS_IN",
+      "DataType": {
+       "Id": 3
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [32]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"T_M_NOC0401_2_IN"}
+  Children:
+  - Name: Default Binary
+    Id: g=a2e1df96a7a44c5dae5543262543e58b
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: PID_plus_data_strutt
+  Id: g=7d2df1e00b9347a78c389f0e201b6523
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "PID_plus_data_strutt",
+    "DataType": {
+     "IdType": 2,
+     "Id": "7d2df1e00b9347a78c389f0e201b6523",
+     "Namespace": 38
+    },
+    "Fields": [{
+      "Name": "SP",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "PV_anal",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "PV",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "OUT",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Force_MAN",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Out_MAN",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Kp",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Ti",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Td",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Sample_time",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Out_max",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Out_min",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Option_derivative_on_deviation",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Option_bumpless",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Tolerance",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "PV_max",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "PV_min",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Analogic_max",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Analogic_min",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Spare2",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "PV_filter",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Dead_zone_low",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Dead_zone_high",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Td_cut_band",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Kp_multiplier",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Precharge_value",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Precharge_timeout",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Spare",
+      "DataType": {
+       "Id": 4
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"PID_plus_data_strutt"}
+  Children:
+  - Name: Default Binary
+    Id: g=6ac552082fc94e89b69980a540c6bb5a
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    ReferenceType: HasEncoding

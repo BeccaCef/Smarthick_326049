@@ -1,0 +1,42 @@
+Name: TestSpraying
+Id: g=b9c6a6651f4daa13847bdebcdddca3fa
+Type: FolderType
+Children:
+- File: DifferentSpraying/DifferentSpraying.yaml
+- Name: TotalSprayed
+  Id: g=01a25c7e5d942b18acfdaf120f41a4bb
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: ExpressionEvaluator1
+    Id: g=cd979a8f4e9a025ca7c86429c46655ac
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Id: g=40c2484d355cf36cdf6528cefc27bae9
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "{0} + {1}"
+    - Name: ns=7;Source0
+      Id: g=9a60f2a4744a8a9c170e789aa34985ee
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=2eb1a3ab2c9cdd29472b1b2e63f17411
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../DifferentSpraying/SprayOnWorkPiece"
+    - Name: ns=7;Source1
+      Id: g=6a61df45c76d8bb16d832d6c34e0d0c2
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=f22c74e8ba1082db62a07283a031fdc5
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../DifferentSpraying/SprayOnEnlaregemnts"

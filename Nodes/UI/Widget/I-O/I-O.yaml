@@ -1,0 +1,3568 @@
+Name: 'I-O'
+Id: g=4a88b7af5889f84ebdf4ae6a0b558538
+Type: FolderType
+Children:
+- Name: PLCCard
+  Id: g=b370b2eb176c96e9604686610d32b6b8
+  Supertype: Background
+  ReferenceType: HasComponent
+  Children:
+  - Name: ns=9;GridLayoutProperties
+    Id: g=c8d10904a08b3057a11bfc617daca283
+    Type: GridLayoutProperties
+    DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+    Children:
+    - Name: RowSpan
+      Id: g=d6273e91caf0968c161cb8312e3548ca
+      Type: BaseDataVariableType
+      DataType: Int32
+      ModellingRule: Optional
+      Value: 9
+    - Name: ColumnStart
+      Id: g=9a2a3b02593caf4838c3df9cdb347845
+      Type: BaseDataVariableType
+      DataType: Int32
+      ModellingRule: Optional
+    - Name: ColumnSpan
+      Id: g=0027497ee571d3c2d6a363d4cfaab601
+      Type: BaseDataVariableType
+      DataType: Int32
+      ModellingRule: Optional
+      Value: 1
+    - Name: RowStart
+      Id: g=e92d00b97e6cfa1302cca6065288b726
+      Type: BaseDataVariableType
+      DataType: Int32
+      ModellingRule: Optional
+  - Name: GridLayout
+    Id: g=90d8802d1bebf05d0b72d680d3d7383c
+    Type: GridLayout
+    Children:
+    - Name: Width
+      Id: g=e8f3ed1d384f310f50e7994d189b3b64
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Height
+      Id: g=dd5a691cce271b58e1c6ab8a43a601ec
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Rows
+      Id: g=22f189ebe82b6a60ce7a72288088838b
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["4fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","2fr","1fr"]
+    - Name: Columns
+      Id: g=e9976be889b009df25f5e894588a3a5f
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["1fr","1fr","1fr","1fr"]
+    - Name: HorizontalAlignment
+      Id: g=b8c050dff092fd1f67fb3b8766aa1b0c
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=a729ebc2ee19be3a16097dfb8a75060b
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: Title
+      Id: g=b38c7ec918870982f7e92d6741ea2a8a
+      Type: Label
+      Children:
+      - Name: HorizontalAlignment
+        Id: g=9d98c61551f4b3d78d9fe149cfb33df2
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=9b6309fe87b1894f63a4259c5813141e
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "XXL_Text"
+      - Name: FontWeight
+        Id: g=1fc3233132f060d6d831aad0d534fb3e
+        Type: BaseDataVariableType
+        DataType: FontWeightEnum
+        ModellingRule: Optional
+        Value: 700
+      - Name: VerticalAlignment
+        Id: g=95f395e6dd490db17689c755b8664536
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: ns=9;GridLayoutProperties
+        Id: g=d6c40a691f1eba84ae34aab61869c059
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnSpan
+          Id: g=b9509b6b0f29adc8df3b81ff5931e6eb
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 4
+      - Name: Text
+        Id: g=f22f8c089d98c99144259a66eca9a633
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        Children:
+        - Name: DynamicLink
+          Id: g=5eb15e4b233ee58e6a00d24ca38d0dfa
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../../../Title"
+    - Name: Label0
+      Id: g=3a9073e426ba29ffa267b76e4459961a
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=f99bcf7093bf98b1a3cae4ae66c6125c
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"0"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=08a5ab25726d99914232e474db8d9d2d
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=4025d93c9372d5fe6bf096faad7e48a7
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=58f803d0cf28fab1246ece432861a591
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+      - Name: HorizontalAlignment
+        Id: g=30bc147893fb77ba528d19b93357dca1
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=f039f427ffb9a63f0403781ed5200ef2
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=acd4d75117fb48990099076724be868e
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse0
+      Id: g=fccd8d63c0bfc8dd3ed8503cf6208e2e
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=2337e2e3fa26b3780ae7db2d7d4f798a
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=e9ebe7dff09559e7a31dbe5ed62af100
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=5e87716cb997ea0d862de7ec9e0f9d08
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=a50f6e7f494ea4e988c3e831e47cd734
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+      - Name: Height
+        Id: g=5629405468333781ebcae762f951334f
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=e8c4fad0dc6123a54e1623ab7ddfd87a
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=39beb268f1c419f995a0cb0384f2e29c
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=fcdd085d5ec6a0d3b409febbbe126733
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=d73e6dd8fa684526aab06659d0bc6c1f
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=5086afa897bbd2477ceebb98724d40c2
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=5b21741d04daeb65872fe1f148cb716f
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=db72897967f7f4267b9f2f75bb253164
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.0"
+          - Name: TrueValue
+            Id: g=28d9814a64bf265de4dacc4e1e7ec255
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=d5d4c3072b1cc8393411983b5858ed3b
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label1
+      Id: g=b0569d8b930b7d2568e5eeb0c5ad0e82
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=9ffbcfa567f5b4c5fbbc23cd88a8a174
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"1"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=c6d20c2d5e0bb2e2bdf5161f9a5ae4f8
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=7c7c29f92073b89d1a5f487daf265878
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=5df299a9b79a3c777666ec34062af4f1
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+      - Name: HorizontalAlignment
+        Id: g=dac77ac088a44fa5ab6707f176098504
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=434f287367dd291af561de6e5a0ec589
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=b7ca1fb3a0fce022a4b46bfc15461061
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse1
+      Id: g=28acb37d4347319605d3e40144c9bddb
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=22155bcfcd4f2d903eb81cdfd26c4a64
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=291871767602f27bf16f684fab6f944f
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=61c9a75730d9811ea07a6c19008d792e
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=cfd5beac732afb251904370046f091a4
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+      - Name: Height
+        Id: g=720889f2b4130402886009943b4219e2
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=46bad43b04ab2f9da497c30a85d3f9a5
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=2f4c6a9b19d46f40799ad359951ba53e
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=052903b5968966e463da30eaacd9bf76
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=252ece5ae9e471c4c66fb11cf6c052ba
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=a56211d857f0c0a75a3d7c13337fa911
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=48ab506ec763351fa88e5dc5716adf6f
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=9c582fd6714d8abae0393e9decbf480f
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.1"
+          - Name: TrueValue
+            Id: g=5737c68bbfc1dfd75da3e951bcc8e386
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=e3c515062732a4a24c26c60f36f3dd63
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label2
+      Id: g=76b33be49d6605b2bac8a810c6ad2da7
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=420594a556d70b616951cdcba74b805b
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"2"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=d360135a6de15409fab281181d9d1e78
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=1846890c5bab7655061289c7d93cd7b5
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=5704f7465009e9eee7b57ff0fddef55e
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 3
+      - Name: HorizontalAlignment
+        Id: g=01409e6e47cb0bfdf4562cb097b6af68
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=ee6e735f4e8a93d0f6566aaa3ccf1d46
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=2d3625c3bd575da331c71b5a47ceb774
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse2
+      Id: g=a2f5ec50f08dbe7ea015a12590867159
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=cc9dc271e9bb18819ceba405d7a7b843
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=26fce268f3c5d546d28b254474bb4885
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=3d4a2fbcf1bffb14f9a323ea2ee1f299
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=d7636e627518728717872c44a7ada76f
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 3
+      - Name: Height
+        Id: g=c9ba4724465c7386b761861e8bce77b9
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=adf7ba97e3e8ef9b17b33b227679d248
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=42d3ca391b20430f3571297122b60b7d
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=fb8d55e3edb6db6e0c76c18ca2fa9994
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=94d75fd7357aa96b105fdc4ea843f25c
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=d01cc929b4c98de94ac0f5ba9a9c5444
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=e91a6f3ec7419cce6b31d97e001c4745
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=b4499a40be6a67396a15a01a3e624af7
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.2"
+          - Name: TrueValue
+            Id: g=e66d191fccd844d9c299dcb7125c0339
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=9e86b89af3e78ba49779e8830015e5cb
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label3
+      Id: g=6a57bf43093ecc2ddfa4d8b562abc45b
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=6228f98d2c15da7014c3a16323877f0b
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"3"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=0a578038b1e5a8bb39e451c79babbe8c
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=bd64360460bceb8f70390d6b5a650fd2
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=60bcf481a2b47e55642b41dc014e2db4
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 4
+      - Name: HorizontalAlignment
+        Id: g=3d3df19d10d69273c096fa16f84af652
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=0db0344ad43cbfc3ef1e9a94955366c7
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=83ff0d8c7195aa38b714d4d7301468bf
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse3
+      Id: g=98922132327079a168b33fad71c171e2
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=748f488956f8916cd26097404f9d4b50
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=489d0a4053bc3739e33ee218a2956fb0
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=e5f6cb0047be4b412c3e15e1bd2b52dc
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=efbcb0a20237df552170fcf02b126a85
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 4
+      - Name: Height
+        Id: g=db370851432b2f29ff317a36c29a594e
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=7406975854e9394b8c126770c0ef6c45
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=2961a414231b716fa37d194a69e428cf
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=252c3cb73e78d1b013decbb21ea7d55c
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=641a954df4703e5183832c288d309d67
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=fa7cf02e5d8c56ab997459f10f4a1eb6
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=9fa1ca211669fd432884b3eabf0cbdec
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=53193220a7e2c327badb4b3d4f0149c1
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.3"
+          - Name: TrueValue
+            Id: g=01fe228b31b97a1ea5f3b72fb7a6725e
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=b2c8a73d26bc18da2fe3a14cda577e39
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label4
+      Id: g=bb349de087244ee2da4ac98aabda42c2
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=24c0b4486374b767adf3507db927ab10
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"4"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=1cbdbfb66c6e238536ef07084e15ed2b
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=051414f8e36b6c1a5fb0fbc08ad8b1a2
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=ee0b87622ad9adcb8c334ba10883e76e
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 5
+      - Name: HorizontalAlignment
+        Id: g=8afa4e760a3affb0d9a23e575955b42e
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=fa2965e50d392d0a62b3631abad766fe
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=527e9cbe20737ca36ca8e4685ae7ebaf
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse4
+      Id: g=b7ba99bdf1b6b7f4246d08be543b31a8
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=03035bc060d2b9933c16f76611b31d7e
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=4344a72dcc26b5aa8789eb2fdb77b825
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=f39d920bf683b82f61e1e39784a57ece
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=2becba27b3ff11154c7cb2df9deacb8d
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 5
+      - Name: Height
+        Id: g=0cd4f27c756c2c808c3b2d062171c9c5
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=23341cf2b0eb0941b19e0c1485ec28a6
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=561530e79cc333993a28936fc04f8609
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=b92c1c3012f7b14839bcc555ef6ac8d2
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=b2b3a65eccb55e0262b20353582d7d1f
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=c1060832015b1523fd207ab5dd6ac0ba
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=fe441dedb0fa20ba480d50ff09dc29a4
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=3478b869616ee89337fc65871e67c43f
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.4"
+          - Name: TrueValue
+            Id: g=7ebeb83184e7188ca6ba8007cfee47d1
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=3ed6568b6fde7cd7c493f921095962a8
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label5
+      Id: g=a5be596d8a68d4aab52c3de8f60bd945
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=be60bace1fb3616d51685e330a224ae9
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"5"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=57d197cdaa5ee80b83ba037563b6a968
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=8fe97888fe77270a73568eaeec0959b7
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=9ce91d1b57243884e19485a30fa6cfca
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 6
+      - Name: HorizontalAlignment
+        Id: g=ac519c6c97ded24c188103d92cae42a9
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=3e2ecf08284482054f3744b841e5a5b5
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=3595babd9b7639eed56106bae5d6cbe3
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse5
+      Id: g=8112ff4e916e4f88e852f775308c24d5
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=3c91cedc5b3cbc2b1eac30aaf3513faa
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=9ecc2803d36083044a8a8014af1a3b50
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=6f86491a9bf8bf139fb4701d95c511ab
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=6fe7655a58dac40e30f22afe014faf13
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 6
+      - Name: Height
+        Id: g=0c95423308d0c32a867a293be2a39eb2
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=a04e2c7b4224c93ea78638309c08f64d
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=4fe9cf54fcd54b9041db9c6e404b7b28
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=4b63d321feb1e32351782872a37c2c82
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=c0ed723b969a3b9f56561b6a77fadadc
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=04b529bd73656421ba7f121d7fe0c397
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=07049b748bc94dd110d333168f59f0c5
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=06b361f4c330ca8ff981edf056ed67b8
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.5"
+          - Name: TrueValue
+            Id: g=6ade1c3893a9ce58f596d710a51be245
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=aae533455ea9ce2391bd20c392269cf0
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label6
+      Id: g=d79f10c21200b8d7a8bcd530691e46c5
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=795a6aac107b86ca20f59bc862a4039f
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"6"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=4c3ece323914a49b6d19867a52da13cf
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=f3f3a580e2dc5ca19caab9f2b4be8080
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=e5f8b1dbfd772f2ddcc622fdbcde0c69
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 7
+      - Name: HorizontalAlignment
+        Id: g=a1d324018154745c19439feb09c2b425
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=1e60678e2d8edcafed94a4deaae94366
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=93ee1b65df01f4c687951f0a5b7d10fb
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse6
+      Id: g=c88ca68736dedfdc41d1808821e9b6e9
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=b2106dfdae94fbacb22d114bd6785d64
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=d56a2bbf2009367859495f955569c4c3
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=8b6edd846853487d0225a427c67c5b5c
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=908d6f24566c1314bbe2031b4d10d149
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 7
+      - Name: Height
+        Id: g=da95f334eec98d13684c3ccddc334164
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=2930967d4b45e64abcfb532a37688099
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=7a34ba49e23754c0ab24d2665963ac68
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=b57be998f44c59cba09406c626af45b7
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=88639e4a8eddeb4bbcc74abf2a8e1d1f
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=9aa6d075bd6a89567324ad42deaaf5e3
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=4c7b2d51ccc23e120efc3d16e317f374
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=d71118a208b03ef84d0f40bc81ef34df
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.6"
+          - Name: TrueValue
+            Id: g=0831670179d0bc4887471b8b8bc487ac
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=f26c9acc40df452484fe5c4c8154264a
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label7
+      Id: g=0fcc14da4a53b95faf7d1eafd9d84eee
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=09497cecb8849b47b81deb669ddfeb83
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"7"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=3490e60bca8b411115a5049e45ae3731
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=09964b91557d42b8cea8daf6ca1f4b94
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=b46e0db98cb83b224a83fb54523f380b
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 8
+      - Name: HorizontalAlignment
+        Id: g=0a2fb2afa0f9c98bf61b4714b825a648
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=10f5819f9c99fb6776b8395a1906607d
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=24e8c2ae20d84a46fdf115fc58476a17
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse7
+      Id: g=0958d2d9ea463eb5dc4e2b91c233cb73
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=fcce9e5e63d67748f7b71f08160f87d0
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=2ce7cd9f4507e2ff749289f4035fc622
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=ea99b6c0396a464a73cbe19ab3f92fa5
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=13d65b979270d459ed2db15ae8d91f7a
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 8
+      - Name: Height
+        Id: g=1ee04c6053c524114f8005b56d1ef72c
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=b240ecb3074464153ed8f448a3288553
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=880d514a9dacfda76326aeaff4367bc6
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=0259bdd739f8529a0e862fec2a73b672
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=846de1399517c4166f33d8e064c5c51e
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=431bf3df4bc914595f26c874d4eef19c
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=2a4822b483a1ee976cfd8f17e3699105
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=e7adc2e381ddca75a048d412553c7155
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.7"
+          - Name: TrueValue
+            Id: g=9630b3223774408fa3d2f306fdf2ef10
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=c796c05d5461ba76e7e8812d7093d76a
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label8
+      Id: g=a6a7181b3f67483dd37ad67335926904
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=be06407a823fd720a1b8a9366462527f
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"8"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=eb51b46846dbd3d6c0e795750dbc2c13
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=f6446093d6de6a413a1d8065833e12fc
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=e5431ddc66d057c36e1ed0e38c8b626b
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 9
+      - Name: HorizontalAlignment
+        Id: g=754db5920becafec9f790d4dc9f00fef
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=1ad0c188b020b73a0d6d2d2c10eb7299
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=e647f8bc83081bd2c4e606891c878675
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse8
+      Id: g=db74e2c52554aaafb2876c0a901d0a98
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=9a3bcd39e4eb449322b35fce2a69ff61
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=e5d985e5ad4b3c898831b1d0846c31b5
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=e19ff779a4391960e745f59a353f8941
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=d3070f46c1a7db6dcacfdc2f9041c3cb
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 9
+      - Name: Height
+        Id: g=d5dbd6ae45c9be08b358a318b129d6fa
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=97f3353673822fd8bbce7e13510688d7
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=d3823d4da68ac6004938d362df6ef67e
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=b968f3f5e89b063ff1208c08bfa7da6a
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=79bb3c93671811395bf25da0363bf219
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=6e3e5bee7c3c5f5c97ad00335072b225
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=5e7a642e955c7a121b1fff468d960e9f
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=de85b11bbe7309018759a2b6f8949a6d
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.8"
+          - Name: TrueValue
+            Id: g=31e171fe3bcffaab1149c95b60d8d4b3
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=de19710f31074ec961d8b4ff2cb54ae6
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label9
+      Id: g=d42ce87c51ddc9d76e729cd171d38916
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=623f711644348c254e7796d59348fcb1
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"9"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=eabfa933e450cb3bab3fe0188467a11a
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=a704ed219e81a27e50e70474db5298be
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=2cb0e51bbd8e69ad6787071a7f9c43f5
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 10
+      - Name: HorizontalAlignment
+        Id: g=f5f8f9d9c6fcfa53eb608b784c7046fd
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=ea0964ec3471bb59b74cd4c21426f897
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=8cb9eef2c8e2575c4f1d356db574be85
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse9
+      Id: g=f641ac2a36740e12138690fbc52044fd
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=2bf44e76c5da34f784b96459aed5c64c
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=f129f4abe0c638baf401ca998466e711
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=984c7b5b07068003bfb84abd672ccc0a
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=586b16532b7c380393a0a8c63cc31787
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 10
+      - Name: Height
+        Id: g=50972a6de4cedf7019069950fe1b6c0e
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=62c0a617688d2bb6cdf4a5bacc769619
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=b45b79aaf1306b25959d08e6b2c1b546
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=a83c089fd13598baa1a570b80b295861
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=43f5108f5f5023de0a79ba66461794da
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=ffc0193e6db0db4cb0ae23fab7885d1c
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=d30bb0566d45f11971dd1b379e3c064b
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=b11907da771d55554fa6a817d6c1bff2
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.9"
+          - Name: TrueValue
+            Id: g=b0652afc7e84e37e91e6a64ebbd9ec0a
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=0522f4a5421743a17b6fbb7b3993f7cf
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label10
+      Id: g=fb02c6eaa1c30db593c22b35b015a657
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=1af293c97bd65d67f1be60b5063960f9
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"10"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=baa1174070fb99e2e0f0723185d96bc4
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=8dc0b85c97bb9a852a31f441572b2349
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=039987c90df130058f093197bab0335d
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 11
+      - Name: HorizontalAlignment
+        Id: g=01d8641d9151b2c3ba5c6b3b3ab8fb67
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=3546fd47b8fe38381b8f9a795744fced
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=ba8655f46e846460b8f566027c28a2ef
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse10
+      Id: g=127746bc44edaabf0e83c2004e36d9f4
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=254fac757130a2797993cd8bbebcf716
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=325254de164b8d4f12109bdc892d5e30
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=2de46c426e39fce548811607cda64e1b
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=b6365c1d6d8842ee97dee45ab87e541c
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 11
+      - Name: Height
+        Id: g=f144fc2c976a265c3f6ceab2c996fe70
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=71b6523ff018cd1518abe8401b26948a
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=35f781f6346c2ece9ecab53375241e1e
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=1da58b7a4efbcb4811d887ef2a05789f
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=9fb9b9f3c858f4fc8c3255e8b15d2b2d
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=d306bc45be1634d59db182e512965352
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=bd3866e6c442d3e84cf4ddbd1a471a9d
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=d76f149728e5cceb7d2dc232c3a1ca29
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.10"
+          - Name: TrueValue
+            Id: g=7fecaff8eb145564886bf1678334224e
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=f2b377f754d9b31964479eac7e8bb51e
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label11
+      Id: g=b36139770d7565db1f706b436a922eaf
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=85a3f5c01d14be77b28d94f8dd6877c6
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"11"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=7a47572a2f6d2940fe4f436a79a258ac
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=e5400349ccfc3673c4aa723729783cbd
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=c0606412452e45e0341bf77dce4f496b
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 12
+      - Name: HorizontalAlignment
+        Id: g=9a07f77dcf73ce6d68ca6cfcf8e110b9
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=552799a7041c3d681d1afb040bfe710c
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=95223cc2d8076db9b236b76820c619a1
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse11
+      Id: g=d0709ef4c8ce43cf885611a14765fb7a
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=f9a2df13ebda3fd5ce8397d4162e8d91
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=273731d29e597a3b28028b85359046ca
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=518950c75d2a4b144a07bfd0bbaa313d
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=81405bb3d830ade2578852562bda4679
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 12
+      - Name: Height
+        Id: g=d7d1a3c3a97746999dd6157b1589fba3
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=755e84a8bfd3ef1a68072abbabfe0bf4
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=09aebdb26684e5aa9db1a8d9c06963df
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=340ab527dab30000634b947fcd8b7a77
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=650be03c78b06c6f300d99e182eeb52f
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=4beefd12c5390cc7a84a692abc2ceab0
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=7c72988566816db1902cff0cf23b2f08
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=915d708bb9769b7b319bcf7d05418cf6
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.11"
+          - Name: TrueValue
+            Id: g=e9d8c91eb732afdc926ddf19dbdffe9e
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=5d0ab46a85c7d591f1b0cedb5759d12a
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label12
+      Id: g=28516d689f51fa5bdd68c9482131d6e3
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=6cab69aca12480944774dd973ef12a26
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"12"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=e28ef011026d4fcc0b8d6c3d92c7b438
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=11c4ff0c62c4dcba9491179a26a851b7
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=eb9e159ffd454fde9fc037786d983b41
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 13
+      - Name: HorizontalAlignment
+        Id: g=a85bc86d64a10c6e41416c4b0209dd09
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=4758b7a275c7a7144dfc566a1c780913
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=2f4532356d0a56d0dbeab2c6a66f82ae
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse12
+      Id: g=8f5a2ac3f20d382256abe9d3a3d80c7c
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=686813deccd7e38d604b8c450d1ebb9c
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=e68385652bc2190f9f17e8ba992fb20a
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=d2ed182d99fdfb4c67e739a364007c24
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=4a83d6d23c69d87d9e833147c5c0b762
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 13
+      - Name: Height
+        Id: g=5a2e416bde2e61aa6f360d30bfa74155
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=a89addd2b4416ca70f2004e0a534199c
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=e2d8a962ae71bb0eebdd14005c22a36f
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=2b09e9b1958dcc7ac5f8ba16efcf3d68
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=57ee63f0685155ea6a27c6098d486f4f
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=8b0d521e356a4e62a1377402d542940c
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=530d41230b47cdc86df777f6c9db9c6f
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=cacd93cd4479f28adce0f2d992d9f905
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.12"
+          - Name: TrueValue
+            Id: g=78b129c8f6ea99633e893fb022a0f1e9
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=c544e22ed2a502bfc8e765ab38bacb4e
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label13
+      Id: g=7675320b8a49caa6555bf1cb8b83d5c5
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=7b391a2a2a3bb200c74a6339ca552d37
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"13"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=2e1cfc5b6b0ee2977cbf53f85290e2d3
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=10467a3115a4944d9eb20fff24d6536e
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=550c192477d39120af1acac56e8dfa75
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 14
+      - Name: HorizontalAlignment
+        Id: g=e0163f601bd811b0f3d5610c2f63cb12
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=2841a47dfb19cadd75aff280aa20d91f
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=7c50231ea4ea9786e4d972161c6601d4
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse13
+      Id: g=5daab0328bd014020f666527bf0127b7
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=b4564915a61eb35dd1458033b70071d3
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=0665d00c2f3f59033134fad6cdcd1077
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=4cf4982f5210cbcaff536cf3c0dc193d
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=3ca57d401149754971e94fa75282ad84
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 14
+      - Name: Height
+        Id: g=96b3bbbbb07437c5810131875357d443
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=02940eb3c4b0b80ffc4ad8edca5c7641
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=469200302b69d39bde773311713a77b4
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=dca6213c83cf69a21cecc39579e320d2
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=e842ebfc0260c27e8217fda82a9c1c63
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=0d61daa5b7b57fb1b0f2f2cd651a5213
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=caf34ecc952493b92d815f9db7d7f25e
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=0c30dd7f52e2479db5470f3795e5941f
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.13"
+          - Name: TrueValue
+            Id: g=fd3ce486d62a9d6f71f690b0e6b2893b
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=0b04a24fad4b59b55e001593f28c5434
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label14
+      Id: g=a55f437cc4fcd36e6135c9e090c43296
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=75058d0c20c3b4f41da97ff76464e059
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"14"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=9dd0fde66b89c45668f6031a80b7d171
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=dce8949ad270bdf4965f9290627ddaca
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=f0b358925df5cf393a4f0dcbaac8ea73
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 15
+      - Name: HorizontalAlignment
+        Id: g=4f7786f3c6698b78ca3093b2d23e29c3
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=dce68645e98e03ca113202f79771238a
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=90124252a2c443c26ea9c6e0b8bfd69c
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse14
+      Id: g=2f573ad5c1767794d0cf245137f963fa
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=3f7ca12ee8508146a548d1d208af9a2f
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=9405d67ebffe7ea92a7b67d4f3898279
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=bf55cd55d4a2e3ccb6704215eac73f73
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=f99232e5c5783f0488d3ac30357ba85c
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 15
+      - Name: Height
+        Id: g=dce5cff9b757fd9ae05e092b1eb6601e
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=8701904224737cfcdc625398c92b92e1
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=ecb6f47cb2571a9d68e9e594fe6e0e4c
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=17fb6b04ad0cd67965b5ce3e899b7af0
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=68e5d8acadc9ea798900c32b84abd768
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=201e8571f9fc20c2bb2cb09d2ae93e6c
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=94342e873d1a2dcb1a58fee5026f8dfd
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=a247064373ae1d5328898f1a4ad0a212
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.14"
+          - Name: TrueValue
+            Id: g=3bca0620477f74d70688e26038abc70d
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=f4e5a1e540ac35ede482178513c122d0
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label15
+      Id: g=797aa487c528cc75d3fdb56392dfa83b
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=439216e3f3869d74c1d2b79d4cf33cf3
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"15"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=6ea62fcbdc5522bdcf184cc9bf7bb0a9
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=35f6bba6402fcfb9b446f77966ce55a4
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: RowStart
+          Id: g=3a468b10bbe43eb5b3604fa4772f85ef
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 16
+      - Name: HorizontalAlignment
+        Id: g=53890bda9d7a8596f7c0001eaf6b2f24
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=6c078eba1c037810249c5c10573fa215
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=9709451aaaa0549c9925bd3131f3730b
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse15
+      Id: g=3d5afa70f8c3c2bc84103e3c0d3f7e3a
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=5430dae5d82f84613fa0825d759bb4b6
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=ad930fa550bec2794683355c3c374558
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=ab6eb8086aeb8b58192bca9ff3fcadd9
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: RowStart
+          Id: g=ad8e5015f656b135ab0f0b890f8e97e8
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 16
+      - Name: Height
+        Id: g=728b6915f7d59f7e9378856a8c95f6e8
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Width
+        Id: g=20e7d305a5960ae48dada98df7d47aec
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: HorizontalAlignment
+        Id: g=53b960a4a13f66b921b6c340c8cdefc1
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=a75a94e7ef80fc150abcc69f02766de5
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: FillColor
+        Id: g=b8acc8c7b19404fd616d9085caaab587
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=053bbe7c4307fc13fc8ada3038e817c1
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=2db9f01591135dd3674ace99e1ab1848
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=17525cfef55e4da8740e9f15ed180fdd
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarPLCCard.15"
+          - Name: TrueValue
+            Id: g=03ba608288a19dc46fc54568ea8c7258
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=ca651c87f76547f6e35f45194a7042a0
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+  - Name: BorderThickness
+    Id: g=4d19a599dfd6886fb49858a0f876943f
+    Type: BaseDataVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 10.0
+  - Name: BorderColor
+    Id: g=3277071f52df974acfb99ed11463c8cc
+    Type: BaseDataVariableType
+    DataType: Color
+    Value: "#ffffff"
+    Children:
+    - Name: DynamicLink
+      Id: g=50fb3a12faa6942a30a2f7398bff9d30
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "/Objects/Smarthick_326049/UI/DefaultStyleSheet/WindowColor"
+  - Name: VarPLCCard
+    Id: g=68f3336b67fedb0e2c428caf49672bd9
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: Title
+    Id: g=830f11bf52e7fc095b3d4a6465d55677
+    Type: BaseDataVariableType
+    DataType: String
+- Name: InverterI_O
+  Id: g=df2ace2d6cbbdc62dac1ad5c8e551fe6
+  Supertype: Background
+  ReferenceType: HasComponent
+  Children:
+  - Name: ns=9;GridLayoutProperties
+    Id: g=8d08cc5592c9ae926b3f1f40f74c02af
+    Type: GridLayoutProperties
+    DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+    Children:
+    - Name: ColumnStart
+      Id: g=ea1ad09fa8349ee6ce1223490baa3a6a
+      Type: BaseDataVariableType
+      DataType: Int32
+      ModellingRule: Optional
+      Value: 5
+    - Name: RowStart
+      Id: g=3de61255703a08d6efe43eb7b89989d0
+      Type: BaseDataVariableType
+      DataType: Int32
+      ModellingRule: Optional
+  - Name: GridLayout
+    Id: g=474b5f5ef9edd94b9b917e9b8e05df94
+    Type: GridLayout
+    Children:
+    - Name: Width
+      Id: g=21b9b51e5a88a135321eb4b85955a076
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Height
+      Id: g=628f79b75b58a34b67ea21b1d48f215d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Rows
+      Id: g=a4b88055cafa8f49bd285e8b44b01064
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["1fr","2fr","2fr","1fr"]
+    - Name: Columns
+      Id: g=505361fc54e1e8e46c61a50857001b06
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["2fr","1fr","1fr","1fr","1fr","1fr","1fr","1fr","1fr","1fr"]
+    - Name: HorizontalAlignment
+      Id: g=8d7acefb8d3b839b7fc837cc6cb2fbc7
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=4c966bd92a9c1c747a2c93051b9c9f83
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: Title
+      Id: g=4b9ff4f5a8633440fa655f273dcd817a
+      Type: Label
+      Children:
+      - Name: Style
+        Id: g=7811f5037cc391be6e24ef95fba2be60
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "XXL_Text"
+      - Name: HorizontalAlignment
+        Id: g=d2cc6752cf9a7ecf4cbf02338871e9ba
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=807360216f102ae5ba633d708effbff1
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: ns=9;GridLayoutProperties
+        Id: g=aaa8fea979b1fc97698a7f4fa60fd5b5
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnStart
+          Id: g=373f2bcc1f230571f5ec789badf43e0e
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+        - Name: RowStart
+          Id: g=cbab60da1bed4aed3abb3cf962e13b31
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+        - Name: RowSpan
+          Id: g=1af5e452722a190f50761b854569ded7
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 4
+      - Name: Text
+        Id: g=db79767b38bcd0584324698efbf9ecfd
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        Children:
+        - Name: DynamicLink
+          Id: g=9229b5ccb171e911aa9988a3a059534f
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../../../Title"
+    - Name: Ellipse0
+      Id: g=e4479862d6c50f4690d591d4fedc2aa0
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=c8e717eb1926173b15ccb40093eb0790
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: HorizontalAlignment
+        Id: g=5237c4f50fd416b6dc09be976630ccdc
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=396e9a5e22f493cbd8e3960cd21bb2ce
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=b0e7c0265e7ca563b9fd3e7e5e0d8a56
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=1034838e7eb7ea6c62307aa138555de3
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=5b8e97e278aafbacff87fd6613dd3cea
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=2b03460a832f223ae531d6059d4396f1
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: ColumnStart
+          Id: g=85abdc3ec60ac21adb328ed8f4322b16
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+      - Name: FillColor
+        Id: g=81aba8707928eaef7648ac457d5ae6df
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=024c5187e486729b5f41bdaf55fe5111
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=aa42ea1cec1ee3e4dbcc6609551d3b23
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=e34b3934c29c93bc60656940bcf27f1a
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarInverterI_O.0"
+          - Name: TrueValue
+            Id: g=70614de14a9a9a30e3af8565ac27fa24
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=4418f9373cce29926e26a95297f1507f
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label0
+      Id: g=7897c5d06ba2ea7d9d5697be7fd0f4f5
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=860f527631ac6a2d65c9a5c43cc04b18
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"I1"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=0b6e644680821d54ee7b522e9ecd0f4d
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=0cbe3c630194e06cc39668ae8fc45e2a
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: ColumnStart
+          Id: g=3664f505cf86d578d75eb1bfd8475d9a
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+      - Name: HorizontalAlignment
+        Id: g=8f73d9172a4528ef975791effc27d3e8
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=0fde1070e0c4386e532eb0234e16f935
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=a9bb8367b8556733bbd91efb6bc41cba
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse1
+      Id: g=23743be137123e6f41db69137eebf1d2
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=2a125452d579421eac81b93efdbfc34a
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: HorizontalAlignment
+        Id: g=789065ec9158a5a46a38abb30a67044d
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=d13d4483fd9d28a68f730014ff9e5080
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=58f590a3f437acc6d4cebccce68d67a0
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=8c41e044ccc2915253bf14d1a33cf4d9
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=aa35a2ade30ec80c9f6cbe0d3cc8f630
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=2d0770629fdc126afaad49020525b1b8
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: ColumnStart
+          Id: g=63bdc86b8d5d0580896428e66a852171
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+      - Name: FillColor
+        Id: g=bb3c7a79bc92eb09996be34044af172f
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=5f5841c1c8d6a6a2fa43ce9f50e01208
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=e6c07786681a7e7df28c54b3e393bd30
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=ea28fa99c53038070b454e49afabaf93
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarInverterI_O.1"
+          - Name: TrueValue
+            Id: g=9035833f856e1a4f7f34b9e8bc5dedc5
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=643eeb3cf16a4002c042d91fc0d01010
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label1
+      Id: g=9cce45594723a06b3ec47d32ede5d55a
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=305b21c48eb44508306c7ce4ec5f30a0
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"I2"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=89ce8c0aaa1bbb849bb11bc399a3acbf
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=65aaa131e2a4447cf21dfbe259a018cc
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: ColumnStart
+          Id: g=573aad24e2318762debf5e8d2e0b9ad7
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+      - Name: HorizontalAlignment
+        Id: g=c92b6ba113b72abc948682cde8474588
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=ed0a511c524de710697a2e9ac621a1de
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=bb3762643492ddc46bb0cc7ee31ca0ea
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse2
+      Id: g=201538346902658cbcdb4ecfc81a3c51
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=efce30614718c1148b2a308ed58ac71b
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: HorizontalAlignment
+        Id: g=cc09b4b246d56fe4f0a2427e87d60873
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=0125d69d73b88afad6148e64be778b7c
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=f770cd066ab397dae76efbe0c60a8b61
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=d0b9e5ff0ff3a231544f25a0a1349d38
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=5d26e286b51dc50a1ef555b7b01e2ba5
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=5dd771710d18c9f2d7bde3668e63373b
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: ColumnStart
+          Id: g=5f0ea446010394d975cdc27efc8d0cd3
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 3
+      - Name: FillColor
+        Id: g=b55b1a3c9913418cab24b8b1720b6e96
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=f29666ee55f6184b2bf4f57e8a645b65
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=fe399cef2437d1c861a8a452a12b5419
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=c90ae842439bbb8e23cdf9ba18422a68
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarInverterI_O.2"
+          - Name: TrueValue
+            Id: g=f4810f077d315658104f6151aae8951a
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=bbcf1e07bbc41075d27b751be92f400a
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label2
+      Id: g=2abc07b45e9224b8aa08ffa55dc2bef2
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=413eae5a3c8b43ab4d2d895168abdbd0
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"I3"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=b92d381be7184a9a972febcc3c7c104a
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=7d2a989ade4f7693825ae385de5bc462
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: ColumnStart
+          Id: g=f30c1916159a39c18723ea7a6121c78c
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 3
+      - Name: HorizontalAlignment
+        Id: g=a759e2fc940eaa219951d24f0d2972a7
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=d521addce259140b3c45657d7cf9f16e
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=b634317e95af462f344eae871929a7e6
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse3
+      Id: g=e30cb7ee7cc99e2fb14ddbeeb83c96a0
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=e513b2ea6c8e1761f964f34605970226
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: HorizontalAlignment
+        Id: g=d580ad0c43b2bf4490b56aa2c53257aa
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=54561e0e240aedd3498f23516c86fb44
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=764d2f5b189274f41cb7fb87eba1df9f
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=5e7d3d950d718427961395b064e31f53
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=b0c74b62dcdda7ef165295790b2ee222
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=b621f7fa9fc6d916cae6a2bdbbf09b8c
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: ColumnStart
+          Id: g=d71d7c78222b9746da4ddcec8830be18
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 4
+      - Name: FillColor
+        Id: g=f94a994d90f6167d8424f7a6cd3c57c7
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=b90d5281787d54b0bd09aabad29a261c
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=01da8492ef94fac7be649d37c4104f88
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=3bc8046b43d994b1dfefef1d83bdc940
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarInverterI_O.3"
+          - Name: TrueValue
+            Id: g=de8b37e8910b0372d25a911dfaee7b0c
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=772fbe767f0b5b5bb83019fae659ccf0
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label3
+      Id: g=09ff6c778d681af0d8e8052d56aebbfe
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=d9d0cce980ee1e0a3aa95f61e17b8320
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"I4"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=8f2bba02859576db304b1b09290770d5
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=de1f8eb12789e44f15f0a2478ebb2fed
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: ColumnStart
+          Id: g=2d5310402a437a4e01e56ed013a2d3e6
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 4
+      - Name: HorizontalAlignment
+        Id: g=70e6c2bcc12d3c3733df3e5efa6cfa1b
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=7b8e02040d05db2731fc186ec89ed4b0
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=e88922e3c3f2f3664817024f30d3094e
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse4
+      Id: g=0a44f86dcbdeff101bfe236ee9f9e0e4
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=b07b9b3f6f2e42f986fb2d1f177e6de9
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: HorizontalAlignment
+        Id: g=0a7911579a6527c8018e07d3de4cf067
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=399681499981a6b5da0b3e177cfaed16
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=f6f41ad36ce910199e5a4d505a16b48e
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=e6a4eb14f1be1e2d47605bec3d817e8a
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=6a38d0ba217fb1cd23bd2ebde2e95871
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=586c31ae043a301eda332f7f3a9fafda
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: ColumnStart
+          Id: g=d31cc0c5b6b01f941fd17757489326d7
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 5
+      - Name: FillColor
+        Id: g=29a1bc765f6b60bcbeec1d95ba8b3d4d
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=eb774a8d8b3e473028da5dfa68f39560
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=b7eef6451e6fb6b87ae4fb6fb1b0de3f
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=a403911625e0905a038089d4f80b23f3
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarInverterI_O.4"
+          - Name: TrueValue
+            Id: g=05173fd6c68d8e8f4fe41bee4f37a9ea
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=60bb610f545c76d7448de744e1d4db14
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label4
+      Id: g=56d8da5206e12166f0cf229c97765f71
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=64ad6b9ab21c7d466c8830f38c7a73af
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"I5"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=dd19bea9652335f1e983ef0970655569
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=4e5c50dc87ac32c5cfd855d4f91b904c
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: ColumnStart
+          Id: g=b8de8f4916c0a4bb9f24e40df01676c6
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 5
+      - Name: HorizontalAlignment
+        Id: g=2e6bb8e4ee871bf0d23bcdb4969f688a
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=e0ad5598c8d91fc32e4f820707c867ae
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=28dcd013c16f4d1b5e1de976bbb5df4b
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse5
+      Id: g=c00a137f909eae6dd93059ee8a729a68
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=e6277fd56e60fa6c01d8c4f80e1269dd
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: HorizontalAlignment
+        Id: g=334d3e7e660e7000f252192b571d3d74
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=e4f628f8020a2463cb6ea794b160d734
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=98e04edc94dfec98a2da377a935a0d31
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=ae1d8998b108dcfb51f71d78d5639004
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=4e41bb229ca7808057ed364782d7f6d8
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=370ad105fd46628179fd7083dc1a95ec
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: ColumnStart
+          Id: g=640c4d261b08676c81c7c9eefe5b6c2d
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 6
+      - Name: FillColor
+        Id: g=20fa933168096f2c5568f83b99a8e17d
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=aa7b37007db7bd3dc157acf06800ec44
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=278560f6eb5e5c3b4665bffd2f439d65
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=d87603c41d6ad2e71103803d5eca435b
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarInverterI_O.5"
+          - Name: TrueValue
+            Id: g=7de2bbc9c35a52975f275866c0298f53
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=b40f7b56919ab80fd1bf88d72952f607
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label5
+      Id: g=116a54402ff0de3d9519ed14eb635916
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=e6e0ba29f65938bbc76acc7600230f2a
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"I6"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=7410963a90aeede2f91600f7a6acb5ca
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=426e617e9a29f9721fb9dbbc957eb042
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: ColumnStart
+          Id: g=9321d44a2ea8c499015b6119a5027c41
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 6
+      - Name: HorizontalAlignment
+        Id: g=e8548804f8c1d39e202a897567e9b2b7
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=b3f9220b25bed696339140394ed3dfb4
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=5494a4a8c959aa759d7b46e34326130d
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse6
+      Id: g=90119c05e8bda721a68d3e1a787dba68
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=a092d74d915bdddafe9d78751be1035a
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: HorizontalAlignment
+        Id: g=713e81792953b3d359dccaf7f2aa859c
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=ab6c8ff950dad578dacde32480f8e90c
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=14ac89fd2a8145b9d916a9f501508d7e
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=eb883b601ca834392975a84037377441
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=5f3ee5adb81b8b09043fb16b90acb529
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=117b478c90fc948f18c0ebb71d2267ce
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: ColumnStart
+          Id: g=65bb55c7c23f74c13df129ca7f8623a4
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 7
+      - Name: FillColor
+        Id: g=c99c1ca94ddbba5b3ba208875b2fd062
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=77d0fdcb340a3056c0d6e6953e73ef1b
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=35cc3ce2a1673d609f5c39e3f9464e9a
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=f6105cde0a467fca0a49b8daa38fdb07
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarInverterI_O.8"
+          - Name: TrueValue
+            Id: g=574e9e8f5a1b0d70d40dfeb0895e5bbe
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=a73a441e1e1cf44e990dad47ef175822
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label6
+      Id: g=719648341f05c4300c1afaa21c9d83fd
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=2e4c116c16f916d9bf624af7f159f684
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"R1"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=380da2f827bc2b4b7af841d612091a87
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=b1cb47f820f4726f398fd46d85629af6
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: ColumnStart
+          Id: g=886052962cca81121c9e07f5e3d689b8
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 7
+      - Name: HorizontalAlignment
+        Id: g=3dfbde544fbebb8fcd38669080820c4c
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=75bc196f2970a9c55f6d8576a1e29ee3
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=cc649a27c3b7b75912e96ce69caecb7d
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse7
+      Id: g=98cff3527a55af30b15225ec6fcdc34b
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=27cccdd78cd08cabf3909684a0e08153
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: HorizontalAlignment
+        Id: g=3031258b5cd1c42d36ad3f983521bc77
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=c39537f9c5dc213476a9c7fee883a689
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=4f1fe650ff3606dc946fb70c3c422bcb
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=0bebbc6c5b2e95fdfa695ba6f94b58ac
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=a781c939df9829aadaeb986d61047046
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=165eae8c459088e89560c278d0453c69
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: ColumnStart
+          Id: g=26bda41c8205eb6a16dfb075b14894c5
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 8
+      - Name: FillColor
+        Id: g=bdc05173fa5a911c1abfbf90a95b997d
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=ab7aa3506b39bba2a06dfac326f1d763
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=0ae3a9a45be6f3cef2145ef37e3aa8dd
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=7f52bc09eff895fa1cfdae5a681872d6
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarInverterI_O.9"
+          - Name: TrueValue
+            Id: g=bd82cd1a52096abc8a3999f4c016dc4d
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=0e4acde135a255b5ef1de9e8482ac7b0
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label7
+      Id: g=f33b15bbe83eae57139e605eb2555e5a
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=bec65f9402c09d4e4083497fd04f7269
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"R2"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=b7616e3c17cc9091ea263e6482435443
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=f781ee37b7bfaeb07d38e42e6914935e
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: ColumnStart
+          Id: g=11d03d25cefc2adf9a8232c4aef3b038
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 8
+      - Name: HorizontalAlignment
+        Id: g=e653cdfea65bf24b7bb2c886e73d05c3
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=1a3f8e1ed46225f875932438314627ad
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=03b9ce2d42492ffdec9e7331d5a57c12
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+    - Name: Ellipse8
+      Id: g=489fbf3b367510a20629af6b58f9bb4a
+      Type: Ellipse
+      Children:
+      - Name: BorderThickness
+        Id: g=30e2d3b2b25d6a4c0b127e06cbe8f92e
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 1.0
+      - Name: HorizontalAlignment
+        Id: g=a7f5f50ff1c06c9db95da5a929dfc8ba
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=b0f6fd6710cf462e2e2b4655b7979216
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=4fe6d4df68503c87cffc2b88f6808dff
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: Height
+        Id: g=baaa64ff159c08407247397fdbccc914
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: ns=9;GridLayoutProperties
+        Id: g=08aa36d627a22913cbf5945d799514b0
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=b1475b71d788e4adbf06b730d5776537
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 1
+        - Name: ColumnStart
+          Id: g=5fb87d7b1f2e05772d66206b638b16bb
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 9
+      - Name: FillColor
+        Id: g=acc0d4a53e9339fc0601ac42cba5023d
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+        Children:
+        - Name: ConditionalConverter1
+          Id: g=7aed114ca3400b5e8e19038d0272b41d
+          Type: ConditionalConverter
+          Children:
+          - Name: Condition
+            Id: g=070852db82eb67d42e41db6df9949dac
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=c4f765a89cec891c1889a64c953eefe0
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../../VarInverterI_O.10"
+          - Name: TrueValue
+            Id: g=f110f1744e1d37d7c468276d3f32cef4
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#32be35"
+          - Name: FalseValue
+            Id: g=f1816da59f17d8eccc2fbab539eb08d8
+            Type: BaseDataVariableType
+            DataType: Color
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "#ffffff"
+    - Name: Label8
+      Id: g=1d4fb21ced84ad827e9bca94e445c9aa
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=aeee1162863272164c4f0b20cd18647c
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"it-IT","Text":"LO"}
+      - Name: ns=9;GridLayoutProperties
+        Id: g=1b2028e2f2b98b46a1e3c161a4ec5b6a
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":9,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowStart
+          Id: g=004adc3513f6c2b18b6e24a1ea145e5e
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+        - Name: ColumnStart
+          Id: g=9173a4b8ce09804aac45ecef59380935
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 9
+      - Name: HorizontalAlignment
+        Id: g=f387ee25af70a37998791ed8f17410f7
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=7d80b711618f0f07b1fdec2d3e3df6ce
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Style
+        Id: g=6abf5f01cbd329ac85f3826dd3c09aac
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "L_Text"
+  - Name: BorderThickness
+    Id: g=eaab68826f98046b3dc2e9cc2bcd3185
+    Type: BaseDataVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 10.0
+  - Name: BorderColor
+    Id: g=81db86b6291130e11344bcb258990eaa
+    Type: BaseDataVariableType
+    DataType: Color
+    Value: "#ffffff"
+    Children:
+    - Name: DynamicLink
+      Id: g=877b9b2835e5163d3a00968381be2d04
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "/Objects/Smarthick_326049/UI/DefaultStyleSheet/WindowColor"
+  - Name: VarInverterI_O
+    Id: g=0fe5bca4d8e94928e5e6e650affdd415
+    Type: BaseDataVariableType
+    DataType: Int16
+  - Name: Title
+    Id: g=7fa2df26c9996a93b131e0b2687c28c6
+    Type: BaseDataVariableType
+    DataType: String

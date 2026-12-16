@@ -1,0 +1,44 @@
+Name: Guns
+Id: g=4370144ccdc92d513844d21c1c160a76
+Type: FolderType
+Children:
+- Name: Gun1
+  Id: g=748b3356a052aa8897ea2098096286ff
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 654
+- Name: Gun2
+  Id: g=8ff837bb73c3602f7a9be3f6782eb6b7
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 652
+- Name: Gun3
+  Id: g=84c62404db085d524dd8b67c85bd37ad
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 688
+- Name: Gun4
+  Id: g=c30f9fca6e1431243077220efc016443
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 583
+- Name: Gun5
+  Id: g=5a29a8e22ce0181ad6ad9788709fba5f
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 633
+- Name: Gun6
+  Id: g=57085463c1eb418f3db8e35625b09f0b
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 621
+- Name: Gun7
+  Id: g=8fecdd56aebf89eefd4b7b77c0dbd00f
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 625
+- Name: Gun8
+  Id: g=5ad11ddbaf18bf01480f615fb4889f33
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 598

@@ -1,0 +1,8 @@
+Name: Groups
+Id: g=33ac98afcbbcd645bc8146197074cc43
+Type: GroupsCategoryFolder
+Children:
+- Name: Administrators
+  Id: g=c441da3b5f6a3ac7ed9cee8cba497422
+  Type: GroupType
+- File: Groups/Groups.yaml

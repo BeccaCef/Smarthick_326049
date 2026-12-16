@@ -1,0 +1,108 @@
+Name: TestStatistics
+Id: g=3d276ba365eafec19ee0bf6b5752d451
+Type: FolderType
+Children:
+- File: Statistics/Statistics.yaml
+- Name: TotalTime
+  Id: g=b8617b7ac28dfcd1783001244c47c345
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: ExpressionEvaluator1
+    Id: g=dee361bbd9ec68e99f7f1dbfcf487a89
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Id: g=2bd1cac7341a16d5c0f75c2e7f983527
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "{0} + {1} + {2} + {3} + {4} + {5} + {6} + {7} "
+    - Name: ns=7;Source0
+      Id: g=a34d64bca7a8d6d2dae3e7c0cb2babb1
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=74167376e806f96e8e503c0a949adfe2
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Statistics/PowerOn"
+    - Name: ns=7;Source1
+      Id: g=0af635e696860e29a3d2512d42c7f38b
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=b4741ea419df45d997dcc40994e03437
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Statistics/Ready"
+    - Name: ns=7;Source2
+      Id: g=919c6a6b7eb6f94bb621c933e5deeffb
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=f2a82b18e98d0dcd923813e7acc0c89f
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Statistics/Working"
+    - Name: ns=7;Source3
+      Id: g=ddfaa5c64afc1379112967a23a809ebc
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=6b60dc052b15ab9ead872a4501c93f0a
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Statistics/Bypass"
+    - Name: ns=7;Source4
+      Id: g=95820cfbca2b1eeb7dcc5b9ae1a2aea7
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=88b5650fdf7b67a5f76316ce315a11cd
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Statistics/Maintenance"
+    - Name: ns=7;Source5
+      Id: g=ce5721338d9bdec8401fff44a9ebb42b
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=8bc2122bdfedcf6ec90a944b2b0eb67c
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Statistics/Busy"
+    - Name: ns=7;Source6
+      Id: g=a037b599d19945614ac6e2cc23c6fe8a
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=73bc409a011b75a3a9c9a6bb66adaff0
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Statistics/Alt"
+    - Name: ns=7;Source7
+      Id: g=c0cec887b50dfa7a2830ad4dd2708db0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Id: g=9f79b168b48736bf9cd1a9fcc9e97ecf
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../Statistics/EnergySaving"

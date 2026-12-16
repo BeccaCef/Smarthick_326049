@@ -1,0 +1,61 @@
+Name: Users
+Id: g=8cdfe95c558e909385d4fe7ddc9a2655
+Type: UsersCategoryFolder
+Children:
+- Name: Administrator
+  Id: g=dabfe1ecaa33a0fd0946fb437d4b0871
+  Type: UserType
+  Children:
+  - Class: Reference
+    Type: HasRole
+    Target: g=f8bb317b6fe6d9579bccb6b1f968aa3b
+  - Class: Reference
+    Type: HasRole
+    Target: g=bd8e8ad720bd9ae3e7611a3dae93d2c3
+  - Class: Reference
+    Type: HasRole
+    Target: g=4cfd7747af0c00ebe0b0a8c3d1c89736
+  - Class: Reference
+    Type: HasRole
+    Target: g=491def4d2f7c16648ed0b3f4a097c534
+  - Class: Reference
+    Type: HasRole
+    Target: g=b29f4bd491608d1f30aeff8ea9964f83
+  - Name: Password
+    Id: g=b92948fe275c0eaa913d917cd2b2165a
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=e0a5385f15bb217dee77a80308a67e0e
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [87,170,59,47,229,142,179,234,58,148,148,92,114,56,115,128,142,108,191,62,2,44,166,67,214,0,27,10,209,86,196,223],
+         "Salt": [77,158,47,4,38,47,32,52,255,86,5,8,80,160,252,156,193,16,112,163,58,71,207,77,196,92,185,39,66,115,120,238]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=1980d705027488d4c7950e9a16a3fd7c
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-10-30T10:21:05.0231517"
+    - Name: History
+      Id: g=c885cfb8771f3ed647ffe6507094a081
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[87,170,59,47,229,142,179,234,58,148,148,92,114,56,115,128,142,108,191,62,2,44,166,67,214,0,27,10,209,86,196,223],"Salt":[77,158,47,4,38,47,32,52,255,86,5,8,80,160,252,156,193,16,112,163,58,71,207,77,196,92,185,39,66,115,120,238]}}]
+- File: Users/Users.yaml

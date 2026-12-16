@@ -1,0 +1,551 @@
+Name: System
+Id: g=34637ac8679a5236ea26e34aebfeaaaf
+Type: SystemCategoryFolder
+Children:
+- Name: FTRemoteAccess
+  Id: g=aad5f4b40265861c8665ece26392bd0c
+  Type: FTRemoteAccess
+  Children:
+  - Name: RuntimeVersion
+    Id: g=3fb9865796a895d8271415c1f12cce76
+    Type: BaseDataVariableType
+    DataType: String
+    AccessLevel: Read
+  - Name: ServerConnection
+    Id: g=638925dbfcbf2856b096d6ea4eb3aba8
+    Type: BaseDataVariableType
+    DataType: ServerConnectionEnum
+    AccessLevel: Read
+  - Name: RegisteredToDomain
+    Id: g=9545f47e68888bcc4c15e7d44155e051
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: AssistanceRequestMode
+    Id: g=e66011500a8ab619950c9bcb7ee36065
+    Type: BaseDataVariableType
+    DataType: AssistanceRequestModeEnum
+    AccessLevel: Read
+  - Name: AssistanceRequested
+    Id: g=1112b8efe764bdc5e81e154c83ba6c65
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: RemoteConnectionCount
+    Id: g=6bf4932acf9c2a1f3b81ff8f568cf8b8
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: AnonymousId
+    Id: g=6523d9302eda988ccf53ec855373edac
+    Type: BaseDataVariableType
+    DataType: String
+    AccessLevel: Read
+  - Name: AnonymousPassword
+    Id: g=b391c66772a85cf80b5a4e536a730133
+    Type: BaseDataVariableType
+    DataType: String
+    AccessLevel: Read
+  - Class: Reference
+    Target: ns=19;i=71
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=73
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=75
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=78
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=99
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=90
+    Direction: Forward
+  - Name: RemoteConnectionRequestEventHandler
+    Id: g=c42fd93bc07144a9932c5d96f64d98d0
+    Type: EventHandler
+    Children:
+    - Name: ListenEventType
+      Id: g=a6bfedf0635125e3bbf699a55ff06d42
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/EventTypes/BaseEventType/RemoteConnectionRequestEvent"
+    - Name: MethodsToCall
+      Id: g=6a4630e6446434bcd87ebdbd5cd080c3
+      Type: BaseObjectType
+      Children:
+      - Name: MethodContainerFTRemoteAccessWidgetUsername
+        Id: g=f955b643758140aa9a9349a32bc684c6
+        Type: BaseObjectType
+        Children:
+        - Name: ObjectPointer
+          Id: g=7e88be5b768d441fa5a1f406a5a2dd3e
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Commands/VariableCommands"
+          Children:
+          - Name: Kind
+            Id: g=c616417c5bfc4fba536d94b8c1ea43ec
+            Type: PropertyType
+            DataType: NodeId
+        - Name: Method
+          Id: g=c9ecb519bec14acc942c92b364a7b62a
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "Set"
+        - Name: InputArguments
+          Id: g=71a858175c884f31b17c6007e964724b
+          Type: BaseObjectType
+          Children:
+          - Name: VariableToModify
+            Id: g=82901f9ef44d44bbbac14fbc5dd300c8
+            Type: BaseDataVariableType
+            DataType: VariablePointer
+            Value: "/Objects/Smarthick_326049/System/FTRemoteAccess/FTRemoteAccessWidgetUsername"
+          - Name: Value
+            Id: g=36d48bf558b745a897062b6694554a04
+            Type: BaseDataVariableType
+            DataType: String
+            Children:
+            - Name: DynamicLink
+              Id: g=60279392039346fb84e0a3f5d1b63048
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/System/FTRemoteAccess/RemoteConnectionRequestEventHandler/EventArguments/Username"
+              Children:
+              - Name: Mode
+                Id: g=df46665167f14614a84088e9a8b3df1d
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                Value: 2
+          - Name: ArrayIndex
+            Id: g=00b9c853873d48b08256f30a13c64e9b
+            Type: BaseDataVariableType
+            DataType: UInt32
+            ValueRank: ScalarOrOneDimension
+      - Name: MethodContainerFTRemoteAccessWidgetIPAddress
+        Id: g=6a529a63118b4c62bfcb434fad982e43
+        Type: BaseObjectType
+        Children:
+        - Name: ObjectPointer
+          Id: g=44dc058335a04bb1a15d89f03ca85bda
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Commands/VariableCommands"
+          Children:
+          - Name: Kind
+            Id: g=2b8346a690a69eb50ee915c834d4906b
+            Type: PropertyType
+            DataType: NodeId
+        - Name: Method
+          Id: g=5698eafecbb0444ca4359ffcf3fabc28
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "Set"
+        - Name: InputArguments
+          Id: g=b9015b823cdc4a418848ec2abe6c11a0
+          Type: BaseObjectType
+          Children:
+          - Name: VariableToModify
+            Id: g=50050e8c48eb43859ab47deaa5a99369
+            Type: BaseDataVariableType
+            DataType: VariablePointer
+            Value: "/Objects/Smarthick_326049/System/FTRemoteAccess/FTRemoteAccessWidgetIPAddress"
+          - Name: Value
+            Id: g=ce83022a390f4344ae82e13f45a4f8bb
+            Type: BaseDataVariableType
+            DataType: String
+            Children:
+            - Name: DynamicLink
+              Id: g=41be6b79c9384320853473de0e168d93
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/System/FTRemoteAccess/RemoteConnectionRequestEventHandler/EventArguments/IpAddress"
+              Children:
+              - Name: Mode
+                Id: g=c38bcdba261b4ebc8f4e0d90393db725
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                Value: 2
+          - Name: ArrayIndex
+            Id: g=fdc90fda4e2f45ddb1c4e945e2b51ffc
+            Type: BaseDataVariableType
+            DataType: UInt32
+            ValueRank: ScalarOrOneDimension
+      - Name: MethodContainerFTRemoteAccessWidgetSupervisorId
+        Id: g=8a359587dbad48d38955d37a485b7f8a
+        Type: BaseObjectType
+        Children:
+        - Name: ObjectPointer
+          Id: g=dafde7a899fb40dea9d67cafde9b3fc8
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Commands/VariableCommands"
+          Children:
+          - Name: Kind
+            Id: g=4c7155f6c5cbdfaa84757cf7fc08e9e2
+            Type: PropertyType
+            DataType: NodeId
+        - Name: Method
+          Id: g=23eb52e8cd0f413ebaf73f7362af3b2d
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "Set"
+        - Name: InputArguments
+          Id: g=d11c9ade64a94f7fb06e115b29b9f146
+          Type: BaseObjectType
+          Children:
+          - Name: VariableToModify
+            Id: g=a7e04c996a3a46ffab1667b83e410f79
+            Type: BaseDataVariableType
+            DataType: VariablePointer
+            Value: "/Objects/Smarthick_326049/System/FTRemoteAccess/FTRemoteAccessWidgetSupervisorId"
+          - Name: Value
+            Id: g=a74aba79d4ff49f18009921987c65a40
+            Type: BaseDataVariableType
+            DataType: ByteString
+            Children:
+            - Name: DynamicLink
+              Id: g=9059881cc34b4ada9df95a1df08164d3
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/System/FTRemoteAccess/RemoteConnectionRequestEventHandler/EventArguments/SupervisorId"
+              Children:
+              - Name: Mode
+                Id: g=8e999fd1738548c2b8e47f6031fcce92
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                Value: 2
+          - Name: ArrayIndex
+            Id: g=2bffb93ac2a54da8bb59abbfece211bf
+            Type: BaseDataVariableType
+            DataType: UInt32
+            ValueRank: ScalarOrOneDimension
+      - Name: MethodContainerFTRemoteAccessWidgetConnectionPending
+        Id: g=4740cf6c96384bb2a5e45794fba77f4e
+        Type: BaseObjectType
+        Children:
+        - Name: ObjectPointer
+          Id: g=316d94d6f6ab405f8a5eb4906b71460a
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Commands/VariableCommands"
+          Children:
+          - Name: Kind
+            Id: g=ee17cbc00f7961a605ddf767583475f7
+            Type: PropertyType
+            DataType: NodeId
+        - Name: Method
+          Id: g=7ecdc7adadd54ccb9bb6ba72190e3cf5
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "Set"
+        - Name: InputArguments
+          Id: g=19e0103686964bbbaaa7642e415cf723
+          Type: BaseObjectType
+          Children:
+          - Name: VariableToModify
+            Id: g=1d325d4ba9dd4722a3c418603c8492ca
+            Type: BaseDataVariableType
+            DataType: VariablePointer
+            Value: "/Objects/Smarthick_326049/System/FTRemoteAccess/FTRemoteAccessWidgetConnectionPending"
+          - Name: Value
+            Id: g=3ff2b93e167b4b3295967f1a29063c7b
+            Type: BaseDataVariableType
+            DataType: Boolean
+            Value: true
+          - Name: ArrayIndex
+            Id: g=cf5ce54a665e491d97a3bd94ba12326f
+            Type: BaseDataVariableType
+            DataType: UInt32
+            ValueRank: ScalarOrOneDimension
+    - Name: EventArguments
+      Id: g=f63ba285c2274233ae35d0e056b155f3
+      Type: RemoteConnectionRequestEvent
+      Children:
+      - Name: SupervisorId
+        Id: g=3bce5862bc5c5071773c8e37e72d30b2
+        Type: BaseDataVariableType
+        DataType: ByteString
+      - Name: Username
+        Id: g=20505883dafc336a219065bf859a602d
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: IpAddress
+        Id: g=a72f7a893ef70ec9afb681e48b53f642
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: EventId
+        Id: g=69daa8cbccb00817fd494ffc4bc0e0aa
+        Type: PropertyType
+        DataType: ByteString
+      - Name: EventType
+        Id: g=dd3308bd66ee879ad595c9001ab76332
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceNode
+        Id: g=8ac5d5c5a0334175b753f722feea8563
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceName
+        Id: g=4729e1f501e603387bc7374ab94e2680
+        Type: PropertyType
+        DataType: String
+      - Name: Time
+        Id: g=793bcbb1be9b3e3d501b496afc518bbf
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: ReceiveTime
+        Id: g=e05b137aba007efd40e6a50c54651ecf
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: Message
+        Id: g=7a89f43326acd18acbbafcb5a76d8428
+        Type: PropertyType
+        DataType: LocalizedText
+      - Name: Severity
+        Id: g=73752060d88dbd17ea61dd3a47ca952c
+        Type: PropertyType
+        DataType: UInt16
+  - Name: FTRemoteAccessWidgetUsername
+    Id: g=c986d7842c9b43da88ad769dff7d6ad1
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: FTRemoteAccessWidgetIPAddress
+    Id: g=986a10e6cefa4c73a54ec5e0b3e5b215
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: FTRemoteAccessWidgetSupervisorId
+    Id: g=91e655f1d5e84c86833e703da594c462
+    Type: BaseDataVariableType
+    DataType: ByteString
+  - Name: FTRemoteAccessWidgetConnectionPending
+    Id: g=6423de4731514198aa66e387ebbef3be
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: System
+  Id: g=fcef3299a7e9e4ac2c853f960c517d73
+  Type: System
+  Children:
+  - Name: NetworkInterfaces
+    Id: g=4436a002ce54d9e877062b1aa5f12394
+    Type: BaseObjectType
+  - Name: DateAndTime
+    Id: g=b6c5e13892b5e31f33e4aa1c8062d02b
+    Type: PropertyGroup
+    Children:
+    - Name: SynchronizationMode
+      Id: g=f509c2785a800953c61100394aa2f1a9
+      Type: BaseDataVariableType
+      DataType: TimeSynchronizationModeEnum
+    - Name: RemoteNTPServer
+      Id: g=765120a55b49ffb098cf80bfd36a2fef
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: DateTime
+      Id: g=4aab762f1593c5c2a231793d55b3e111
+      Type: BaseDataVariableType
+      DataType: DateTime
+    - Name: TimeZone
+      Id: g=4c43037bee7024d6e6adb8216e399835
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: LocalNTPServerInterfaces
+      Id: g=198aae68971168d25efece99424be837
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+  - Name: Device
+    Id: g=3103b302b78ed24cfba89f305c1cfda7
+    Type: PropertyGroup
+    Children:
+    - Name: CatalogNumber
+      Id: g=ea18d040315c098773c18e6a4bf703a0
+      Type: BaseDataVariableType
+      DataType: String
+      AccessLevel: Read
+    - Name: CPUFrequency
+      Id: g=cfcec1da2ceba8b272a175c1c298eb7e
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: CPUTemperature
+      Id: g=9f1f791cc45ddd61540c407d6a4625b3
+      Type: BaseDataVariableType
+      DataType: Int32
+      AccessLevel: Read
+    - Name: CPUUtilization
+      Id: g=23d7eab4004ca16f774c8eca298444eb
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: EthernetNetworkCount
+      Id: g=36b2bdf2b43553c84708d2f3119b502d
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: EthernetPortCount
+      Id: g=e854779b6f0720ba0104e7fd05841b63
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: FirmwareDate
+      Id: g=8cf9a7c98afe1a6cdee6cddc5e799695
+      Type: BaseDataVariableType
+      DataType: DateTime
+      AccessLevel: Read
+    - Name: FirmwareVersion
+      Id: g=3de7d3778cd550ad0a89d4803aaf6081
+      Type: BaseDataVariableType
+      DataType: String
+      AccessLevel: Read
+    - Name: HardwareProductCode
+      Id: g=481ab869f34d0d5e44fd69de139f9026
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: HardwareProductType
+      Id: g=e652e040fb32f93397600c457c47bf21
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: HardwareVersion
+      Id: g=e86aeb14ebe58f8298e1fca27a0fbdf5
+      Type: BaseDataVariableType
+      DataType: String
+      AccessLevel: Read
+    - Name: HardwareSeries
+      Id: g=b93b21424a42cb4c48190a9bff28b82c
+      Type: BaseDataVariableType
+      DataType: String
+      AccessLevel: Read
+    - Name: Hostname
+      Id: g=0450ee6b58f56e55c68f831e11d58c7c
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: LastApplicationUpdateTime
+      Id: g=e9c9526a78217636acef03f046b1793c
+      Type: BaseDataVariableType
+      DataType: DateTime
+      AccessLevel: Read
+    - Name: LastBootupTime
+      Id: g=ba4330bae308fc70e9211fb59c83732b
+      Type: BaseDataVariableType
+      DataType: DateTime
+      AccessLevel: Read
+    - Name: OSVersion
+      Id: g=e91f033655203b2794da2d14f561380a
+      Type: BaseDataVariableType
+      DataType: String
+      AccessLevel: Read
+    - Name: ProductName
+      Id: g=24cc577253d028cfaf503115ac86323f
+      Type: BaseDataVariableType
+      DataType: String
+      AccessLevel: Read
+    - Name: ProtectionModeEnabled
+      Id: g=4c48c4f51b2e304599ec7829502440e1
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: SystemManagerVersion
+      Id: g=b0652aa48b9a5953f9e0ddb41b6e10de
+      Type: BaseDataVariableType
+      DataType: String
+      AccessLevel: Read
+    - Name: TotalOnTime
+      Id: g=1c9a4fa4b38c8e8b8daa95ad9ffc30e3
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: FreeMemory
+      Id: g=8d370e4592d255cf105f8d0ad9ba4cd2
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: TotalMemory
+      Id: g=68b1d74b9aed8b5801a453ad431de280
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: UsedMemory
+      Id: g=4aad0722c8e52254c26b555254b37b11
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: FreeStorage
+      Id: g=77ccb98b8eed1a47912a235749e4e8f8
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: TotalStorage
+      Id: g=68d78733af1bc58be7e042d8a5964f43
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: UsedStorage
+      Id: g=0b43ad6a346dbd521278b5a03ed0e2d4
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+  - Name: Display
+    Id: g=2205192b4b4571663199f584cf0616ac
+    Type: PropertyGroup
+    Children:
+    - Name: Brightness
+      Id: g=e15c69a349de332c7310f1bd7576e7bc
+      Type: BaseDataVariableType
+      DataType: UInt32
+      Value: 10
+    - Name: HorizontalResolution
+      Id: g=748e8a539c56779da42026bbeae9e0a8
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: VerticalResolution
+      Id: g=5cd21b91eb51fc32d376cf819b2078c0
+      Type: BaseDataVariableType
+      DataType: UInt32
+      AccessLevel: Read
+    - Name: Scale
+      Id: g=cc6bcd307e17904885f998790fa55e16
+      Type: BaseDataVariableType
+      DataType: UInt32
+      Value: 100
+    - Name: Orientation
+      Id: g=bcf59950a3ed99fddb8c1c97bb852b25
+      Type: BaseDataVariableType
+      DataType: DisplayOrientationEnum
+  - Name: Application
+    Id: g=84d3fd6d6d68630975c4044c7ef0f3f6
+    Type: PropertyGroup
+    Children:
+    - Name: FastBlink
+      Id: g=665b6005459aac7a4bb95085d29c7b40
+      Type: BaseDataVariableType
+      DataType: Boolean
+      AccessLevel: Read
+    - Name: MediumBlink
+      Id: g=23b42d836b4d7ab92ea14c3af568ec00
+      Type: BaseDataVariableType
+      DataType: Boolean
+      AccessLevel: Read
+    - Name: SlowBlink
+      Id: g=44b36a9bb8971eaffb505aac318832e0
+      Type: BaseDataVariableType
+      DataType: Boolean
+      AccessLevel: Read
+  - Class: Reference
+    Target: ns=19;i=17
+    Direction: Forward
+  - Name: RebootRequired
+    Id: g=ec698c6f2b6f1300e7f9dde0de38fd6b
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Class: Reference
+    Target: ns=19;i=100
+    Direction: Forward

@@ -1,0 +1,247 @@
+Name: Modbus TCPIP
+Id: g=26a16bdc929bc392f50ad9414b57dba7
+Type: FolderType
+Children:
+- Name: RecipeIdPLC
+  Id: g=27cdba57e618503cb6feb56391ef3947
+  Type: ModbusTag
+  DataType: Int16
+  Children:
+  - Name: NumRegister
+    Id: g=c9acbf8c8ce18275bf7dfc7464866e6e
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 7990
+- Name: RecipeChangeRequest
+  Id: g=e3c3e0e2a4fa0c6f19494737c0b58c2c
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=07ad7e21ce2076087c81f49d0fdb7512
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 7992
+  - Name: BitOffset
+    Id: g=4d2d48186e92ab988bbcff976c31f6df
+    Type: BaseDataVariableType
+    DataType: UInt32
+- Name: RecipeChangeDone
+  Id: g=2f17c23129071ac51ea943a7f0de7083
+  Type: ModbusTag
+  DataType: Boolean
+  Children:
+  - Name: NumRegister
+    Id: g=1174127b25848c2aa2b0db765f175e95
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 10301
+  - Name: BitOffset
+    Id: g=5953fb923a90894f7cbc315d766b344e
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: RecipeChangeRequestTransitioned
+  Id: g=ba3872f86503b3be8df6dd6a95ff8bda
+  Type: VariableTransitionEventDispatcher
+  Children:
+  - Name: Value
+    Id: g=af3f86fd558ae54b501fd76d414a12a8
+    Type: BaseVariableType
+    DataType: Double
+    Value: 1.0
+  - Name: Transition
+    Id: g=be897372d18aba7e7fd10f91990c3466
+    Type: BaseVariableType
+    DataType: VariableTransition
+  - Name: VariableNodePath
+    Id: g=888694cb46a4cd2adfbfa4d6246ca183
+    Type: BaseVariableType
+    DataType: NodePath
+    Value: "../RecipeChangeRequest"
+  - Name: VariableTransitionEventHandler1
+    Id: g=1e9f3605010829d165e42f6d7d92c40f
+    Type: EventHandler
+    Children:
+    - Name: ListenEventType
+      Id: g=a0eb01daac658d018f308477355e191f
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/EventTypes/BaseEventType/VariableConditionEvent/VariableTransitionEvent"
+    - Name: MethodsToCall
+      Id: g=689c0db60a50b13d6cc0162bcd973ebe
+      Type: BaseObjectType
+      Children:
+      - Name: MethodContainer1
+        Id: g=7f60a7bd2dfb0e8e81d879f27f775b5d
+        Type: BaseObjectType
+        Children:
+        - Name: ns=7;ObjectPointer
+          Id: g=66f43141599d4d6070ef0630914ad4e4
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Id: g=31f0e51dd76e6fafbdebf98cb7d0238d
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType"
+          - Name: DynamicLink
+            Id: g=1af96d9aa4f588a7184e4c3ef0bfc985
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../../../../../../../NetLogic/myQuery@NodeId"
+            Children:
+            - Name: Mode
+              Id: g=2e9b04b98f854b7fe2aee7e5a6e1ade3
+              Type: BaseVariableType
+              DataType: DynamicLinkMode
+              Value: 2
+        - Name: ns=7;Method
+          Id: g=04a2c0f3530a12347257eefb2a49f4bd
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "OttieniNomeRicetta"
+      - Name: MethodContainer2
+        Id: g=814ecaaaa3733373d43c6a4c9cc263fd
+        Type: BaseObjectType
+        Children:
+        - Name: ns=7;ObjectPointer
+          Id: g=d73836467ad3a167da07793f861083e3
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Commands/VariableCommands"
+          Children:
+          - Name: Kind
+            Id: g=36a052dc3ac122cacd6effa0c6b5fb78
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType"
+        - Name: ns=7;Method
+          Id: g=86e37da63de7f9b9d763e8a3697d9155
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "Set"
+        - Name: InputArguments
+          Id: g=ffe54bf158dee90e69cf0799190e5fdd
+          Type: BaseObjectType
+          Children:
+          - Name: VariableToModify
+            Id: g=adb68a4ed2dd23a7640e0dc5ec20f554
+            Type: BaseDataVariableType
+            DataType: VariablePointer
+            Description: {"NamespaceIndex":7,"TextId":"SetVariableToModifyDescription"}
+            Value: "/Objects/Smarthick_326049/NetLogic/MyRecipeLoader/Recipe"
+          - Name: Value
+            Id: g=8751a93e626e8c1597fae80cdcafdbf0
+            Type: BaseDataVariableType
+            DataType: String
+            Description: {"NamespaceIndex":7,"TextId":"SetValueDescription"}
+            Children:
+            - Name: DynamicLink
+              Id: g=a9341b11cfcfb7234ed25dc005ab04a8
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "/Objects/Smarthick_326049/NetLogic/myQuery/FindName_RecipeName"
+          - Name: ArrayIndex
+            Id: g=49cf20b5746f3d971f56595c217478e1
+            Type: BaseDataVariableType
+            DataType: UInt32
+            Description: {"NamespaceIndex":7,"TextId":"SetArrayIndexDescription"}
+            ValueRank: ScalarOrOneDimension
+      - Name: MethodContainer3
+        Id: g=c15e81146765ba4140338ffb59ca99e1
+        Type: BaseObjectType
+        Children:
+        - Name: ns=7;ObjectPointer
+          Id: g=31208c0957194d32647943e625a23955
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Id: g=7ff89382938f78dee4e1efeab720ee5b
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType"
+          - Name: DynamicLink
+            Id: g=433b783cd726fd872e8d6723fb181445
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../../../../../../../NetLogic/RecipeController@NodeId"
+            Children:
+            - Name: Mode
+              Id: g=714b5faabcbd1609446b1130d50df21a
+              Type: BaseVariableType
+              DataType: DynamicLinkMode
+              Value: 2
+        - Name: ns=7;Method
+          Id: g=079941b8d1eb16f6d9cd230402464def
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "ApplyFromEditModel"
+        - Name: InputArguments
+          Id: g=ea0e1f6ba98b86bf508c0964efaf492f
+          Type: BaseObjectType
+          Children:
+          - Name: ErrorPolicy
+            Id: g=7bc897a2f4d498eb0cfd7264694e30bb
+            Type: BaseDataVariableType
+            DataType: CopyErrorPolicy
+    - Name: EventArguments
+      Id: g=450283bb56ca395e881d918b8e2c94a0
+      Type: VariableTransitionEvent
+      Children:
+      - Name: VariableNodeId
+        Id: g=081582f6cd6584e1de20f91d95b5d831
+        Type: BaseVariableType
+        DataType: NodeId
+      - Name: NewValue
+        Id: g=37adb1d16c7f7afa5022b39a44d5cfaa
+        Type: BaseVariableType
+        DataType: BaseDataType
+      - Name: OldValue
+        Id: g=eb01d40c84e7e8f1ebbcb34da3cf1bd6
+        Type: BaseVariableType
+        DataType: BaseDataType
+      - Name: EventId
+        Id: g=6e765f1e6dfb95e0697e0c537c241787
+        Type: PropertyType
+        DataType: ByteString
+      - Name: EventType
+        Id: g=5db4a2a8e77b5bdacf01bb119f6a457a
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceNode
+        Id: g=5a071561fe2b8f03ce5266cadb277a4b
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceName
+        Id: g=f22b3e942f46c2514695024a1476742f
+        Type: PropertyType
+        DataType: String
+      - Name: Time
+        Id: g=891ac7b3c25858b60df43b5a8b7d5c64
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: ReceiveTime
+        Id: g=282ca523c83755cd1e6f172987e2d63e
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: Message
+        Id: g=73a4cc104133bcf6ca2671b293ee6ac1
+        Type: PropertyType
+        DataType: LocalizedText
+      - Name: Severity
+        Id: g=bac56e022ff533805c354bad3b435725
+        Type: PropertyType
+        DataType: UInt16
+- Name: ActualRecipeIdHMI
+  Id: g=30044187034be61c78cd794416f0bfc0
+  Type: ModbusTag
+  DataType: Int16
+  Children:
+  - Name: NumRegister
+    Id: g=d8cf2f4a15380010544a6286db739595
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 7991

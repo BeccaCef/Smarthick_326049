@@ -1,0 +1,2903 @@
+Name: SelectFileDialog
+Id: g=3cf55a8c3a16ad7063f38d39667ce666
+Type: FolderType
+Children:
+- Name: SelectFileDialogEntry
+  Id: g=2ea0738dafca420930679a1fe2a9cbd0
+  Supertype: BaseObjectType
+  Children:
+  - Name: FileName
+    Id: g=3e82d747ab4c80636916f2ea4ad87c04
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: Size
+    Id: g=5c876b7bea59f0402505ac5624550561
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: IsDirectory
+    Id: g=fea2add360f62d4b7cc648ad7b1c5e5c
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: SelectFileDialog
+  Id: g=948d28ec8731571db0dab8b2839591b6
+  Supertype: Dialog
+  ReferenceType: HasComponent
+  Children:
+  - Class: Reference
+    Target: ns=9;i=519
+    Direction: Forward
+  - Name: Width
+    Id: g=03bf109a20406689cea600d2e216facf
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 1920.0
+  - Name: Height
+    Id: g=539a272fdd8b01597a9c97626171bd23
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 1080.0
+  - Name: Blur
+    Id: g=d40f99e07ab10d1e3590896088ba14f8
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=cba568b2182b777dbdad93b1243bbb28
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=3b61a467e5851a39a5c6f6614e33c98f
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: BorderThickness
+      Id: g=bf0da83bdf4ca663e603ecb260840cf0
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=9b39964d294b38d330a01f5661e09f17
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=5ac89e4cbe28616e89c85d1053fd7972
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: FillColor
+      Id: g=980a643d287ee610ffe10c9efeecd13f
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#00000059"
+    - Name: Opacity
+      Id: g=bcb5b250fb1465980a9817e7e297befa
+      Type: BaseVariableType
+      DataType: Float
+      ModellingRule: Optional
+      Value: 100.0
+  - Name: FileSelectorBackground
+    Id: g=14c53aafffe22380ed31234d95d6550c
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=521d722deeff423f9e9659073758be61
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 1200.0
+    - Name: Height
+      Id: g=7870e0a75d57eda9726e930b30a11708
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 900.0
+    - Name: BorderThickness
+      Id: g=351f4e20706956d2cae76df2c5471fef
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=5f715aca57e47021b2f999d8c2dff6ce
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: VerticalAlignment
+      Id: g=ababe5eed161657828a6328968ffd17b
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: FillColor
+      Id: g=df335e8069b786824a6ea260e3a66840
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#322e2e"
+    - Name: FilesystemBrowser
+      Id: g=744977959f4db96844b4a675fa63ec2d
+      Type: ColumnLayout
+      WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+      Children:
+      - Name: SelectFileDialogLogic
+        Id: g=202c59feae4f941763c34566adb6ec90
+        Type: NetLogic
+        Children:
+        - Name: FilesList
+          Id: g=d9059e0b72860bcef71f0b8eee4b4ef2
+          Type: BaseObjectType
+      - Name: FolderBar
+        Id: g=2ffd81b524ea05771e102d9003bf9f6f
+        Type: RowLayout
+        Children:
+        - Name: Width
+          Id: g=89b2e4e7a1b5b75d38de0b51c123ae5d
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: Locations
+          Id: g=dd68c9a6a96cab82106bea7912671c6d
+          Type: ComboBox
+          Children:
+          - Class: Reference
+            Target: ns=9;i=480
+            Direction: Forward
+          - Name: Text
+            Id: g=583746d7a5da878000cbe7bc1abaf19a
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+          - Name: Model
+            Id: g=1f798edebb014fd6a2bbafe4f5c3d711
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: ItemKind
+              Id: g=bb05397dfe5b334ea2233666e4aad0cb
+              Type: PropertyType
+              DataType: NodeId
+            - Name: Kind
+              Id: g=c2fd019044bf7274ec4719bc9c566fc6
+              Type: PropertyType
+              DataType: NodeId
+            - Name: CollegamentoDinamico
+              Id: g=bf63f507ee35c69762fc48b516752564
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../Locations@NodeId"
+          - Name: SelectedValue
+            Id: g=0b26d19e912859e641d26285ea57b3b9
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+          - Name: SelectedItem
+            Id: g=6c87ceceab8f45c93bd8c1df8dd4c183
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=de954fd62d2de56079fe1991a4260b3f
+              Type: PropertyType
+              DataType: NodeId
+          - Name: Item
+            Id: g=26feb0a3f81d3adc041b0885fb532d7c
+            Type: Alias
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=ead97a62688d79cf21c69cfbcb876687
+              Type: PropertyType
+              DataType: NodeId
+          - Name: HorizontalAlignment
+            Id: g=5ae214bec1b4765288194a01ac71822e
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: Width
+            Id: g=be9e3ba620c2770a9d88dda910b087e8
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 160.0
+          - Name: DisplayValuePath
+            Id: g=eaf6ae8c87ba06fc8ef739b115c9c9c2
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: CollegamentoDinamico
+              Id: g=3094206c4c663a3f760c2027f2787df1
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}@DisplayName"
+          - Name: SelectedValuePath
+            Id: g=5ad30f813317148439b37a3b3252f40c
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            Children:
+            - Name: CollegamentoDinamico
+              Id: g=9695ac76fba4cbff3d91b6dc5268621c
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}@Value"
+          - Name: UISelectedItem
+            Id: g=6b29c3f668fbb046838dbfabd0ab7376
+            Type: BaseDataVariableType
+            DataType: NodeId
+            AccessLevel: Read
+          - Name: UISelectedValue
+            Id: g=53030af84fe49e70a102b1b9f195579f
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            AccessLevel: Read
+          - Name: DataListStyle
+            Id: g=10f0c971e8fba8c4e0d3cb39588d2f58
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "GreySelectionStyle"
+          - Name: InputBoxStyle
+            Id: g=04e06b025afb71b14699bcde17eae93a
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "WhiteStyle_L"
+          - Name: Opacity
+            Id: g=7c6c39382330f55d56de969b52fdda39
+            Type: BaseVariableType
+            DataType: Float
+            ModellingRule: Optional
+            Value: 100.0
+        - Name: HorizontalAlignment
+          Id: g=b0e3615392a3bd3ca868ef25a9c80ad3
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: SelectFileDialogFolderBarLogic
+          Id: g=a095c931edbc347ca2475daf79863028
+          Type: NetLogic
+        - Name: RelativePath
+          Id: g=0b8741f6f635bacef41356d7efc7883b
+          Type: TextBox
+          Children:
+          - Name: Text
+            Id: g=1e513917c4a978bae92a5ddbb09483a9
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+          - Name: Width
+            Id: g=3f4b457c67ebe960aefac84862a60bfb
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 300.0
+          - Name: LeftMargin
+            Id: g=9bc9bb29ae1350a83fe713e1734ed442
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 5.0
+          - Name: Style
+            Id: g=8a927612bc1fe4f53bffe735ab0b5d00
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "WhiteStyle_L"
+          - Name: VerticalAlignment
+            Id: g=f67d26e61a0c6a81b69c6f453045173a
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 2
+      - Name: DataGrid
+        Id: g=16a6ccec80eac55a7a53b7de62dc52d7
+        Type: DataGrid
+        Children:
+        - Class: Reference
+          Target: ns=9;i=504
+          Direction: Forward
+        - Name: Model
+          Id: g=53579fcfd253ed5b28c5a8c50b1f5baa
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: ItemKind
+            Id: g=45e3f8b3e59a67b22673b50433d1e46f
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Objects/Smarthick_326049/UI/Widget/SelectFileDialog/SelectFileDialogEntry"
+          - Name: Kind
+            Id: g=72883b33db1a116fd15c633955f38d6b
+            Type: PropertyType
+            DataType: NodeId
+          - Name: DynamicLink
+            Id: g=f1d640cf7693de8bbc3a3a5b8ad4a016
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../SelectFileDialogLogic/FilesList@NodeId"
+        - Name: Query
+          Id: g=5236cb72a9cf3edef0334fd39bb41c6b
+          Type: BaseDataVariableType
+          DataType: String
+        - Name: Columns
+          Id: g=42c7da0d3e4a9a66d9f937ad93c72636
+          Type: BaseObjectType
+          Children:
+          - Name: DataGridColumn1
+            Id: g=5b4f0027e21dc5fd577d9da149f53de3
+            Type: DataGridColumn
+            Children:
+            - Name: Title
+              Id: g=a8165dae9454221c8d9ccbcab7d33c75
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+            - Name: Width
+              Id: g=548e1f3ac9f8badd41d644377f5c364b
+              Type: BaseDataVariableType
+              DataType: Size
+              Value: 40.0
+            - Name: HeaderAlignment
+              Id: g=1b1363d08881e6cb3e28b6cbb7dc762f
+              Type: BaseDataVariableType
+              DataType: TextHorizontalAlignment
+            - Name: ContentAlignment
+              Id: g=c5b9cd319463039b39edcdc57d8d64da
+              Type: BaseVariableType
+              DataType: HorizontalAlignment
+              Value: 2
+            - Name: OrderBy
+              Id: g=eb644fc6729e925a0011ed0f9e7a201a
+              Type: BaseDataVariableType
+              DataType: NodePath
+            - Name: DataItemTemplate
+              Id: g=6b3fff157d9fa842c43754c3fb1015f5
+              Type: DataGridImageItemTemplate
+              Children:
+              - Name: Path
+                Id: g=90968d4f7210ee52719ca27226db0513
+                Type: BaseDataVariableType
+                DataType: ResourceUri
+                Children:
+                - Name: KeyValueConverter1
+                  Id: g=28c3ff3f87b4d620902823445f74bfef
+                  Type: ValueMapConverter
+                  Children:
+                  - Name: Source
+                    Id: g=e606aeb31a93e34042357bb729617a9a
+                    Type: BaseDataVariableType
+                    DataType: BaseDataType
+                    ReferenceType: HasSource
+                    Children:
+                    - Name: DynamicLink
+                      Id: g=ff39333cec2a6fe846b12c4c32654df2
+                      Type: DynamicLink
+                      DataType: NodePath
+                      Value: "{Item}/IsDirectory"
+                      Children:
+                      - Name: Mode
+                        Id: g=734ef561666883c5e26f1f0a47fe066f
+                        Type: BaseVariableType
+                        DataType: DynamicLinkMode
+                        ModellingRule: Optional
+                        Value: 2
+                  - Name: ns=7;Pairs
+                    Id: g=082bb31a212db843f4ffd1ca7436110b
+                    Type: BaseObjectType
+                    Children:
+                    - Name: Pair
+                      Id: g=824f614b00fc8e4264cdc4c00772c8d9
+                      Type: ValueMapPair
+                      Children:
+                      - Name: Key
+                        Id: g=eebbbeddde3073ac1aa6796665a2334e
+                        Type: BaseDataVariableType
+                        DataType: Boolean
+                      - Name: Value
+                        Id: g=a31caebd42f8cb3227ee284d37b2c78d
+                        Type: BaseDataVariableType
+                        DataType: ResourceUri
+                        Value: "ns=38;%PROJECTDIR%/FilesystemBrowser/FileDark.png"
+                    - Name: Pair1
+                      Id: g=c10124f0df4f80197c9397b96c4682c6
+                      Type: ValueMapPair
+                      Children:
+                      - Name: Key
+                        Id: g=881b3dee1ef58449b3947e010438709c
+                        Type: BaseDataVariableType
+                        DataType: Boolean
+                        Value: true
+                      - Name: Value
+                        Id: g=17976509c6bbc0eba344cde0e091c5cb
+                        Type: BaseDataVariableType
+                        DataType: ResourceUri
+                        Value: "ns=38;%PROJECTDIR%/FilesystemBrowser/Folder_normal.svg"
+              - Name: Width
+                Id: g=cfb7a880c5993911ccd4e559fee98d71
+                Type: BaseDataVariableType
+                DataType: Size
+                Value: 16.0
+              - Name: Height
+                Id: g=05adb692efc0d53089a5afdfec70b786
+                Type: BaseDataVariableType
+                DataType: Size
+                Value: 16.0
+            - Name: Visible
+              Id: g=8579b51722b9830263df0bd0a580076f
+              Type: BaseDataVariableType
+              DataType: Boolean
+              Value: true
+          - Name: DataGridColumn2
+            Id: g=0b8aaa77599b77692df97c9b1f534677
+            Type: DataGridColumn
+            Children:
+            - Name: Title
+              Id: g=1cfbb64e88e372243478704720ef7cd8
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Filename"}
+            - Name: Width
+              Id: g=6a01737c77405789316b4e511f8f238c
+              Type: BaseDataVariableType
+              DataType: Size
+              Value: -1.0
+            - Name: HeaderAlignment
+              Id: g=cad6291311d41b42272435888ffe9ab6
+              Type: BaseDataVariableType
+              DataType: TextHorizontalAlignment
+            - Name: ContentAlignment
+              Id: g=a71050dd937641b10c339da8ca795cf3
+              Type: BaseVariableType
+              DataType: HorizontalAlignment
+            - Name: OrderBy
+              Id: g=05eb059ebe8440bb1f4dca45249aa4f4
+              Type: BaseDataVariableType
+              DataType: NodePath
+            - Name: DataItemTemplate
+              Id: g=c85405260082b61d79b73df306efa536
+              Type: DataGridLabelItemTemplate
+              Children:
+              - Name: Text
+                Id: g=e62f1236fa6f1215404094a88ebc980a
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                Children:
+                - Name: DynamicLink
+                  Id: g=d810956ff284b37f6fc58710e809794c
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "{Item}/FileName"
+              - Name: TextColor
+                Id: g=87fd20c24e69f956f49dfdf2438d9bb3
+                Type: BaseDataVariableType
+                DataType: Color
+                ModellingRule: Optional
+                Value: "#ffffff"
+            - Name: Visible
+              Id: g=e216c0688cd891118795a6b9ef16eec5
+              Type: BaseDataVariableType
+              DataType: Boolean
+              Value: true
+          - Name: DataGridColumn3
+            Id: g=bd0c536c383432807dbf38bee900d592
+            Type: DataGridColumn
+            Children:
+            - Name: Title
+              Id: g=2496f2f2ddc7bd3af74d2ca0e1246041
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Size"}
+            - Name: Width
+              Id: g=0701bfe817c3ffcc3252ec3cdcb7772a
+              Type: BaseDataVariableType
+              DataType: Size
+              Value: 200.0
+            - Name: HeaderAlignment
+              Id: g=236ea31ce1a3bf1245055bca52ca951c
+              Type: BaseDataVariableType
+              DataType: TextHorizontalAlignment
+              Value: 1
+            - Name: ContentAlignment
+              Id: g=2ce24932874b2d62c2efa353a8f54436
+              Type: BaseVariableType
+              DataType: HorizontalAlignment
+              Value: 1
+            - Name: OrderBy
+              Id: g=389c92973ca8cc61ff59d622b3fc429c
+              Type: BaseDataVariableType
+              DataType: NodePath
+            - Name: DataItemTemplate
+              Id: g=d7e4df238efe3098872bce001cdfe3e1
+              Type: DataGridLabelItemTemplate
+              Children:
+              - Name: Text
+                Id: g=267be109f5a8bd4ac5d68e2d51014559
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                Children:
+                - Name: StringFormatter1
+                  Id: g=5d7ac3f41cbff552a23dad38936bea81
+                  Type: StringFormatter
+                  Children:
+                  - Name: Format
+                    Id: g=991a4c5ea73e51d5a74ad2f37e3cad8a
+                    Type: BaseDataVariableType
+                    DataType: LocalizedText
+                    ReferenceType: HasParameter
+                    ModellingRule: Optional
+                    Value: {"LocaleId":"en-US","Text":"{0:n} KB"}
+                  - Name: Source0
+                    Id: g=65996c025ce80ac94e2565598710113f
+                    Type: BaseDataVariableType
+                    DataType: BaseDataType
+                    ReferenceType: HasSource
+                    Children:
+                    - Name: DynamicLink
+                      Id: g=2fff3114d1e654731545b5c5d69ea03b
+                      Type: DynamicLink
+                      DataType: NodePath
+                      Value: "{Item}/Size"
+                      Children:
+                      - Name: Mode
+                        Id: g=a2ac4a035e5a9b3875eca229705c1561
+                        Type: BaseVariableType
+                        DataType: DynamicLinkMode
+                        ModellingRule: Optional
+                        Value: 2
+              - Name: TextColor
+                Id: g=c43e0561bd65e9907629999ffa002831
+                Type: BaseDataVariableType
+                DataType: Color
+                Value: "#ffffff"
+            - Name: Visible
+              Id: g=33dae04a9f45ddf5bd20fb2fa916de47
+              Type: BaseDataVariableType
+              DataType: Boolean
+              Value: true
+        - Name: SelectedItem
+          Id: g=6a6739c6c80cc44ba51dd01820d3be3e
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Id: g=ee14456e34531a2e26df682a51934443
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Objects/Smarthick_326049/UI/Widget/SelectFileDialog/SelectFileDialogEntry"
+        - Name: Width
+          Id: g=95ba1f0b4149908b9686392eece9122a
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 300.0
+        - Name: Height
+          Id: g=6157a927aca10d12af4406512383a507
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 260.0
+        - Name: Item
+          Id: g=10d11bd357a3028ad03ed34f691cf59a
+          Type: Alias
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Id: g=6d26cb232375dd33e41e995420c292a7
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Objects/Smarthick_326049/UI/Widget/SelectFileDialog/SelectFileDialogEntry"
+        - Name: LeftMargin
+          Id: g=6ae2b79d8bdf356d14f57a799836f353
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: RightMargin
+          Id: g=ce6416418cf845a419119e62863b3ef4
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: HorizontalAlignment
+          Id: g=f4c504b612e95991f30250caba7af4c8
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: BottomMargin
+          Id: g=85ad59505fefeb86a624097f4e287b41
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: VerticalAlignment
+          Id: g=ce96aadd99253b4f789ab4abf9720fa6
+          Type: BaseVariableType
+          DataType: VerticalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: SelectFileDialogDataGridLogic
+          Id: g=99ba7a59526ae945d096e799bfabae11
+          Type: NetLogic
+        - Name: TopMargin
+          Id: g=f75d4ede7a516136f2d338fb9808ade8
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 5.0
+        - Name: UISelectedItem
+          Id: g=270b926064ad4febd7d23b79715554b8
+          Type: BaseDataVariableType
+          DataType: NodeId
+          AccessLevel: Read
+        - Name: InputBoxStyle
+          Id: g=db9c1846316ff39e66b5366bbf4c3210
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "Default"
+        - Name: DataListStyle
+          Id: g=72e0ef59dd80d0cc8532e3dd8b5e423b
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "PopUpBlackWhiteTitleStyle"
+        - Name: ScrollBarStyle
+          Id: g=6a50373a37cccb5aca33e771fa3ebcfa
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "PopUpBlackStyle"
+        - Name: SortColumn
+          Id: g=2f803d37a5379dfac40497731f94eb2c
+          Type: BaseDataVariableType
+          DataType: NodeId
+        - Name: SortOrder
+          Id: g=e4246c59b0fd5a0e057b9fa163840f61
+          Type: BaseDataVariableType
+          DataType: SortOrderEnum
+      - Name: FileBar
+        Id: g=5f9f0a9330c00827657b40521cf14d3f
+        Type: RowLayout
+        Children:
+        - Name: Width
+          Id: g=e55518d5fcfd704610784bb132e2b824
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: FileName
+          Id: g=b92f4a0a431a3d6c2a6e15c6fa9778a5
+          Type: Label
+          Children:
+          - Name: Text
+            Id: g=6858726885a1100666dba861b9fd8679
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"NamespaceIndex":38,"TextId":"FileNameInput"}
+          - Name: VerticalAlignment
+            Id: g=fe8fda8d5b6e838e4c19abadcad81740
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 2
+          - Name: TextColor
+            Id: g=2edcfdf8e89fa2b23e516c8c31d17b2d
+            Type: BaseDataVariableType
+            DataType: Color
+            ModellingRule: Optional
+            Value: "#ffffff"
+          - Name: Style
+            Id: g=23e997c332f20d4f92891f99ad0a3752
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "L_Text"
+          - Name: Visible
+            Id: g=d16099fba57b15ba6a897513f06d045b
+            Type: BaseDataVariableType
+            DataType: Boolean
+            Value: true
+            Children:
+            - Name: ExpressionEvaluator1
+              Id: g=d563b3d2abd16cfb191e0df41f43a18e
+              Type: ExpressionEvaluator
+              Children:
+              - Name: Expression
+                Id: g=86297412b03832bf1e9b5f2967b996f8
+                Type: BaseDataVariableType
+                DataType: String
+                ReferenceType: HasParameter
+                ModellingRule: Optional
+                Value: "{0} != \"\""
+              - Name: ns=7;Source0
+                Id: g=0cd449b93e472c45960f1ce8ca84b123
+                Type: BaseDataVariableType
+                DataType: BaseDataType
+                ReferenceType: HasSource
+                Children:
+                - Name: DynamicLink
+                  Id: g=a255e3d67ba8cf98de99bc790b959c2f
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "../../../../FileTextBox/Text"
+        - Name: FileTextBox
+          Id: g=84fddc5bad8b8942d38855236fe0b660
+          Type: TextBox
+          Children:
+          - Name: Text
+            Id: g=ffc57ed2b3324e35182e851757fd9eca
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+          - Name: Width
+            Id: g=fd43a128e23be301cba8bfda9fc65f06
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 110.0
+          - Name: HorizontalAlignment
+            Id: g=d67a8e63553ef3194d932e7e15a5c5e5
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: SelectFileDialogFileBarLogic
+            Id: g=66539c9500f1209d170d415d9e8cf3df
+            Type: NetLogic
+          - Name: LeftMargin
+            Id: g=d5fd537d29545140e88befe7f52b77ad
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 10.0
+          - Name: TextColor
+            Id: g=e582e4335b9c8d88aa47226684962e2c
+            Type: BaseDataVariableType
+            DataType: Color
+            ModellingRule: Optional
+            Value: "#ffffff"
+          - Name: Style
+            Id: g=3a1b609914b5f1ec67a51f930a089373
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "L"
+          - Name: VerticalAlignment
+            Id: g=3cf060e6283f69406a842b0f274d6b8b
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 2
+          - Name: TextVerticalAlignment
+            Id: g=26c4975bd381b4fe763cc234da7d2629
+            Type: BaseVariableType
+            DataType: TextVerticalAlignment
+            ModellingRule: Optional
+            Value: 1
+          - Name: TextHorizontalAlignment
+            Id: g=041d3c979de7da8588c3c33d61bdab7c
+            Type: BaseVariableType
+            DataType: TextHorizontalAlignment
+            ModellingRule: Optional
+        - Name: HorizontalAlignment
+          Id: g=1021fbe7c85535c9994c3fb2be6209cd
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: TopMargin
+          Id: g=04a8ff9c623bf9b047ba6bcf4001d659
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 5.0
+      - Name: HorizontalAlignment
+        Id: g=434c5b1d19fc9f41b91da0d6153140bb
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: ButtonsBar
+        Id: g=7766c41e8433fd270b2da8889b2d5ac3
+        Type: RowLayout
+        Children:
+        - Name: Width
+          Id: g=cdce949a9474097d2ad30fb01196848a
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: Cancel
+          Id: g=e36e358918a61ba3b4b01ec51ad8b34d
+          Type: Button
+          Children:
+          - Name: Text
+            Id: g=7f6a833a740f57aeda7cb9d9e967b639
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"NamespaceIndex":38,"TextId":"Cancel"}
+          - Name: EventoMouseclickhandler1
+            Id: g=885eb344edd7d4fbaad024c04aa8ec84
+            Type: EventHandler
+            Children:
+            - Name: ListenEventType
+              Id: g=c343861cd17910cff782b5a315f192a3
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+            - Name: MethodsToCall
+              Id: g=8a0188b13125984a3c6588688ad18106
+              Type: BaseObjectType
+              Children:
+              - Name: MethodContainer1
+                Id: g=6ac8e8d70e09f1da1ba821420f857f16
+                Type: BaseObjectType
+                Children:
+                - Name: ObjectPointer
+                  Id: g=8ee13833a9cc8efc6da141f9bf6fc1fc
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Commands/UICommands"
+                  Children:
+                  - Name: Kind
+                    Id: g=f0cf8c310393f17a8d226967abcc3cf6
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType"
+                  - Name: DynamicLink
+                    Id: g=2cb1659d7a8eb86f06103b6c4502adff
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../../..@NodeId"
+                    Children:
+                    - Name: Mode
+                      Id: g=4bb2f94d0644ba56bd56e6dc9557ee6b
+                      Type: BaseVariableType
+                      DataType: DynamicLinkMode
+                      ModellingRule: Optional
+                      Value: 2
+                - Name: Method
+                  Id: g=9639da9bb7190aff4a003e67f8e80b02
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Value: "Close"
+            - Name: EventArguments
+              Id: g=ddde41206a04ec61aada5e97061f4b74
+              Type: MouseClickEvent
+              Children:
+              - Name: EventId
+                Id: g=96076ce7a9a3fc67ef6392369eb978cb
+                Type: PropertyType
+                DataType: ByteString
+              - Name: EventType
+                Id: g=5d6ffaeffe793514c478951835e397d3
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceNode
+                Id: g=687d796b16c752dadc9b57fd2cddbe2b
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceName
+                Id: g=1d709fe0028cde8a57320976cd72e865
+                Type: PropertyType
+                DataType: String
+              - Name: Time
+                Id: g=262e4210d945e219d6239cda72ec749c
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: ReceiveTime
+                Id: g=a1fb89aaa9a530072c40cc5e2f719805
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: Message
+                Id: g=c5dbb0ba657a7e8f7ac64ac9df390cb5
+                Type: PropertyType
+                DataType: LocalizedText
+              - Name: Severity
+                Id: g=9c5f7546663d26791208060e5db2a805
+                Type: PropertyType
+                DataType: UInt16
+          - Name: HorizontalAlignment
+            Id: g=768a8998767ac3ce540373aad17b0f4d
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+            Value: 1
+          - Name: TopMargin
+            Id: g=c630b44422992de2fa74558ae35f53a7
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+          - Name: Style
+            Id: g=58fb9ba7c387778f484e8fedc5bdbbe6
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "SecondaryAction"
+          - Name: FontWeight
+            Id: g=e42dd248606771286fdc649f90ed21f1
+            Type: BaseDataVariableType
+            DataType: FontWeightEnum
+            ModellingRule: Optional
+            Value: 700
+        - Name: Confirm
+          Id: g=4403120b9c588c46546b96b958eb9fa4
+          Type: Button
+          Children:
+          - Name: Text
+            Id: g=c37bac36380c7dbe7c35178bd6017450
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"NamespaceIndex":38,"TextId":"Confirm"}
+          - Name: ImagePosition
+            Id: g=8a5601de0bd51d70004b4dd72c0cc5b6
+            Type: BaseDataVariableType
+            DataType: ButtonImagePosition
+            ModellingRule: Optional
+            Value: 4
+          - Name: HorizontalAlignment
+            Id: g=ff0ca9ad1c5cf6d136d7192c4d0c90c4
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+          - Name: Enabled
+            Id: g=e5ad99d70875962aa69d5e0ee4e49f54
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ModellingRule: Optional
+          - Name: MouseUpEventHandler1
+            Id: g=64ac72a816b717fc31caf2ef544e8d44
+            Type: EventHandler
+            Children:
+            - Name: ListenEventType
+              Id: g=74b9696ad817e56b29920b18b92ea864
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseUpEvent"
+            - Name: MethodsToCall
+              Id: g=35cf8ac635f142d4944a8775ecb93ee9
+              Type: BaseObjectType
+              Children:
+              - Name: MethodContainer3
+                Id: g=29658423d49448a42c63541503091543
+                Type: BaseObjectType
+                Children:
+                - Name: ns=7;ObjectPointer
+                  Id: g=892f380de6b8076c2369537e58e9e8e7
+                  Type: NodePointer
+                  DataType: NodeId
+                  Children:
+                  - Name: Kind
+                    Id: g=dd1b69121c5512c07f288f3e24033bd7
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType"
+                  - Name: DynamicLink
+                    Id: g=14b5a15006de347b9abcedbd867f10c7
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../../..@NodeId"
+                    Children:
+                    - Name: Mode
+                      Id: g=8c5909921d8a91fa70100791e326fb25
+                      Type: BaseVariableType
+                      DataType: DynamicLinkMode
+                      ModellingRule: Optional
+                      Value: 2
+                - Name: ns=7;Method
+                  Id: g=10d38a825693902aad954b5d23ea1d0d
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Value: "Close"
+            - Name: EventArguments
+              Id: g=c3711b0796cc5ac5acd79e554a49127c
+              Type: MouseUpEvent
+              Children:
+              - Name: EventId
+                Id: g=bd8febb158fb23e945a85105d7aae847
+                Type: PropertyType
+                DataType: ByteString
+              - Name: EventType
+                Id: g=d57625fbc4e19d99b5342e756a8787a8
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceNode
+                Id: g=da856269470fbf2a829905bdd90756ed
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceName
+                Id: g=f57605e7474c07beed696b773b31e2f1
+                Type: PropertyType
+                DataType: String
+              - Name: Time
+                Id: g=28289ff21a7da1adb4e50b723fd46eb4
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: ReceiveTime
+                Id: g=993d3e6a4be46c7918133ca47facf95c
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: Message
+                Id: g=18b6146a2f45de1329df36405e208635
+                Type: PropertyType
+                DataType: LocalizedText
+              - Name: Severity
+                Id: g=7552b5b0a52ebb0ece55f0902b6a0b53
+                Type: PropertyType
+                DataType: UInt16
+          - Name: MouseDownEventHandler1
+            Id: g=b1a3ab49b81820b8a7352e55069d6840
+            Type: EventHandler
+            Children:
+            - Name: ListenEventType
+              Id: g=0f7e1c8b412349e862d06566c4b89a29
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseDownEvent"
+            - Name: MethodsToCall
+              Id: g=df41c12a2af9f60e576624db3d665b18
+              Type: BaseObjectType
+              Children:
+              - Name: MethodContainer1
+                Id: g=64b33e416dd2fcc1dcf7d4cf1fa5e764
+                Type: BaseObjectType
+                Children:
+                - Name: ns=7;ObjectPointer
+                  Id: g=1d8bfb1af1ed9a9d3e46779b5432b287
+                  Type: NodePointer
+                  DataType: NodeId
+                  Children:
+                  - Name: Kind
+                    Id: g=3e3eb84960a37302690d6b2e90494548
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType"
+                  - Name: DynamicLink
+                    Id: g=d12fee32e05c4e1e80b1a17749a5ebc6
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../SelectFileDialogButtonsLogic@NodeId"
+                    Children:
+                    - Name: Mode
+                      Id: g=65891bd7e9fb8e040f4dca47d610391f
+                      Type: BaseVariableType
+                      DataType: DynamicLinkMode
+                      ModellingRule: Optional
+                      Value: 2
+                - Name: ns=7;Method
+                  Id: g=98f81c546150304747c410725eb615ac
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Value: "ExecuteCallback"
+              - Name: MethodContainer2
+                Id: g=f6c6608392de3d01790f9617d77be673
+                Type: BaseObjectType
+                Children:
+                - Name: ns=7;ObjectPointer
+                  Id: g=8204e9dbafe029ad03957634c05df86b
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Commands/UICommands"
+                  Children:
+                  - Name: Kind
+                    Id: g=fd2e96c4eb1ab835cf521a1fff56ad64
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType"
+                - Name: ns=7;Method
+                  Id: g=94cd0ec3d904c7eb8b70d5b1a9d4bdc5
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Value: "OpenDialog"
+                - Name: InputArguments
+                  Id: g=156650d310301ec9d1a0a2c8c38878d5
+                  Type: BaseObjectType
+                  Children:
+                  - Name: Dialog
+                    Id: g=246cba52e5908d122ac233c7a54fd7e3
+                    Type: BaseDataVariableType
+                    DataType: NodeId
+                    Description: {"NamespaceIndex":9,"TextId":"OpenDialogDialogDescription"}
+                    Value: "/Objects/Smarthick_326049/UI/Screens/GenericPop-up/PDFWebViewer"
+                  - Name: AliasNode
+                    Id: g=9b6d0c49644603bd41189f901c330d77
+                    Type: BaseDataVariableType
+                    DataType: NodeId
+                    Description: {"NamespaceIndex":9,"TextId":"OpenDialogAliasNodeDescription"}
+                    ValueRank: ScalarOrOneDimension
+                    Children:
+                    - Name: DynamicLink
+                      Id: g=0f6f8154c0a8a33499adc7e7eca69018
+                      Type: DynamicLink
+                      DataType: NodePath
+                      Value: "../../../../../../../../..@NodeId"
+                  - Name: ParentItem
+                    Id: g=d6145db2829f7ca155043a00fb4b892b
+                    Type: BaseDataVariableType
+                    DataType: NodeId
+                    Description: {"NamespaceIndex":9,"TextId":"OpenDialogParentItemDescription"}
+                    Children:
+                    - Name: DynamicLink
+                      Id: g=287b990824f4cc312e4368d9414dc43d
+                      Type: DynamicLink
+                      DataType: NodePath
+                      Value: "../../../../..@NodeId"
+                - Name: OutputArguments
+                  Id: g=56f9357bd2b93f376f6f19e434c49006
+                  Type: BaseObjectType
+                  Children:
+                  - Name: DialogNodeId
+                    Id: g=d17f128a4e298327c2bcbcfb9f242a88
+                    Type: BaseDataVariableType
+                    DataType: NodeId
+                    Description: {"NamespaceIndex":9,"TextId":"OpenDialogDialogNodeIdDescription"}
+            - Name: EventArguments
+              Id: g=fbbd99a1297d82aecf8d86369efab574
+              Type: MouseDownEvent
+              Children:
+              - Name: EventId
+                Id: g=8d4f46a54a5806f1ae8ac9747011edc1
+                Type: PropertyType
+                DataType: ByteString
+              - Name: EventType
+                Id: g=b5368bde7bc722f53c409688a7b4080b
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceNode
+                Id: g=8b3fcee3c5ab486cbc56ae501158c127
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceName
+                Id: g=c15ab65b29a82e49dbf20b0028e058ec
+                Type: PropertyType
+                DataType: String
+              - Name: Time
+                Id: g=0d8728f69233e820ce661a83f023edcc
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: ReceiveTime
+                Id: g=7e3a52e4a3d80c5ef38a41b464549e4f
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: Message
+                Id: g=1b405c7924059e4990cd8690c5f635da
+                Type: PropertyType
+                DataType: LocalizedText
+              - Name: Severity
+                Id: g=5f57e69836e52ab5427cabb3d35f813c
+                Type: PropertyType
+                DataType: UInt16
+          - Name: Style
+            Id: g=f3e478c7f0a3f46fa7d5070838bfa18d
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "PrimaryAction"
+          - Name: FontWeight
+            Id: g=d481a3e4f9c19ee3d55a041d35ccba67
+            Type: BaseDataVariableType
+            DataType: FontWeightEnum
+            ModellingRule: Optional
+            Value: 700
+        - Name: HorizontalAlignment
+          Id: g=0a4dc52e6ae97e612ffc1b05bcc71f3d
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: ContentAlignment
+          Id: g=723768a8f2087d8c4970f9a02fb0db74
+          Type: BaseVariableType
+          DataType: ContentHorizontalAlignment
+          ModellingRule: Optional
+          Value: 2
+        - Name: TopMargin
+          Id: g=84f90c972ce2ec66d9c65380815ece90
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 5.0
+        - Name: SelectFileDialogButtonsLogic
+          Id: g=16953c0207fb5401264aa75e793d9ba5
+          Type: NetLogic
+          Children:
+          - Class: Method
+            Name: ExecuteCallback
+            Id: g=d76a292303abe2bab42065b87d97bb21
+        - Name: HorizontalGap
+          Id: g=886d32b09e49b80d9447cf6422115dec
+          Type: BaseDataVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 40.0
+      - Name: Height
+        Id: g=1d6904eb7844556d8440f01d210d103e
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 480.0
+      - Name: Width
+        Id: g=60874abb40edd734801d04d969043f2f
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 400.0
+      - Name: VerticalAlignment
+        Id: g=213d3052ac21066d54d33a12916995f0
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: LeftMargin
+        Id: g=0f8170157b2b41b2d6dc3830ca6fa80b
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: TopMargin
+        Id: g=0f27eafc6dc732e157dbc6f2bf58fb3f
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: RightMargin
+        Id: g=cd3299229b9f5ff11e950ab7fc9d44e5
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: BottomMargin
+        Id: g=22e4f71b6a478248c7e9116162c213e3
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: Locations
+        Id: g=dda8c3e5f2ee8f4c3acb618d82ab32cf
+        Type: BaseObjectType
+        Children:
+        - Name: APPLICATION_DIR
+          Id: g=8f748c576f009de8e5d3e5d128e18b61
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          DisplayName: {"NamespaceIndex":38,"TextId":"ApplicationFolder"}
+          Value: "%APPLICATIONDIR%\\"
+        - Name: PROJECT_DIR
+          Id: g=7fc7e64930a5a8c945f35ba10419c300
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          DisplayName: {"NamespaceIndex":38,"TextId":"ProjectFolder"}
+          Value: "%PROJECTDIR%\\"
+    - Name: FileSelectorCallbackAlias
+      Id: g=4f9ff634418171cd629bf612d7df429c
+      Type: Alias
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=597de631e5893cb15eb23c40433a608d
+        Type: PropertyType
+        DataType: NodeId
+      - Name: DynamicLink
+        Id: g=e4a198da0a9080da617524502bb02241
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../FileSelectedCallback@NodeId"
+        Children:
+        - Name: Mode
+          Id: g=97cfe433dacf0d5c0ec4b49558c2bcd5
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+    - Name: TmpFile
+      Id: g=47c3b0fb51bd858c7e3938a1bef9b0c0
+      Type: BaseDataVariableType
+      DataType: ResourceUri
+    - Name: LeftMargin
+      Id: g=934ebb6b5e4f04e6821d7bd329d3770b
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: RightMargin
+      Id: g=8b7fdea33e1578c19231fa762d86e2b9
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=1cc27c01117e6d831469739233447f83
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: -10.0
+    - Name: BottomMargin
+      Id: g=c004574b9a0c7a693666eeb7eb2a5a63
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+  - Name: StartingPath
+    Id: g=8cd084ab1d7b8ac127395a98cc144e29
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Description: {"NamespaceIndex":38,"TextId":"StartingPathDescription"}
+    Value: "ns=38;%PROJECTDIR%/Reports"
+    Children:
+    - Name: ConditionalConverter1
+      Id: g=0fb1031ec68fdf78acdc2a8a56faf5ea
+      Type: ConditionalConverter
+      Children:
+      - Name: Condition
+        Id: g=c47ab617733ef7cc21f5d67f6b0ac2ab
+        Type: BaseDataVariableType
+        DataType: Boolean
+        ReferenceType: HasSource
+        Children:
+        - Name: DynamicLink
+          Id: g=0e4f257cdc9bf2b77193862e420dd79d
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../../../AliasPathSelector"
+      - Name: TrueValue
+        Id: g=bb20beedceab64c141d7bc83242f453e
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ReferenceType: HasParameter
+        ModellingRule: Optional
+        Value: "ns=38;%PROJECTDIR%/Reports"
+      - Name: FalseValue
+        Id: g=d954bf930bec1a0c7b131f334853c3b2
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ReferenceType: HasParameter
+        ModellingRule: Optional
+        Value: "%PROJECTDIR%\\"
+  - Name: FullPath
+    Id: g=2cf837ccce7e299d0f92010d0256cb62
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Description: {"NamespaceIndex":38,"TextId":"FullPathDescription"}
+  - Name: ExtensionFilter
+    Id: g=00241086a1ed5e062721b1b40c0625c5
+    Type: BaseDataVariableType
+    DataType: String
+    Description: {"NamespaceIndex":38,"TextId":"ExtensionDescription"}
+    Value: "*.pdf"
+  - Name: AccessNetworkDrives
+    Id: g=6d7113747115339277e02c34ccdfa0f9
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Description: {"NamespaceIndex":38,"TextId":"AccessNetworkDrivesDescription"}
+  - Name: FileSelectedCallback
+    Id: g=653e9014a4378dce1c5239cdd34ec663
+    Type: MethodInvocation
+    Children:
+    - Name: ObjectPointer
+      Id: g=31669b43dab4ac5f1acf5b89f54d3f43
+      Type: NodePointer
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=c5a802051e4eaa87124f7f9becdd373f
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType"
+    - Name: Method
+      Id: g=07d5531a250ed3192b9590cd7a03b802
+      Type: BaseDataVariableType
+      DataType: String
+    - Class: Reference
+      Target: ns=7;i=98
+      Direction: Forward
+  - Name: AccessFullFilesystem
+    Id: g=1ac4898b137677964a98343d0a0c0d55
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Description: {"NamespaceIndex":38,"TextId":"AccessFullFileSystemDescription"}
+  - Name: ShowHiddenFiles
+    Id: g=acdd3ad6fcb44c3fbade99a5d42e0c0b
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Description: {"NamespaceIndex":38,"TextId":"ShowHiddenFilesDescription"}
+  - Name: PDF
+    Id: g=6b9c57bff5f2159e670c94edaf47ea7e
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Children:
+    - Name: DynamicLink
+      Id: g=d74d459861ea3105c51cbf4053ed478f
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../FullPath"
+      Children:
+      - Name: Mode
+        Id: g=5ecee25daecedd08f9d66af09ae93ed4
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        ModellingRule: Optional
+        Value: 2
+  - Name: HorizontalAlignment
+    Id: g=a9985e7c5143fc41f49f526531544a5f
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=9d4eb620ae42ab8dd89dfb463ace9e59
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: Modal
+    Id: g=8a2f8651d9549b38691e8425719fe7e6
+    Type: BaseDataVariableType
+    DataType: Boolean
+    ModellingRule: Optional
+    Value: true
+  - Name: AliasPathSelector
+    Id: g=c9849d7f3b9c7806752023b1429aff57
+    Type: Alias
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=b867d23ef48b509e71e66f20b5356199
+      Type: PropertyType
+      DataType: NodeId
+- Name: ns=21;LibraryReference
+  Id: g=3fc2a52d58f263830a61369f6f368983
+  Type: ObjectLibraryReference
+  DataType: ObjectLibraryReferenceDataType
+  Value: 
+   {
+    "TypeId": {
+     "Id": 72,
+     "Namespace": 21
+    },
+    "Body": {
+     "libraryGuid": "de905a58759b4ff38bbb66c9d44c67ad",
+     "objectGuid": "24a5a973566854733742826022ba0843",
+     "objectVersion": 1,
+     "highestIgnoredVersion": 0
+    }
+   }
+- Name: SelectFileDialog_Video
+  Id: g=85a0a8d6db69732c211d62d86e75d0ac
+  Supertype: Dialog
+  ReferenceType: HasComponent
+  Children:
+  - Class: Reference
+    Target: ns=9;i=519
+    Direction: Forward
+  - Name: Width
+    Id: g=c71587cdd3c1ed47977250c4dcf25ce6
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 1920.0
+  - Name: Height
+    Id: g=7019b0179b0a81aa1a57b255fc63205d
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 1080.0
+  - Name: Blur
+    Id: g=0b4e06e4cc16a70053a14d629ede9a7a
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=835f2450304f23664766b66ed394477b
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=ea78ea63777e8b7dc9a25475b3fa586e
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: BorderThickness
+      Id: g=bd63e7e805b61e0b0f7afacadb74b665
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=91f658039e9020f261b4b6717f815351
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=912c5f9b135c97e24bbb6388c98533d3
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: FillColor
+      Id: g=52ceca7d14e1cd5a352fdece06d2a526
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#00000059"
+    - Name: Opacity
+      Id: g=b0d23750f24a4ce1d121af960ad8c41e
+      Type: BaseVariableType
+      DataType: Float
+      ModellingRule: Optional
+      Value: 100.0
+  - Name: FileSelectorBackground
+    Id: g=2409b64d5302d1cfeabf410611b6845d
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=e29b3a931d7c54e08093d2b06d431508
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 1200.0
+    - Name: Height
+      Id: g=c5dbdd723424b42326b3b1b93ec57d79
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 900.0
+    - Name: BorderThickness
+      Id: g=7c876cab2622a24c131551cebd378970
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=bb5d662e831a70be3667816e297f30d0
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: VerticalAlignment
+      Id: g=2ca2145ab4abacd2b8f23811a76902be
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: FillColor
+      Id: g=a8d8748264e7a7d7a08792e2cd33406b
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#322e2e"
+    - Name: FilesystemBrowser
+      Id: g=456b41875828a4bf66cd58e5710a2fb4
+      Type: ColumnLayout
+      WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+      Children:
+      - Name: SelectFileDialogLogic
+        Id: g=cd2c4ad21cf75dcbf28946c0cdaec560
+        Type: NetLogic
+        Children:
+        - Name: FilesList
+          Id: g=f3650e62ed1f5fdbf52a3ac3e8570e21
+          Type: BaseObjectType
+      - Name: FolderBar
+        Id: g=83d05d15276d02d6bb4ebba1c30c6f0c
+        Type: RowLayout
+        Children:
+        - Name: Width
+          Id: g=0670bd16e159983281c2f31b1b7bc662
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: Locations
+          Id: g=129416f3eed8bb6b0e2137fbf464489e
+          Type: ComboBox
+          Children:
+          - Class: Reference
+            Target: ns=9;i=480
+            Direction: Forward
+          - Name: Text
+            Id: g=af141ab078de591e06f960852041e39e
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+          - Name: Model
+            Id: g=4b4fa728b7f044e6d42bf346ad968a11
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: ItemKind
+              Id: g=2857fe99c3e3af6348ac9aac525d1bc9
+              Type: PropertyType
+              DataType: NodeId
+            - Name: Kind
+              Id: g=592f4b672e2055da89102dea63c51670
+              Type: PropertyType
+              DataType: NodeId
+            - Name: CollegamentoDinamico
+              Id: g=6f6cc2ce45fc2fe93d47ef1351419537
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../Locations@NodeId"
+          - Name: SelectedValue
+            Id: g=802f88dd6ed0defbba187867eccc6f04
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+          - Name: SelectedItem
+            Id: g=641741824964efbd9f7d7d4f2d0431e4
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=b29ef536dc6d44d96faaca6798520e0a
+              Type: PropertyType
+              DataType: NodeId
+          - Name: Item
+            Id: g=9df6711ab2470ce9b07d4c443b696a21
+            Type: Alias
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=3f9bafa140b18dc32d6b221857fe8616
+              Type: PropertyType
+              DataType: NodeId
+          - Name: HorizontalAlignment
+            Id: g=eb4ff85205797e697a48ad02f15ccca4
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: Width
+            Id: g=fcf8889e764ede98ae8ea6192e48caa6
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 160.0
+          - Name: DisplayValuePath
+            Id: g=38796a170d14d250a1d50058094f75fb
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Children:
+            - Name: CollegamentoDinamico
+              Id: g=0508daf60cafb6196ed82ab39fccd17c
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}@DisplayName"
+          - Name: SelectedValuePath
+            Id: g=cc763c246df55028e5493ca8b53268e3
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            Children:
+            - Name: CollegamentoDinamico
+              Id: g=920c012cc32ebd0a585062f071278fe2
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Item}@Value"
+          - Name: UISelectedItem
+            Id: g=82fb441d5e8ba226ea029af19bf7db12
+            Type: BaseDataVariableType
+            DataType: NodeId
+            AccessLevel: Read
+          - Name: UISelectedValue
+            Id: g=6b2405e7255d700841ee9e31fd637c93
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            AccessLevel: Read
+          - Name: DataListStyle
+            Id: g=d915528ad2df17d3246c9f00d9c31920
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "GreySelectionStyle"
+          - Name: InputBoxStyle
+            Id: g=2f49e61f20330292654359aae070253e
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "WhiteStyle_L"
+          - Name: Opacity
+            Id: g=48dbe8a40d01ee201d080a41cf464006
+            Type: BaseVariableType
+            DataType: Float
+            ModellingRule: Optional
+            Value: 100.0
+        - Name: HorizontalAlignment
+          Id: g=1d132e8b15db093577d5f307fc9f5ca2
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: SelectFileDialogFolderBarLogic
+          Id: g=fcdd458faa332adfbef0d12910c31303
+          Type: NetLogic
+        - Name: RelativePath
+          Id: g=5682df4e7397770f9cab32c72956b701
+          Type: TextBox
+          Children:
+          - Name: Text
+            Id: g=dd7882dd2f8458d53df13ea72b937e42
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+          - Name: Width
+            Id: g=b13f740e948c258d192486fcec1ed9b7
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 300.0
+          - Name: LeftMargin
+            Id: g=d7f5fbf5932e4e3e4fda351efb6a36aa
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 5.0
+          - Name: Style
+            Id: g=439734ed167a895a9259b869815572f5
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "WhiteStyle_L"
+          - Name: VerticalAlignment
+            Id: g=86887c4f9bf9edc0a119d8358c9ab964
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 2
+      - Name: DataGrid
+        Id: g=56d4bf467913832e7e5295c52c6b6b90
+        Type: DataGrid
+        Children:
+        - Class: Reference
+          Target: ns=9;i=504
+          Direction: Forward
+        - Name: Model
+          Id: g=539f2542d6589f363daa88085f3fca69
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: ItemKind
+            Id: g=e40c6715bb2f60b4c936c85327005b7e
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Objects/Smarthick_326049/UI/Widget/SelectFileDialog/SelectFileDialogEntry"
+          - Name: Kind
+            Id: g=83788b23b7eb5dd862178b827869e9ec
+            Type: PropertyType
+            DataType: NodeId
+          - Name: DynamicLink
+            Id: g=936fa153b37cc29eaea377d07a6a2d22
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../SelectFileDialogLogic/FilesList@NodeId"
+        - Name: Query
+          Id: g=09a6a70d7adaa28638a0383d2f43d745
+          Type: BaseDataVariableType
+          DataType: String
+        - Name: Columns
+          Id: g=2deabb0451b9a1284d921782579b18bd
+          Type: BaseObjectType
+          Children:
+          - Name: DataGridColumn1
+            Id: g=48190d2bce01c7a46aed714e8b3f8beb
+            Type: DataGridColumn
+            Children:
+            - Name: Title
+              Id: g=3d0eb238886ce44bcbff1b994c2de60a
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+            - Name: Width
+              Id: g=37e10f5b62a9d5dca686f081ae78286c
+              Type: BaseDataVariableType
+              DataType: Size
+              Value: 40.0
+            - Name: HeaderAlignment
+              Id: g=28347664dd809a769106ccadcc197e18
+              Type: BaseDataVariableType
+              DataType: TextHorizontalAlignment
+            - Name: ContentAlignment
+              Id: g=c52444cc5b682a3cfd3f83f9e2c47b33
+              Type: BaseVariableType
+              DataType: HorizontalAlignment
+              Value: 2
+            - Name: OrderBy
+              Id: g=ef09c6b8fc186c01f9a61add34e71b26
+              Type: BaseDataVariableType
+              DataType: NodePath
+            - Name: DataItemTemplate
+              Id: g=8c8bf7c488aceac5809df74905466de1
+              Type: DataGridImageItemTemplate
+              Children:
+              - Name: Path
+                Id: g=3d738858d04c809e1ece1ba3781b5937
+                Type: BaseDataVariableType
+                DataType: ResourceUri
+                Children:
+                - Name: KeyValueConverter1
+                  Id: g=197a34db8967cdef506835ee7d502341
+                  Type: ValueMapConverter
+                  Children:
+                  - Name: Source
+                    Id: g=0f98a2380f9ce9d63d2d885b31dbd0c9
+                    Type: BaseDataVariableType
+                    DataType: BaseDataType
+                    ReferenceType: HasSource
+                    Children:
+                    - Name: DynamicLink
+                      Id: g=788b457912b974e0d3f727d17d5aff9c
+                      Type: DynamicLink
+                      DataType: NodePath
+                      Value: "{Item}/IsDirectory"
+                      Children:
+                      - Name: Mode
+                        Id: g=3bab336c225e7f5c82f2524c35bcdb9f
+                        Type: BaseVariableType
+                        DataType: DynamicLinkMode
+                        ModellingRule: Optional
+                        Value: 2
+                  - Name: ns=7;Pairs
+                    Id: g=0adf0a7deb82f01ba75946234d46b87a
+                    Type: BaseObjectType
+                    Children:
+                    - Name: Pair
+                      Id: g=5647983bff47d6c3f7fd9b5aed8ac4e6
+                      Type: ValueMapPair
+                      Children:
+                      - Name: Key
+                        Id: g=9c10ff1ca8fa658095221e55c8c61d70
+                        Type: BaseDataVariableType
+                        DataType: Boolean
+                      - Name: Value
+                        Id: g=d54051306e8653e8fa9c27f13f11bab0
+                        Type: BaseDataVariableType
+                        DataType: ResourceUri
+                        Value: "ns=38;%PROJECTDIR%/FilesystemBrowser/FileDark.png"
+                    - Name: Pair1
+                      Id: g=8bb72b3a5562f0439805e1fe7a321f0d
+                      Type: ValueMapPair
+                      Children:
+                      - Name: Key
+                        Id: g=a3587d379ce4c26bc98d1ca510ce860a
+                        Type: BaseDataVariableType
+                        DataType: Boolean
+                        Value: true
+                      - Name: Value
+                        Id: g=ec2f379c358bd8ea7152ce9d85211e90
+                        Type: BaseDataVariableType
+                        DataType: ResourceUri
+                        Value: "ns=38;%PROJECTDIR%/FilesystemBrowser/Folder_normal.svg"
+              - Name: Width
+                Id: g=b89acc82333c0238792bb28070f8ed85
+                Type: BaseDataVariableType
+                DataType: Size
+                Value: 16.0
+              - Name: Height
+                Id: g=c1a7533f0f96a6ff4a743edd72401ef7
+                Type: BaseDataVariableType
+                DataType: Size
+                Value: 16.0
+            - Name: Visible
+              Id: g=d6ffd7b59cdf6523dacb70f0743473bb
+              Type: BaseDataVariableType
+              DataType: Boolean
+              Value: true
+          - Name: DataGridColumn2
+            Id: g=6012abd32e4cd56398cdbdbfaf71dca6
+            Type: DataGridColumn
+            Children:
+            - Name: Title
+              Id: g=add042713a103c40a9ad11aeb11bb052
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Filename"}
+            - Name: Width
+              Id: g=409fc08adb32d0030074109891f5c6fd
+              Type: BaseDataVariableType
+              DataType: Size
+              Value: -1.0
+            - Name: HeaderAlignment
+              Id: g=8de7280e48d4643f89f6928ef101066e
+              Type: BaseDataVariableType
+              DataType: TextHorizontalAlignment
+            - Name: ContentAlignment
+              Id: g=cc78cad4c6ae55b876e9caacfac1070c
+              Type: BaseVariableType
+              DataType: HorizontalAlignment
+            - Name: OrderBy
+              Id: g=eb8ff4c629b0e9a2f33ad90fa28339ce
+              Type: BaseDataVariableType
+              DataType: NodePath
+            - Name: DataItemTemplate
+              Id: g=6885e247f92b9060eaaea4c52ae30a0d
+              Type: DataGridLabelItemTemplate
+              Children:
+              - Name: Text
+                Id: g=e44223af93d7b14e366df8c4984eea08
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                Children:
+                - Name: DynamicLink
+                  Id: g=1f6adfd4372059a0033bad3af86824b2
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "{Item}/FileName"
+              - Name: TextColor
+                Id: g=f127006cee7223af5724d38f0aa9a706
+                Type: BaseDataVariableType
+                DataType: Color
+                ModellingRule: Optional
+                Value: "#ffffff"
+            - Name: Visible
+              Id: g=8ab84927c6a1d16ddcb28d24836b181b
+              Type: BaseDataVariableType
+              DataType: Boolean
+              Value: true
+          - Name: DataGridColumn3
+            Id: g=c8b30eacf78f62917791bc89343adfef
+            Type: DataGridColumn
+            Children:
+            - Name: Title
+              Id: g=232ba1278bf7d482bea42fbf6d222d10
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              Value: {"NamespaceIndex":38,"TextId":"Size"}
+            - Name: Width
+              Id: g=7809ca0bccd610bb6a6603f9ca164966
+              Type: BaseDataVariableType
+              DataType: Size
+              Value: 200.0
+            - Name: HeaderAlignment
+              Id: g=700bfecf41180c8bc632b16689d495ea
+              Type: BaseDataVariableType
+              DataType: TextHorizontalAlignment
+              Value: 1
+            - Name: ContentAlignment
+              Id: g=d68277b0f38a6cbcd6afbc007ae3f052
+              Type: BaseVariableType
+              DataType: HorizontalAlignment
+              Value: 1
+            - Name: OrderBy
+              Id: g=c06acb6f75778d4197f9a21cc4061f51
+              Type: BaseDataVariableType
+              DataType: NodePath
+            - Name: DataItemTemplate
+              Id: g=90263f01aacf7dd179b310d51d90a0d9
+              Type: DataGridLabelItemTemplate
+              Children:
+              - Name: Text
+                Id: g=fbe1c60eb00342b326c217c11387ea01
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                Children:
+                - Name: StringFormatter1
+                  Id: g=86223396aad48b7d7d17622024c661e4
+                  Type: StringFormatter
+                  Children:
+                  - Name: Format
+                    Id: g=f21a3ca961223ff43ed4dc272b63b901
+                    Type: BaseDataVariableType
+                    DataType: LocalizedText
+                    ReferenceType: HasParameter
+                    ModellingRule: Optional
+                    Value: {"LocaleId":"en-US","Text":"{0:n} KB"}
+                  - Name: Source0
+                    Id: g=358c6603f6793a203f17b7fef70efe60
+                    Type: BaseDataVariableType
+                    DataType: BaseDataType
+                    ReferenceType: HasSource
+                    Children:
+                    - Name: DynamicLink
+                      Id: g=e0350037e268034e21d6102a917aeb59
+                      Type: DynamicLink
+                      DataType: NodePath
+                      Value: "{Item}/Size"
+                      Children:
+                      - Name: Mode
+                        Id: g=afad72d9dfc8fe2df4bd3135914469b6
+                        Type: BaseVariableType
+                        DataType: DynamicLinkMode
+                        ModellingRule: Optional
+                        Value: 2
+              - Name: TextColor
+                Id: g=5c00d591b5621144c614d458c37a5a1b
+                Type: BaseDataVariableType
+                DataType: Color
+                Value: "#ffffff"
+            - Name: Visible
+              Id: g=0283b00704fcc525aae2d32345ea9af6
+              Type: BaseDataVariableType
+              DataType: Boolean
+              Value: true
+        - Name: SelectedItem
+          Id: g=a6a28e60ec9410bb0d8868f0701edcd7
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Id: g=be95540e6bc198194857fad990c70dfd
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Objects/Smarthick_326049/UI/Widget/SelectFileDialog/SelectFileDialogEntry"
+        - Name: Width
+          Id: g=8112472d1f9e0540d6954f50252a9f06
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 300.0
+        - Name: Height
+          Id: g=7d824cf637e98a35d3cf50bf42e04b80
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 260.0
+        - Name: Item
+          Id: g=f0acf54493d41f388d12236576f87e8f
+          Type: Alias
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Id: g=6a20065b1b7cb36686799f32cad13ed1
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Objects/Smarthick_326049/UI/Widget/SelectFileDialog/SelectFileDialogEntry"
+        - Name: LeftMargin
+          Id: g=ae599eddbd9538fc7dab31443aeb66a8
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: RightMargin
+          Id: g=b2d948f0da4027a32bbe1ba6fa010a52
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: HorizontalAlignment
+          Id: g=5e5f9603c483fb77aa843afd9912b0f1
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: BottomMargin
+          Id: g=5cfccb894eaaacf09db1551081b71254
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: VerticalAlignment
+          Id: g=c48b1827556f9f36c395c0d548d7588f
+          Type: BaseVariableType
+          DataType: VerticalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: SelectFileDialogDataGridLogic
+          Id: g=0f0b824b3c813ebb53542e6dac15b421
+          Type: NetLogic
+        - Name: TopMargin
+          Id: g=1673b4139787ecde5727a9a5b2d0ab7d
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 5.0
+        - Name: UISelectedItem
+          Id: g=94cb43b702ea8b71e2dd28daf7328305
+          Type: BaseDataVariableType
+          DataType: NodeId
+          AccessLevel: Read
+        - Name: InputBoxStyle
+          Id: g=e8be5b791a98378f0afbc9c388151955
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "Default"
+        - Name: DataListStyle
+          Id: g=7513bcb6e4dea70f291cdb0d4135294f
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "PopUpBlackWhiteTitleStyle"
+        - Name: ScrollBarStyle
+          Id: g=09785e25cc582333064d694dbb852a7e
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "PopUpBlackStyle"
+        - Name: SortColumn
+          Id: g=84f5faa1ed780eee9ffd5e389db78f67
+          Type: BaseDataVariableType
+          DataType: NodeId
+        - Name: SortOrder
+          Id: g=328cbe930d5de9ed48df73fcd14e2e9a
+          Type: BaseDataVariableType
+          DataType: SortOrderEnum
+      - Name: FileBar
+        Id: g=8fc9700db3cdfefafee82fb852c5f90d
+        Type: RowLayout
+        Children:
+        - Name: Width
+          Id: g=096d4c0c3ea7b6106009cf91818bb186
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: FileName
+          Id: g=4688a6768691e75f5575e6e1fbeba971
+          Type: Label
+          Children:
+          - Name: Text
+            Id: g=a99518bbb70fcf65da041cb2fff1e27a
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"NamespaceIndex":38,"TextId":"FileNameInput"}
+          - Name: VerticalAlignment
+            Id: g=c0fc9468c54a15fed2f51512da1dc6f9
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 2
+          - Name: TextColor
+            Id: g=e22663941b66eef1a68d20b61779429a
+            Type: BaseDataVariableType
+            DataType: Color
+            ModellingRule: Optional
+            Value: "#ffffff"
+          - Name: Style
+            Id: g=cb67d7d27aa69e61820933f7924435b7
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "L_Text"
+          - Name: Visible
+            Id: g=2efc48b5b518781ecaafb1a34e0593af
+            Type: BaseDataVariableType
+            DataType: Boolean
+            Value: true
+            Children:
+            - Name: ExpressionEvaluator1
+              Id: g=5b01f372c9b39f1133b1c4d7fd7b0201
+              Type: ExpressionEvaluator
+              Children:
+              - Name: Expression
+                Id: g=b1d3aee4a6693dfabcbb75913d8db8e0
+                Type: BaseDataVariableType
+                DataType: String
+                ReferenceType: HasParameter
+                ModellingRule: Optional
+                Value: "{0} != \"\""
+              - Name: ns=7;Source0
+                Id: g=412e5eb5b73c44c441ea10cdb466731a
+                Type: BaseDataVariableType
+                DataType: BaseDataType
+                ReferenceType: HasSource
+                Children:
+                - Name: DynamicLink
+                  Id: g=1e9bff4186a1fffc5a5e93edb4da53a7
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "../../../../FileTextBox/Text"
+        - Name: FileTextBox
+          Id: g=4eaa6ce006cf69fdf6d3f7a38c2115d1
+          Type: TextBox
+          Children:
+          - Name: Text
+            Id: g=6cb2bdc607210f001d7a3c59e11e4e90
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+          - Name: Width
+            Id: g=0b4841a7733809a1835902052d97379e
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 110.0
+          - Name: HorizontalAlignment
+            Id: g=995e9f00ed87781213fa88791ba32bca
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: SelectFileDialogFileBarLogic
+            Id: g=f76cc5b721687e2590132928c7d4d9e0
+            Type: NetLogic
+          - Name: LeftMargin
+            Id: g=11ebd5620e9e878a79762807bb9f836f
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 10.0
+          - Name: TextColor
+            Id: g=bcb52dc9bab1f36249e5b6e6b627638d
+            Type: BaseDataVariableType
+            DataType: Color
+            ModellingRule: Optional
+            Value: "#ffffff"
+          - Name: Style
+            Id: g=7dec358931e34890b426813191da724f
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "L"
+          - Name: VerticalAlignment
+            Id: g=c21b5fdf0e4f81ac7797d581ae99e62d
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 2
+          - Name: TextVerticalAlignment
+            Id: g=d6678e97432aa73937a6168f6491b0bc
+            Type: BaseVariableType
+            DataType: TextVerticalAlignment
+            ModellingRule: Optional
+            Value: 1
+          - Name: TextHorizontalAlignment
+            Id: g=5e58e1ea48fb1200e8752dce8ca4297c
+            Type: BaseVariableType
+            DataType: TextHorizontalAlignment
+            ModellingRule: Optional
+        - Name: HorizontalAlignment
+          Id: g=7b7618a59c5845a8267b2bafcacd667f
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: TopMargin
+          Id: g=735ebc1ffdac0d3a1547cbc079040fde
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 5.0
+      - Name: HorizontalAlignment
+        Id: g=0b1bcad4581c09dd094956c3c5b7e842
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: ButtonsBar
+        Id: g=cd3c7eb50382be105894e56e5660cd68
+        Type: RowLayout
+        Children:
+        - Name: Width
+          Id: g=1a392cad9dbd67e6dd9e4b13f5f576fe
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: Cancel
+          Id: g=fa64401ef3c80c2683eb5988b2466a6a
+          Type: Button
+          Children:
+          - Name: Text
+            Id: g=5728abee361c9c3b6a0fdc3dc1ab8610
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"NamespaceIndex":38,"TextId":"Cancel"}
+          - Name: EventoMouseclickhandler1
+            Id: g=6f302301154a9bc1a4298e74903ac02b
+            Type: EventHandler
+            Children:
+            - Name: ListenEventType
+              Id: g=f5da3467e7fafde4756970ee0212a59f
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+            - Name: MethodsToCall
+              Id: g=46fe4beeaa5389c848e2b7fcc22026fd
+              Type: BaseObjectType
+              Children:
+              - Name: MethodContainer1
+                Id: g=a2ae5b8e9cd5469845a1e3024360c628
+                Type: BaseObjectType
+                Children:
+                - Name: ObjectPointer
+                  Id: g=e9063c60a85e58d84854a804d7e9e1ca
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Commands/UICommands"
+                  Children:
+                  - Name: Kind
+                    Id: g=83396339bc943f318f34d0095440a5cb
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType"
+                  - Name: DynamicLink
+                    Id: g=ea4a02db9664176cf6457ec9c45cd63b
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../../..@NodeId"
+                    Children:
+                    - Name: Mode
+                      Id: g=c1dffe96f1a33a07d58fb768d362c12f
+                      Type: BaseVariableType
+                      DataType: DynamicLinkMode
+                      ModellingRule: Optional
+                      Value: 2
+                - Name: Method
+                  Id: g=b046299ae7156097b515e3fb3ae3ba9c
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Value: "Close"
+            - Name: EventArguments
+              Id: g=8d898d336e347379231c967fa3a665cf
+              Type: MouseClickEvent
+              Children:
+              - Name: EventId
+                Id: g=5f795a3043f13b5eee8f08912f79095e
+                Type: PropertyType
+                DataType: ByteString
+              - Name: EventType
+                Id: g=bb5697c3391e2aa077decc8ff2f910e5
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceNode
+                Id: g=91ea47b9d7c2742d4e9796eb6d651080
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceName
+                Id: g=eca8e0f3969176b485a4a7614dd7fad8
+                Type: PropertyType
+                DataType: String
+              - Name: Time
+                Id: g=13b8c1046392f85165b7a17795dd05de
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: ReceiveTime
+                Id: g=2baf086ad531d8e41f6c01ff9411db3e
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: Message
+                Id: g=ae5c847b631cd8f8d3997bb670e398c4
+                Type: PropertyType
+                DataType: LocalizedText
+              - Name: Severity
+                Id: g=e4cdff07f424130dca99a49c46cdc172
+                Type: PropertyType
+                DataType: UInt16
+          - Name: HorizontalAlignment
+            Id: g=dd78d8d812603c3841d2987e6098acc9
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+            Value: 1
+          - Name: TopMargin
+            Id: g=3ac57c5416361e1e8e78f8a8dd767d97
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+          - Name: Style
+            Id: g=9e2c842cdbc911e4dbf8f99c191f9864
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "SecondaryAction"
+          - Name: FontWeight
+            Id: g=dafc6d8f9d8faabaf97903e97ee35a8a
+            Type: BaseDataVariableType
+            DataType: FontWeightEnum
+            ModellingRule: Optional
+            Value: 700
+        - Name: Confirm
+          Id: g=ea4c32bdb09fe309a80f67779f3b1230
+          Type: Button
+          Children:
+          - Name: Text
+            Id: g=8aa1cb9480a9bef2c54a2f2b077c617e
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"NamespaceIndex":38,"TextId":"Confirm"}
+          - Name: ImagePosition
+            Id: g=dac9c3bca750582dc645b23ba5bc1f52
+            Type: BaseDataVariableType
+            DataType: ButtonImagePosition
+            ModellingRule: Optional
+            Value: 4
+          - Name: HorizontalAlignment
+            Id: g=951c4392fbd480f9e1948e2a170bd21a
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+          - Name: Enabled
+            Id: g=7482e584ed486bb589aa54643058d5c3
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ModellingRule: Optional
+          - Name: MouseUpEventHandler1
+            Id: g=3211c1f7e8c5fbd8f72a532659c947dc
+            Type: EventHandler
+            Children:
+            - Name: ListenEventType
+              Id: g=c5f46aabf2214c3f45a60c6fc93663d1
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseUpEvent"
+            - Name: MethodsToCall
+              Id: g=9f0d675a2640cf8f0e3ebfecac77b238
+              Type: BaseObjectType
+              Children:
+              - Name: MethodContainer3
+                Id: g=026e84fc9ee834a0ea596d73d797e991
+                Type: BaseObjectType
+                Children:
+                - Name: ns=7;ObjectPointer
+                  Id: g=c468739cd055061ed49e65c0daf8c934
+                  Type: NodePointer
+                  DataType: NodeId
+                  Children:
+                  - Name: Kind
+                    Id: g=b15d5ca27b4d2897bb6400a0693ae22a
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType"
+                  - Name: DynamicLink
+                    Id: g=f6f654456e2e7f7aa52d8be6bc9cc353
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../../..@NodeId"
+                    Children:
+                    - Name: Mode
+                      Id: g=c33ea1fcea626f3b8488cba8ec69eda9
+                      Type: BaseVariableType
+                      DataType: DynamicLinkMode
+                      ModellingRule: Optional
+                      Value: 2
+                - Name: ns=7;Method
+                  Id: g=4cd21300baa74c8e317ebf87aa552d6e
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Value: "Close"
+            - Name: EventArguments
+              Id: g=cf03f7ab5000da5c441fe938994ac46a
+              Type: MouseUpEvent
+              Children:
+              - Name: EventId
+                Id: g=a1c275d47cb30190d7f49655d028591e
+                Type: PropertyType
+                DataType: ByteString
+              - Name: EventType
+                Id: g=f30d39f3300324270139ac4add42e3df
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceNode
+                Id: g=62f2359060ddc8b7c6d73248db087ce9
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceName
+                Id: g=3dcdd53ea46471de39f79a137db7dfca
+                Type: PropertyType
+                DataType: String
+              - Name: Time
+                Id: g=b6178f7ebbcbc69d47ad354a612ba44b
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: ReceiveTime
+                Id: g=470fbd1d8ae1fcd8fb6ef586c6789b71
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: Message
+                Id: g=661284044d14d2457ae10710005c3c84
+                Type: PropertyType
+                DataType: LocalizedText
+              - Name: Severity
+                Id: g=e6f57b8c9804fc66ba8a19b9dd7e0e2b
+                Type: PropertyType
+                DataType: UInt16
+          - Name: MouseDownEventHandler1
+            Id: g=b19c0fd0f49ecaa121050e2928861f3f
+            Type: EventHandler
+            Children:
+            - Name: ListenEventType
+              Id: g=da633d03533986936f177d8e7b271cf4
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseDownEvent"
+            - Name: MethodsToCall
+              Id: g=5744e5a222b0c57f472db8f9f135d73a
+              Type: BaseObjectType
+              Children:
+              - Name: MethodContainer1
+                Id: g=43307058fe1f5399ba8c74130969edd6
+                Type: BaseObjectType
+                Children:
+                - Name: ns=7;ObjectPointer
+                  Id: g=c9313e883608dc4019a4303f367d545a
+                  Type: NodePointer
+                  DataType: NodeId
+                  Children:
+                  - Name: Kind
+                    Id: g=c46a27964f52c2559b5772c3bc0e1ffd
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType"
+                  - Name: DynamicLink
+                    Id: g=73b732bb57a2d5b21b832c6111490065
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../SelectFileDialogButtonsLogic@NodeId"
+                    Children:
+                    - Name: Mode
+                      Id: g=d7fd044d024bdc6ea4ec047ac9e557cd
+                      Type: BaseVariableType
+                      DataType: DynamicLinkMode
+                      ModellingRule: Optional
+                      Value: 2
+                - Name: ns=7;Method
+                  Id: g=2194c1efe68af721fa1c64cc01d31ea5
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Value: "ExecuteCallback"
+              - Name: MethodContainer2
+                Id: g=72caf15be31859d8666c4108f5daad9f
+                Type: BaseObjectType
+                Children:
+                - Name: ns=7;ObjectPointer
+                  Id: g=af7d231fd66e451a0a55c74adeb96279
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Commands/UICommands"
+                  Children:
+                  - Name: Kind
+                    Id: g=00b043534152663a4a38a3635755ffba
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType"
+                - Name: ns=7;Method
+                  Id: g=9c1d961a50cb76ba920cf0e00d8648a4
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Value: "OpenDialog"
+                - Name: InputArguments
+                  Id: g=9cbb14c1b1d224841291341f39c88a90
+                  Type: BaseObjectType
+                  Children:
+                  - Name: Dialog
+                    Id: g=6d7b30fe0bc462f2313891192c49cba9
+                    Type: BaseDataVariableType
+                    DataType: NodeId
+                    Description: {"NamespaceIndex":9,"TextId":"OpenDialogDialogDescription"}
+                    Value: "/Objects/Smarthick_326049/UI/Screens/GenericPop-up/VideoWebViewer"
+                  - Name: AliasNode
+                    Id: g=7e16c3eeda112f99021c8a40ce696b33
+                    Type: BaseDataVariableType
+                    DataType: NodeId
+                    Description: {"NamespaceIndex":9,"TextId":"OpenDialogAliasNodeDescription"}
+                    ValueRank: ScalarOrOneDimension
+                    Children:
+                    - Name: DynamicLink
+                      Id: g=e9307d1e5ffc4953acfc5eab25d84c1d
+                      Type: DynamicLink
+                      DataType: NodePath
+                      Value: "../../../../../../../../..@NodeId"
+                  - Name: ParentItem
+                    Id: g=b685e22f67ca4b596c6bff32864e5363
+                    Type: BaseDataVariableType
+                    DataType: NodeId
+                    Description: {"NamespaceIndex":9,"TextId":"OpenDialogParentItemDescription"}
+                    Children:
+                    - Name: DynamicLink
+                      Id: g=4fe8f89c43971cec39499a8283a068ad
+                      Type: DynamicLink
+                      DataType: NodePath
+                      Value: "../../../../..@NodeId"
+                - Name: OutputArguments
+                  Id: g=eed89b227f8f26987853d73c0876d344
+                  Type: BaseObjectType
+                  Children:
+                  - Name: DialogNodeId
+                    Id: g=70fa709c5a7a85041fbd469dc76e2c6d
+                    Type: BaseDataVariableType
+                    DataType: NodeId
+                    Description: {"NamespaceIndex":9,"TextId":"OpenDialogDialogNodeIdDescription"}
+              - Name: MethodContainer3
+                Id: g=664a77c03f58a0bdba56852856734d30
+                Type: BaseObjectType
+                Children:
+                - Name: ns=7;ObjectPointer
+                  Id: g=4307611ae96050b11400ebc99a4d9c8f
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Commands/VariableCommands"
+                  Children:
+                  - Name: Kind
+                    Id: g=6b788968b7ef33b30d0ffcda19e37181
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType"
+                - Name: ns=7;Method
+                  Id: g=fafb3e1806a4c0d81295f8a959f920a4
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Value: "Set"
+                - Name: InputArguments
+                  Id: g=7eef582cb2c9184d7c895eff37d201ae
+                  Type: BaseObjectType
+                  Children:
+                  - Name: VariableToModify
+                    Id: g=53688449f47970d39e378f743b158f23
+                    Type: BaseDataVariableType
+                    DataType: VariablePointer
+                    Description: {"NamespaceIndex":7,"TextId":"SetVariableToModifyDescription"}
+                    Children:
+                    - Name: DynamicLink
+                      Id: g=a08d9e44fa1dcaa8603780412d605d68
+                      Type: DynamicLink
+                      DataType: NodePath
+                      Value: "{Window}/VideoViewer_PopupOpen@NodeId"
+                  - Name: Value
+                    Id: g=c09c87d7a6deb487572e5827846368e9
+                    Type: BaseDataVariableType
+                    DataType: Boolean
+                    Description: {"NamespaceIndex":7,"TextId":"SetValueDescription"}
+                    Value: true
+                  - Name: ArrayIndex
+                    Id: g=d9b99cf3f74e3c4eae42e04aa189005b
+                    Type: BaseDataVariableType
+                    DataType: UInt32
+                    Description: {"NamespaceIndex":7,"TextId":"SetArrayIndexDescription"}
+                    ValueRank: ScalarOrOneDimension
+            - Name: EventArguments
+              Id: g=ff4d2d1963bf06f298a45eab0233445e
+              Type: MouseDownEvent
+              Children:
+              - Name: EventId
+                Id: g=07eb613cb8ca9b4e4216d43b53eeb64f
+                Type: PropertyType
+                DataType: ByteString
+              - Name: EventType
+                Id: g=842a83ce453ce93ec92e447c4dd2083e
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceNode
+                Id: g=9869584b4662cafe7e83a590a4af303f
+                Type: PropertyType
+                DataType: NodeId
+              - Name: SourceName
+                Id: g=f8292ef1fb54db1969fb4e0096d6eab1
+                Type: PropertyType
+                DataType: String
+              - Name: Time
+                Id: g=c4d2d5d42cba9fd724111268537b8b0d
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: ReceiveTime
+                Id: g=e927c3ec6d3cacd402de9f4ed2939089
+                Type: PropertyType
+                DataType: UtcTime
+              - Name: Message
+                Id: g=0e5676a544609d088847f61f61986cc9
+                Type: PropertyType
+                DataType: LocalizedText
+              - Name: Severity
+                Id: g=aae31c0ca96d75b4b4d847b011a54e01
+                Type: PropertyType
+                DataType: UInt16
+          - Name: Style
+            Id: g=13cb134dac4591997774de9eb5dbb37c
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "PrimaryAction"
+          - Name: FontWeight
+            Id: g=9a42d4e413a537e86ea30976db48c753
+            Type: BaseDataVariableType
+            DataType: FontWeightEnum
+            ModellingRule: Optional
+            Value: 700
+        - Name: HorizontalAlignment
+          Id: g=aa2f2c0ac88d61465104f80edcccc5e4
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: ContentAlignment
+          Id: g=0a8030c00118a2e47602a19f78a54983
+          Type: BaseVariableType
+          DataType: ContentHorizontalAlignment
+          ModellingRule: Optional
+          Value: 2
+        - Name: TopMargin
+          Id: g=79f7a4097c2be67f79db00486c3786e0
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 5.0
+        - Name: SelectFileDialogButtonsLogic
+          Id: g=205227fbd9fd7ea0b4ffbb5c28346a66
+          Type: NetLogic
+          Children:
+          - Class: Method
+            Name: ExecuteCallback
+            Id: g=616cb795b878df82c0044b8b9f7122af
+        - Name: HorizontalGap
+          Id: g=8f1ae9ce6e272a2dcd555539ddcb2faa
+          Type: BaseDataVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 40.0
+      - Name: Height
+        Id: g=4a0bb4ea04ddbcee2b59115feb0dd3fa
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 480.0
+      - Name: Width
+        Id: g=3c28709e8555867485ce4d802c5dc8e2
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 400.0
+      - Name: VerticalAlignment
+        Id: g=5b364f1498de5f5c7a6964854adaaad8
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: LeftMargin
+        Id: g=0f17f97e5750a2443e9a2384122db294
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: TopMargin
+        Id: g=ff0b92dd18d0b9e058b423efb70939b1
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: RightMargin
+        Id: g=dc33c8f38152931579d32e7cb2e6c869
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: BottomMargin
+        Id: g=cd49289ed640091509362f1ed13339bb
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: Locations
+        Id: g=7c7b59391cf2ad498016de1275732521
+        Type: BaseObjectType
+        Children:
+        - Name: APPLICATION_DIR
+          Id: g=a187589a5dfa1b72c06efde051b1daf5
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          DisplayName: {"NamespaceIndex":38,"TextId":"ApplicationFolder"}
+          Value: "%APPLICATIONDIR%\\"
+        - Name: PROJECT_DIR
+          Id: g=3116e7c15a344f36582ff44e81a0fd2d
+          Type: BaseDataVariableType
+          DataType: ResourceUri
+          DisplayName: {"NamespaceIndex":38,"TextId":"ProjectFolder"}
+          Value: "%PROJECTDIR%\\"
+    - Name: FileSelectorCallbackAlias
+      Id: g=fbf0a572fd74432e4f387dd0c940b7d8
+      Type: Alias
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=029f72e3e8e222d3e58c111db22f773b
+        Type: PropertyType
+        DataType: NodeId
+      - Name: DynamicLink
+        Id: g=887d0e52f501edb8af7bb39c69f0d4f8
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../FileSelectedCallback@NodeId"
+        Children:
+        - Name: Mode
+          Id: g=20f7fd6f37336ca8ecafacd363deb095
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+    - Name: TmpFile
+      Id: g=3caae209a1a94633932e4c37254a73a7
+      Type: BaseDataVariableType
+      DataType: ResourceUri
+    - Name: LeftMargin
+      Id: g=7470a91240dde533c44eb94e887c442f
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: RightMargin
+      Id: g=20d7c9e8f8ee0bb1bc3e45932a7d506d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=8182e21dfe472a0ad369b838960e3a3a
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: -10.0
+    - Name: BottomMargin
+      Id: g=c647c0eefd9ebe39ece37fd9f9263fea
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+  - Name: StartingPath
+    Id: g=334e3e82a2371b677d15236f929c33be
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Description: {"NamespaceIndex":38,"TextId":"StartingPathDescription"}
+    Value: "%PROJECTDIR%\\"
+  - Name: FullPath
+    Id: g=5e40206034c2293b512085c207c0bd8d
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Description: {"NamespaceIndex":38,"TextId":"FullPathDescription"}
+  - Name: ExtensionFilter
+    Id: g=4e20674ea44601b7fab3c8de92b8587a
+    Type: BaseDataVariableType
+    DataType: String
+    Description: {"NamespaceIndex":38,"TextId":"ExtensionDescription"}
+    Value: "*.mp4"
+  - Name: AccessNetworkDrives
+    Id: g=24ece957756803e5de9b600aa786e157
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Description: {"NamespaceIndex":38,"TextId":"AccessNetworkDrivesDescription"}
+  - Name: FileSelectedCallback
+    Id: g=b79b385d4bdce519d215b86e9009bac0
+    Type: MethodInvocation
+    Children:
+    - Name: ObjectPointer
+      Id: g=b9de759b3a2dc5979b628116d5b4605d
+      Type: NodePointer
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=21877c8a3c5e2e9c1c73fb4bb39f0c96
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType"
+    - Name: Method
+      Id: g=a52217ba167363a1a969b8bb60cfac18
+      Type: BaseDataVariableType
+      DataType: String
+    - Class: Reference
+      Target: ns=7;i=98
+      Direction: Forward
+  - Name: AccessFullFilesystem
+    Id: g=5bfa3b28b1f45099fd777e54ebbe2741
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Description: {"NamespaceIndex":38,"TextId":"AccessFullFileSystemDescription"}
+  - Name: ShowHiddenFiles
+    Id: g=342947bcb56b61ab8cd063da8cbcef9b
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Description: {"NamespaceIndex":38,"TextId":"ShowHiddenFilesDescription"}
+  - Name: Video
+    Id: g=e8037ee0a88ff05ce66a8b590f7a9b26
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Children:
+    - Name: DynamicLink
+      Id: g=9326ab047625a0d8dabe197ba73c81ae
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../FullPath"
+      Children:
+      - Name: Mode
+        Id: g=616f8571417201e3800f4538b5c0903c
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        ModellingRule: Optional
+        Value: 2
+  - Name: HorizontalAlignment
+    Id: g=a565820e25c83a66b49d090a26480d27
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=2b02b7d9353baaed3875b8742b966a74
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: Modal
+    Id: g=9b18ae18772134d442fd78c5ab184a07
+    Type: BaseDataVariableType
+    DataType: Boolean
+    ModellingRule: Optional
+    Value: true

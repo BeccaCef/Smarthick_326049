@@ -1,0 +1,21 @@
+<svg width="28" height="48" viewBox="0 0 28 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_i_3471_20055)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M24.1642 22.3595C26.5433 22.3595 28.0302 19.7841 26.8406 17.7238L18.3495 3.01684C16.2256 -0.661864 10.9159 -0.661864 8.79195 3.01684L0.440506 17.4819C-0.811098 19.6497 0.7534 22.3595 3.2566 22.3595C5.05249 22.3595 6.50835 23.8154 6.50835 25.6113V29.3657C6.50835 32.4133 8.97887 34.8838 12.0264 34.8838H15.5557C18.6032 34.8838 21.0737 32.4133 21.0737 29.3657V25.45C21.0737 23.7432 22.4574 22.3595 24.1642 22.3595ZM8.91205 40.2577C8.91205 42.2688 10.5423 43.8991 12.5534 43.8991H15.0263C17.0373 43.8991 18.6676 42.2688 18.6676 40.2577C18.6676 38.2467 17.0373 36.6164 15.0263 36.6164H12.5534C10.5423 36.6164 8.91205 38.2467 8.91205 40.2577ZM11.2188 46.3857C11.2188 47.0236 11.7359 47.5407 12.3738 47.5407H15.2079C15.8458 47.5407 16.3629 47.0236 16.3629 46.3857C16.3629 45.7478 15.8458 45.2307 15.2079 45.2307H12.3738C11.7359 45.2307 11.2188 45.7478 11.2188 46.3857Z" fill="url(#paint0_linear_3471_20055)"/>
+</g>
+<defs>
+<filter id="filter0_i_3471_20055" x="0" y="0.257812" width="27.2598" height="50.131" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2.84777"/>
+<feGaussianBlur stdDeviation="1.42389"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_3471_20055"/>
+</filter>
+<linearGradient id="paint0_linear_3471_20055" x1="13.6297" y1="32.23" x2="13.6297" y2="0.257812" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D9D9D9"/>
+<stop offset="1" stop-color="#737373"/>
+</linearGradient>
+</defs>
+</svg>

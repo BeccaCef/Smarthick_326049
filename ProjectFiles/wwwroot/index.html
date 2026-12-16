@@ -1,0 +1,54 @@
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dimostrazione di visualizzazione 3D</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+        .banner {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+		.text-blue{
+			color: #00a0e0;
+		}
+        .banner svg {
+            width: 100px;
+            height: 100px;
+        }
+        .fade-text {
+            opacity: 0;
+            font-size: 24px;
+            margin-top: 20px;
+            animation: fadeIn 2s ease-in-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="40" stroke="#e0e0e088" stroke-width="8" fill="none" />
+            <text x="49" y="69" font-size="70" fill="#00a0ff" text-anchor="middle" font-weight="regular" font-family="Verdana">e</text>
+        </svg>
+    </div>
+	
+    <h1 class="fade-text">
+		<p>Dimostrazione di visualizzazione 3D</p>
+		<p>in Factory Talk Optix</p>
+		<p class="text-blue">espertia srl</p>
+	</h1>
+</body>
+</html>

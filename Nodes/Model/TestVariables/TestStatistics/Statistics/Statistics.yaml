@@ -1,0 +1,44 @@
+Name: Statistics
+Id: g=d91d135d55bf4b5d1d574f142667a9be
+Type: FolderType
+Children:
+- Name: PowerOn
+  Id: g=2bba7d04e1e950126fd7ae21b3aecf18
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 100
+- Name: Ready
+  Id: g=f06ddca3a6d21174fd734e3b78da6e48
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 55
+- Name: Working
+  Id: g=5f3d03edeade8e590fb49e1ecc3dd3fb
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 120
+- Name: Bypass
+  Id: g=b007e4a081e7a78858e0372354d7fd8d
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 30
+- Name: Maintenance
+  Id: g=f6ba270124e5bcdb6381dbe7404a6fbe
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 20
+- Name: Busy
+  Id: g=a9e02a060ffd0aa5f7c0b0b5c7d44372
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 34
+- Name: Alt
+  Id: g=f4b699c4d431e360d159f4e81a133584
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 33
+- Name: EnergySaving
+  Id: g=70422de44f27bc93a29396812c29fb19
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 12

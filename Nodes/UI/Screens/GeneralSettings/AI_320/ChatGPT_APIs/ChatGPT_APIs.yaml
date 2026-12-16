@@ -1,0 +1,63 @@
+Name: ChatGPT APIs
+Id: g=b932a23876376cffd7af04e6bced307f
+Type: FolderType
+Children:
+- Name: ChatGPT Token
+  Id: g=699931395be7d8372152e224d5aee5a8
+  Type: BaseDataVariableType
+  DataType: Password
+- Name: ChatCompletitionPOST
+  Id: g=739fee9e6fd38cad2f45d67bf61ffbc3
+  Type: NetLogic
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Children:
+  - Name: APIUrl
+    Id: g=8cbd4433c10ef663d9da88552ef54179
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Value: "https://api.openai.com/v1/responses"
+  - Name: ContentType
+    Id: g=05e06e46a407d4c8ca9c2864f983c16e
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "application/json"
+  - Class: Method
+    Name: PerformRequest
+    Id: g=6ab2ba34fb80f5752a135c2aaecd0993
+    Children:
+    - Name: ns=0;OutputArguments
+      Id: g=3fcdba6045528de32b72b2137c4c3b49
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"response","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"code","DataType":{"Id":6},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: ns=0;InputArguments
+      Id: g=c5c78ab249aefcfc3feb482b3ee2c705
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"requestBody","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"bearerToken","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: CheckConnectivity
+    Id: g=7d75f716d809719b8c4a7dcb80cf8e68
+  - Name: EnableInfoLogging
+    Id: g=bc03cbbd5e9c08461ecf4423159ad0b4
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: IsBusy
+    Id: g=0422cbd362f36927ef4af9c86bd546e9
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: ResponseCode
+    Id: g=44359f3f865b9c1b0e3937858a4cb23f
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: LastError
+    Id: g=cc74cf02563b38353c8c763a4903533f
+    Type: BaseDataVariableType
+    DataType: String

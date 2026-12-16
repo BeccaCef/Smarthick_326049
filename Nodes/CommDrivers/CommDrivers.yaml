@@ -1,0 +1,19 @@
+Name: CommDrivers
+Id: g=953643af15f2bf59ef1158ec3713c2d2
+Type: CommDriversCategoryFolder
+Children:
+- File: ModbusTCP/ModbusTCP.yaml
+- Name: HMI_Configuration
+  Id: g=8365425965b1b93cc39bac04094776c2
+  Type: BaseObjectType
+  Children:
+  - Name: StationID
+    Id: g=b9589052dfbe772dd036b6dab7298aee
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "P029"
+  - Name: PLC_IP
+    Id: g=3ceb688a058db9a61e07a1e16899776b
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "192.168.2.29"

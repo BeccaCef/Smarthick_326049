@@ -1,0 +1,614 @@
+Name: Recipes
+Id: g=50f2a1708bc7de4879a8a1581354758b
+Type: RecipesCategoryFolder
+Children:
+- Name: RecipeSchema
+  Id: g=eb1025ea2a2f79aa628a38b5db35e31a
+  Type: RecipeSchema
+  Children:
+  - Name: Root
+    Id: g=0693b2e91d3ce9ec204ce6bae7c00fc0
+    Type: BaseObjectType
+    Children:
+    - Name: A401_PosTargetBw_Setup
+      Id: g=f143f7d45af1c43fe968a064b261caa9
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: A401_PosTargetFw_Setup
+      Id: g=bdf7e5b248a8fe4dd8efe5db4f5e905e
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: AxisX_Speed_Setup
+      Id: g=906f1f2ccd8f8989187726d90dc5caed
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_allarg_x_attivo
+      Id: g=5d7bd775f9272e048a3e74813cbfcaf5
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_allarg_x_passivo
+      Id: g=d520d0dd29ccec1eccaca951ff2bba3a
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_allarg_y_attivo
+      Id: g=df7105dc293366889352be1d4f3d2656
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_allarg_y_passivo
+      Id: g=2c80cf7f3e9b8b367861d1c3569675b7
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_1
+      Id: g=9e24c73edcbe48971dd07127c4c12ed9
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_2
+      Id: g=a01a9f78cea1240819ec35d5596e9bae
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_3
+      Id: g=9a573eb12341de8d82cfee72a97575f2
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_4
+      Id: g=e570692354fa3a21a45b088199a37c2f
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_5
+      Id: g=3878a394508d07d4e38ec347f3b952dd
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_6
+      Id: g=eda4657238c5447d710468ce1a4f6059
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_7
+      Id: g=5bb3cc7d03a7b118415ce4ce484d9ce5
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_8
+      Id: g=69bbb26aa5fdee0c7aeab1ae406681a9
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_9
+      Id: g=ff8eeb4bf85a5426b600005288858b91
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_10
+      Id: g=b02cc3db56f06250fd5234633ed9ecd2
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_11
+      Id: g=df0633e6406c9de836421ec3a3d9f536
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_12
+      Id: g=0eac02dd20993a9e72c492b21fd16931
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_13
+      Id: g=7fdfcf9f2ffa083eee5725b06ebd95c8
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_14
+      Id: g=8eaa2caf086a11c33613e8f8685a7416
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_15
+      Id: g=6b851ceab9b69968578b1dab708ddb71
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_16
+      Id: g=769312d17f5d21325e7ef96f416f64cf
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistole_WashMode
+      Id: g=fcf5331b4a9fd9d7c78e4f17941b51eb
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_anticipo_ev_back
+      Id: g=d755fe76171595b036f802799cee754d
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_anticipo_ev_forward
+      Id: g=87d54b52648500935551f0a284f237b8
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_1
+      Id: g=f538711fe4abcd491696bea3a55b1f62
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_2
+      Id: g=8737f9db2c169dd1b9aa00da5bac7194
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_3
+      Id: g=11952ac6dbb40b6d8ab3ff01435a765d
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_4
+      Id: g=e23b975fc0a7514962d374097109525d
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_5
+      Id: g=ac8e8ebe89406e0ea9d0326cf393a5fe
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_6
+      Id: g=e8bec41d546f553c6847071ecd883e41
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_7
+      Id: g=6b7684d2ccfefe89bc764c84d9b374cd
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_8
+      Id: g=7521b62e42aaa0484023af15c130f5ba
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_9
+      Id: g=dcda3a8dbd7f0a0590b65423771216b0
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_10
+      Id: g=1140e1fa09990c96f9b77cc48ad721be
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_11
+      Id: g=6db20524f536386998e727035cf98c68
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_12
+      Id: g=7f74964a1847b46958e0cae4ee86ea52
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_13
+      Id: g=02d721734f730f2d64e749c6004af855
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_14
+      Id: g=b5b94aa2ce9767269592729ad9f11652
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_15
+      Id: g=07494ff85919f3e099b6a75053afcec7
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_16
+      Id: g=b013cf74edd2e02a0b66ba6881bc169e
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_1
+      Id: g=0550561e9df62da731140a7c16e42369
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_2
+      Id: g=8075d0dbee460f3db8c297d9e37f98dd
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_3
+      Id: g=47988894fad1d68afc005f484e9ca5cf
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_4
+      Id: g=f0adf250c3ad95f5dcc31b0f23dfbb8b
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_5
+      Id: g=df5bf6a4cf3324fbfb39089f101785a3
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_6
+      Id: g=fcfa5cf6bc4e7b7b1b3a357d4113bfde
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_7
+      Id: g=272977b60800bfa7d72640066f66ae67
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_8
+      Id: g=1b963c8f7f8b746a5dbf1675d2518f64
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_9
+      Id: g=7b42bcf853ea56de3219fa0f126a2715
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_10
+      Id: g=bf828539cc2390bfaafc9789dff6d7d3
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_11
+      Id: g=50581371a6bceb7478c1495fab751ed6
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_12
+      Id: g=6d08d11220fb0a7617ed8cd766287ea8
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_13
+      Id: g=0e3c7d7a19d0f83643423cc6d1ceaa04
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_14
+      Id: g=29cdc20bf2e01efa4ca2f5240c8a50bf
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_15
+      Id: g=dc4ce332a144b44b9c07c57dbe68ea2a
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_16
+      Id: g=b4cbdcef1ca9f5c1f94a100d0ce3f3d0
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Posizione_impostata_assez_in
+      Id: g=2e386ad69ce989adceb39e85fd533804
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Posizione_impostata_assez_out
+      Id: g=c524e9ab9480c9f1b5e222bd9879b3b8
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Quota_pist_in_lavaggio_lato_oper
+      Id: g=12eb096be0701ed00babb2d8f826358a
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Quota_pist_in_lavaggio_lato_torr
+      Id: g=9f80056fb4b121c4a8b3e88fdc73d792
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Recipe_Tag
+      Id: g=2e67cd5f2cbfdef1c75c8f0d5ef5cd99
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: IsFactory
+      Id: g=f18269966f1d3ccee2b38ef601e3dc66
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: Favorite
+      Id: g=d6d9a2674e09a69eebd9ba55f3157385
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: LastModifyDate
+      Id: g=ed2317041d55587f6a172d4cf2264b91
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: CreationDate
+      Id: g=50435c87de9f80e43a6e937505317d87
+      Type: BaseDataVariableType
+      DataType: String
+  - Class: Reference
+    Target: ns=27;i=27
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=33
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=31
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=35
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=37
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=76
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=62
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=58
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=60
+    Direction: Forward
+  - Name: Store
+    Id: g=23bd8706c01ebd9782b6040e75f4ed51
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/DataStores/Recipes"
+    Children:
+    - Name: Kind
+      Id: g=6a3112a296d6fbc770dd663fd2c2d3cb
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/Store"
+  - Name: TargetNode
+    Id: g=7fa735396acbdf927712985a7ce9580b
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/CommDrivers/ModbusTCP/PLC/Tags"
+    Children:
+    - Name: Kind
+      Id: g=4425cb96e5d37661d93e136da617cd45
+      Type: PropertyType
+      DataType: NodeId
+  - Name: TableName
+    Id: g=def893b68bd62a7e449f0a49231eba3d
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "RecipeSchema"
+  - Name: EditModel
+    Id: g=9f13021b87ae6e480b6328e6817e02b1
+    Type: BaseObjectType
+    Children:
+    - Name: A401_PosTargetBw_Setup
+      Id: g=a4481c786be8baea7778db66e2ec0ebf
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: A401_PosTargetFw_Setup
+      Id: g=793593e4907cea52756e9c932a8e58d0
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: AxisX_Speed_Setup
+      Id: g=0c87dcc5f9b4fb26c221286904c326ce
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_allarg_x_attivo
+      Id: g=00fc7e29064a34ce9186b59fccf31abd
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_allarg_x_passivo
+      Id: g=6b475e737f6432a3776c80f31b9361d6
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_allarg_y_attivo
+      Id: g=a3902f902d4ee612bd310b16840adb0b
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_allarg_y_passivo
+      Id: g=78cc1caccf9870bb4d79ff0a562abac6
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_1
+      Id: g=b57289ece42fbb9344deb0eef2d4f0f1
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_2
+      Id: g=f38085772a5d10f660ff429a9a4842d1
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_3
+      Id: g=321cbfe908827013b1de127004d481b9
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_4
+      Id: g=f512b4cc6275fe4a4e03ab8519073fa2
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_5
+      Id: g=c5c02eff412f85f2ece2acb47bf66041
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_6
+      Id: g=3821dceca9880e1333a28d39ca202120
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_7
+      Id: g=6d243d89f000c09d8e008bf8b2986d89
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_8
+      Id: g=ecabd9ba47d560eb1e2c5bca7dc7ff0a
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_9
+      Id: g=ec5ebaf6ec74358baa48ccb0bf02edbe
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_10
+      Id: g=83370b426d3db0212471dc52e02a936a
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_11
+      Id: g=eb1cc923a5a8068e28f8fc45be15c192
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_12
+      Id: g=361b6dc12506ec433f59dd2d178cf7b4
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_13
+      Id: g=cc6f9b3fe89ed3ad00d7a5a399aa1fa6
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_14
+      Id: g=28b73bcc8e5931b5c8e06c3e3e39bbd1
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_15
+      Id: g=beaf7ad0179d87168e9d0536bc705615
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistola_16
+      Id: g=5d4633e4c6daffa7c8a94ec43efe130f
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_selezione_pistole_WashMode
+      Id: g=b6d4a3f65e803f830f21deed280e71dd
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_anticipo_ev_back
+      Id: g=8074f04fae5b6f4382da943959c6f511
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_anticipo_ev_forward
+      Id: g=440d1a8c656fc6d59ef0a4f3d5a510e1
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_1
+      Id: g=77593a37bd1f511ee31dbe2d578f35f3
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_2
+      Id: g=884a6f734bf3517db154b089dc50208e
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_3
+      Id: g=3300856f54115368918008e7b021669a
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_4
+      Id: g=099c356e520c3000906c755221ff82f7
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_5
+      Id: g=0cb425bd4abcb3db8014c05d5d1f4c4f
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_6
+      Id: g=3d4af78e43fbe8cea6b82e5f5cd345fa
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_7
+      Id: g=ec151b199ce10975773aae41dd045ffd
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_8
+      Id: g=ab7668fe3ef2b38144161f6aa671db3f
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_9
+      Id: g=6703a272de561edc39d2f9f061a50fcb
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_10
+      Id: g=f3614187939981788b9b592ce2eaf479
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_11
+      Id: g=9bd601ad80f4e42eb7a9bd8dbc528792
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_12
+      Id: g=a2008a479b768cfce887a1e400666287
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_13
+      Id: g=bb0adc97e1343634633bc7f20518e92a
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_14
+      Id: g=7d33e3a0f28185579895dd3982999b2f
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_15
+      Id: g=c764781455dd18a6526bd30549d1259e
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_x_pistola_16
+      Id: g=26e92a62880bc34576e8b85be8b9d04d
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_1
+      Id: g=f633895337522eed782e1572683946fa
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_2
+      Id: g=57e6d955ce3a4a5fda385f30ddf1b7e4
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_3
+      Id: g=040ec5f64775fb6db6fa8a407cfdf741
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_4
+      Id: g=3795ff2cd44148c20f72fe00e756a869
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_5
+      Id: g=8a494214ceec212de5695d8f5101b4c4
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_6
+      Id: g=a3e794d212384de18ced538ba753ee10
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_7
+      Id: g=f2c5494f2cc8ee2f33b98ded0567c745
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_8
+      Id: g=1b71b171619caae7992938d075747c7d
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_9
+      Id: g=294018a0b8d9efd960da1ce4173a9ede
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_10
+      Id: g=c70be0d28cf0f1f6be357a453cc4026c
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_11
+      Id: g=b3f809d03fc2db536002fd0079cfb084
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_12
+      Id: g=2a419fe110ca900eb88f3d0ab1fe32d7
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_13
+      Id: g=61de73d7da48b86136e4569192641255
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_14
+      Id: g=9c53d00a9f0c5537f1e19bd19bf4cd34
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_15
+      Id: g=dab0e2fa2fc32562dd628dac769672d9
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Fam_y_pistola_16
+      Id: g=be979caeeb91b899e4e45bcfe9b18dc8
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Posizione_impostata_assez_in
+      Id: g=32777e10b24d08aeecb6f5813cb34943
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Posizione_impostata_assez_out
+      Id: g=a082a69b6ea5ac02497962aaefbcc693
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Quota_pist_in_lavaggio_lato_oper
+      Id: g=b03323fe491187f337f5056543139d05
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Quota_pist_in_lavaggio_lato_torr
+      Id: g=3f0800f8defd768346b5acf6c1fcbe61
+      Type: BaseDataVariableType
+      DataType: Int16
+    - Name: Recipe_Tag
+      Id: g=cfe7d9d42dd6657b61a7f497b13cb588
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: IsFactory
+      Id: g=d1094bd4660264cb86c7d36e5f08f987
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: Favorite
+      Id: g=6ca6fe3dc8e76244897554ee9475393c
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: LastModifyDate
+      Id: g=8b886618319dd648533b7218837e97cf
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: CreationDate
+      Id: g=196e2754fb8fa36351dfb1ad5f69366f
+      Type: BaseDataVariableType
+      DataType: String

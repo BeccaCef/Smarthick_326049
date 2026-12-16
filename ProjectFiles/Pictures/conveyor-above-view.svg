@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="204"
+   height="268"
+   viewBox="0 0 204 268"
+   fill="none"
+   version="1.1"
+   id="svg13"
+   sodipodi:docname="Macchina dall'alto6.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview13"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="-118.44039"
+     inkscape:cy="182.7871"
+     inkscape:window-width="2560"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg13" />
+  <rect
+     x="1"
+     y="1"
+     width="202"
+     height="202"
+     rx="4"
+     stroke="#767373"
+     stroke-width="2"
+     id="rect1" />
+  <mask
+     id="path-3-inside-1_611_14823"
+     fill="white">
+    <rect
+       x="2"
+       y="2"
+       width="200"
+       height="200"
+       rx="5"
+       id="rect2" />
+  </mask>
+  <rect
+     x="2.5"
+     y="2"
+     width="200"
+     height="200"
+     rx="5"
+     fill="url(#pattern0_611_14823)"
+     fill-opacity="0.2"
+     id="rect3"
+     style="display:none;opacity:0.865385;fill:url(#pattern22);fill-opacity:1" />
+  <rect
+     x="2"
+     y="2"
+     width="200"
+     height="200"
+     rx="5"
+     stroke="white"
+     stroke-width="20"
+     mask="url(#path-3-inside-1_611_14823)"
+     id="rect4" />
+  <path
+     d="M92 91L113 112"
+     stroke="#767373"
+     stroke-width="2"
+     stroke-linecap="round"
+     id="path4" />
+  <path
+     d="M92 112L113 91"
+     stroke="#767373"
+     stroke-width="2"
+     stroke-linecap="round"
+     id="path5" />
+  <rect
+     x="1"
+     y="206"
+     width="202"
+     height="60.411"
+     rx="6"
+     fill="white"
+     id="rect5" />
+  <rect
+     x="1"
+     y="206"
+     width="202"
+     height="60.410999"
+     rx="6"
+     stroke="#767373"
+     stroke-width="2"
+     id="rect6"
+     inkscape:label="rect6"
+     style="display:inline;stroke:#737376;stroke-opacity:1"
+     inkscape:highlight-color="#43abc7" />
+  <rect
+     x="7"
+     y="212"
+     width="190"
+     height="4.34443"
+     rx="2"
+     fill="#BFBEBE"
+     id="rect7" />
+  <rect
+     x="7"
+     y="219.344"
+     width="190"
+     height="4.34443"
+     rx="2"
+     fill="#BFBEBE"
+     id="rect8" />
+  <rect
+     x="7"
+     y="226.689"
+     width="190"
+     height="4.34443"
+     rx="2"
+     fill="#BFBEBE"
+     id="rect9" />
+  <rect
+     x="7"
+     y="234.033"
+     width="190"
+     height="4.34443"
+     rx="2"
+     fill="#BFBEBE"
+     id="rect10" />
+  <rect
+     x="7"
+     y="241.378"
+     width="190"
+     height="4.34443"
+     rx="2"
+     fill="#BFBEBE"
+     id="rect11" />
+  <rect
+     x="7"
+     y="248.722"
+     width="190"
+     height="4.34443"
+     rx="2"
+     fill="#BFBEBE"
+     id="rect12" />
+  <rect
+     x="7"
+     y="256.067"
+     width="190"
+     height="4.34443"
+     rx="1.73777"
+     fill="#BFBEBE"
+     id="rect13" />
+  <defs
+     id="defs13">
+    <pattern
+       inkscape:collect="always"
+       xlink:href="#pattern0_611_14823"
+       id="pattern26"
+       patternTransform="scale(2.5)"
+       x="0"
+       y="0"
+       preserveAspectRatio="xMidYMid" />
+    <pattern
+       inkscape:collect="always"
+       xlink:href="#pattern0_611_14823"
+       id="pattern22"
+       patternTransform="scale(3)"
+       x="0"
+       y="0"
+       preserveAspectRatio="xMidYMid" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath25">
+      <rect
+         style="fill:#ff0000;stroke:none;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter;paint-order:stroke markers fill;stop-color:#000000"
+         id="rect25-8"
+         width="78"
+         height="45.033199"
+         x="763.61322"
+         y="452.82422" />
+    </clipPath>
+    <pattern
+       id="pattern0_611_14823"
+       patternContentUnits="objectBoundingBox"
+       width="0.47"
+       height="0.47"
+       inkscape:label="pattern0_611_14823">
+      <use
+         xlink:href="#image0_611_14823"
+         transform="scale(0.00235)"
+         id="use13" />
+    </pattern>
+    <image
+       id="image0_611_14823"
+       width="200"
+       height="200"
+       xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAHfSURBVHgB7dehDQMBDARBK/33nJAPPPbLZiSD7cB3d/d97k9r/fgcAAABP6fWo20QAICEn1Pr0TYIAEDCz6n1aBsEACDh59R6tA0CAJDwc2o92gYBAEj4ObUebYMAACT8nFqPtkEAABJ+Tq1H2yAAAAk/p9ajbRAAgISfU+vRNggAQMLPqfVoGwQAIOHn1Hq0DQIAkPBzaj3aBgEASPg5tR5tgwAAJPycWo+2QQAAEn5OrUfbIAAACT+n1qNtEACAhJ9T69E2CABAws+p9WgbBAAg4efUerQNAgCQ8HNqPdoGAQBI+Dm1Hm2DAAAk/Jxaj7ZBAAASfk6tR9sgAAAJP6fWo20QAICEn1Pr0TYIAEDCz6n1aBsEACDh59R6tA0CAJDwc2o92gYBAEj4ObUebYMAACT8nFqPtkEAABJ+Tq1H2yAAAAk/p9ajbRAAgISfU+vRNggAQMLPqfVoGwQAIOHn1Hq0DQIAkPBzaj3aBgEASPg5tR5tgwAAJPycWo+2QQAAEn5OrUfbIAAACT+n1qNtEACAhJ9T69E2CABAws+p9WgbBAAg4efUerQNAgCQ8HNqPdoGAQBI+Dm1Hm2DAAAk/Jxaj7ZBAAASfk6tR9sgAAAJP6fWo20QAIDX/QDJH3X6VYbFQAAAAABJRU5ErkJggg==" />
+  </defs>
+  <rect
+     style="fill:none;stroke:#737376;stroke-width:2.09377;stroke-dasharray:none;stroke-opacity:1;fill-opacity:1"
+     id="rect14"
+     width="201.90622"
+     height="201.90623"
+     x="1.046885"
+     y="1.046885"
+     rx="6.2870865" />
+  <rect
+     style="fill:url(#pattern26);fill-opacity:1;stroke:none;stroke-width:2.09377;stroke-dasharray:none;stroke-opacity:1;opacity:0.7972028"
+     id="rect14-1"
+     width="181.15622"
+     height="180.65623"
+     x="11.796885"
+     y="11.796885"
+     rx="6.2870865" />
+</svg>

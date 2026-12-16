@@ -1,0 +1,102 @@
+Name: TestVariables
+Id: g=165f86027e6c0a2d91643e0dc4c4f0e6
+Type: FolderType
+Children:
+- Name: Variable1
+  Id: g=5088a96b4f910c27d19c8fe2c1a4fbee
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 12345
+  Children:
+  - Name: ns=0;EngineeringUnits
+    Id: g=75980f29709646f384cacde1e3b678d1
+    Type: EUInformationType
+    DataType: EUInformation
+    DisplayName: {"NamespaceIndex":0,"TextId":"EngineeringUnitsDisplayName"}
+    Children:
+    - Name: UnitId
+      Id: g=d038e439cc2b35fa8a34ae4818ddf23b
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 13387
+    - Name: DisplayName
+      Id: g=d6aded0c643ecc268fdd4328b5ee9d59
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Description
+      Id: g=148576ee759c9afcdb3d7d93edb1997a
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+- File: TestStatistics/TestStatistics.yaml
+- File: TestSpraying/TestSpraying.yaml
+- File: TestSprayingGunsTime/TestSprayingGunsTime.yaml
+- Name: TestFeederTravelledDistance
+  Id: g=2d21f431f6a7ba8cac7398df4261a43b
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 3589
+  Children:
+  - Name: ns=0;EngineeringUnits
+    Id: g=c3d1394a5c2a3bf69a6b8c90c2df1cb9
+    Type: EUInformationType
+    DataType: EUInformation
+    DisplayName: {"NamespaceIndex":0,"TextId":"EngineeringUnitsDisplayName"}
+    Children:
+    - Name: UnitId
+      Id: g=7c68beccc8cb084fa6a1e403c53cacc4
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 5067858
+    - Name: DisplayName
+      Id: g=a44bc4067258ab9763b1fa389e22a2c4
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Description
+      Id: g=0cddad94a945c02f9e4cb9c7d2683f03
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+- Name: TestAverageWorkPieceSurface
+  Id: g=444032bdf62a9ba0cc46a8653f663dd9
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 654
+  Children:
+  - Name: ns=0;EngineeringUnits
+    Id: g=0c3ad2170ddbac61fa2dcd095037457f
+    Type: EUInformationType
+    DataType: EUInformation
+    DisplayName: {"NamespaceIndex":0,"TextId":"EngineeringUnitsDisplayName"}
+    Children:
+    - Name: UnitId
+      Id: g=8868a6be5f6228029e276e54a704bc83
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 5067851
+    - Name: DisplayName
+      Id: g=172de42a6f8f8fa45de8c0a1d2014f5a
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Description
+      Id: g=89983192421a567624cd76a0c59d62bd
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+- File: eCharts/eCharts.yaml
+- Name: Test_MountGunsNum
+  Id: g=ffc4c4f156ad55d684dbc1def6439bf6
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 2
+- Name: Test_GunsNum
+  Id: g=9ffe1d1cbd72b337dbf57ef5e030a15a
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 2
+- Name: Test_ImgHome
+  Id: g=dbbe17322e70c4ecf1819046998e9f34
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 1
+- Name: DigitalAlarm_Test
+  Id: g=dfdd2d8191f6ed7769af65fceb59fb2d
+  Type: BaseDataVariableType
+  DataType: Boolean

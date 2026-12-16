@@ -1,0 +1,600 @@
+Name: Model
+Id: g=c7fc0a3d3f3e596fc83c2b0f352f1686
+Type: ModelCategoryFolder
+Children:
+- Name: FavoriteTab
+  Id: g=63f0121a757304d445608a7bc2a3806a
+  Supertype: BaseObjectType
+  Children:
+  - Name: IdPage
+    Id: g=6a8136d25142a7d33d06c6083afee190
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Favorite
+    Id: g=362514424a5842806ae9875a7f975453
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: PageDescription
+    Id: g=84129f4da7b66aa4f12465df2568e83d
+    Type: BaseDataVariableType
+    DataType: String
+- Name: DateTime
+  Id: g=4245b07d7399c236b503121173e1ef9c
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Class: DataType
+  Name: ZoomModeEnum
+  Id: g=1193692f90476e7e41cb166dccde8761
+  Supertype: Enumeration
+  Children:
+  - Name: ns=0;EnumValues
+    Id: g=05c562b102bd810651085cfff924fb02
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":0,"DisplayName":{"NamespaceIndex":38,"TextId":"FitWidth"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"NamespaceIndex":38,"TextId":"FitHeight"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":2,"DisplayName":{"NamespaceIndex":38,"TextId":"FitPage"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":3,"DisplayName":{"NamespaceIndex":38,"TextId":"ActualSize"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":4,"DisplayName":{"NamespaceIndex":38,"TextId":"CustomLevel"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+- Name: Cefla_DigitalAlarm
+  Id: g=577724c0cad88752e34f82e6521b27a6
+  Supertype: OffNormalAlarmController
+  Children:
+  - Class: Reference
+    Target: ns=29;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=132
+    Direction: Forward
+  - Name: NormalStateValue
+    Id: g=e590c7c086d9340dc3aea0f64373cb4a
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=bb1ce67b38cb73797364e3476c18390b
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: LastEvent
+    Id: g=8c693a02f841232aee1d55dedca45c52
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Type: GeneratesEvent
+    Target: g=602fe0950b74f25f8dae0c983f465b5b
+  - Name: PDF
+    Id: g=a72140d7b0310af5e4d743b17149f6e4
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "ManualeAllarmiMito"
+    Children:
+    - Name: PDFPage
+      Id: g=b43c72a81099f39227b43d6dd6c1227f
+      Type: BaseDataVariableType
+      DataType: Int32
+  - Name: Video
+    Id: g=d14b08c91da5484a0bc3a1cdda10fefb
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+  - Name: Web
+    Id: g=abd8c2d68e8982b3f250a953fd7cc1ed
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+  - Name: AutoConfirm
+    Id: g=3843b4334104866b67d9074072f001db
+    Type: BaseDataVariableType
+    DataType: Boolean
+    ModellingRule: Optional
+    Value: true
+  - Name: Code
+    Id: g=4278cbe1a323041ff8be4be085be30f3
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+  - Class: Reference
+    Target: ns=29;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=154
+    Direction: Forward
+  - Name: InputValueTransitioned
+    Id: g=0203ec5081031decbaa6d370c0728801
+    Type: VariableTransitionEventDispatcher
+    Children:
+    - Name: Value
+      Id: g=f03dfad2af50eb71193d0bd542736bc5
+      Type: BaseVariableType
+      DataType: Double
+      Value: 1.0
+    - Name: Transition
+      Id: g=a8cd8369e6dffbfa08cadc9b8617647a
+      Type: BaseVariableType
+      DataType: VariableTransition
+    - Name: VariableNodePath
+      Id: g=86e2d3f816673b49783c540cc0bc8b52
+      Type: BaseVariableType
+      DataType: NodePath
+      Value: "../InputValue"
+    - Name: VariableTransitionEventHandler1
+      Id: g=3cfe1b808e60b91e1d00a58cc66550c9
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=75adc0ed023128a28ffe23fbf2653416
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/VariableConditionEvent/VariableTransitionEvent"
+      - Name: MethodsToCall
+        Id: g=f3dac93413dd88cea844bee2bd9b734d
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=b45a07d35ed496f4299b8eed8987adea
+          Type: BaseObjectType
+          Children:
+          - Name: ns=7;ObjectPointer
+            Id: g=281ee6c80b693954bf84f3e88504d3fa
+            Type: NodePointer
+            DataType: NodeId
+            Value: "/Objects/Commands/VariableCommands"
+            Children:
+            - Name: Kind
+              Id: g=bc07a31280ec511e10b13cccef203b12
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+          - Name: ns=7;Method
+            Id: g=1841e9df894399467994999d4c87c1d9
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "Set"
+          - Name: InputArguments
+            Id: g=89113fe808d88399a2fae41671640861
+            Type: BaseObjectType
+            Children:
+            - Name: VariableToModify
+              Id: g=75f7e272dee37ea7e2f056176f6264cf
+              Type: BaseDataVariableType
+              DataType: VariablePointer
+              Description: {"NamespaceIndex":7,"TextId":"SetVariableToModifyDescription"}
+              Value: "/Objects/Smarthick_326049/CommDrivers/ModbusTCP/PLC/Tags/Custom/HMI_BitNewAlarm"
+            - Name: Value
+              Id: g=2b1af34e564262463ef60f52af5c692e
+              Type: BaseDataVariableType
+              DataType: Boolean
+              Description: {"NamespaceIndex":7,"TextId":"SetValueDescription"}
+              Value: true
+            - Name: ArrayIndex
+              Id: g=256e0168657d8cbb92c5a39602facd89
+              Type: BaseDataVariableType
+              DataType: UInt32
+              Description: {"NamespaceIndex":7,"TextId":"SetArrayIndexDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=947958bf7debd8b6bb9dd3f5042d6dbc
+        Type: VariableTransitionEvent
+        Children:
+        - Name: VariableNodeId
+          Id: g=d2b156fe0407f6ffa65e28b1f921e018
+          Type: BaseVariableType
+          DataType: NodeId
+        - Name: NewValue
+          Id: g=be40db921ce1b57dbd1d4b4542447b57
+          Type: BaseVariableType
+          DataType: BaseDataType
+        - Name: OldValue
+          Id: g=43dd458be6319ab3a2af596a9c98442c
+          Type: BaseVariableType
+          DataType: BaseDataType
+        - Name: EventId
+          Id: g=ed807d66ecc36546634ff7ba70cff684
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=04c71534b9ab58e0fba5a04c22067bf5
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=dbfd75b2dc235a2ba7f826a521a57a01
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=5fdad3833b2e70aac86717d5b9500b9e
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=c3864545816b4bb398eec5a0a6bf125b
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=1044dbeb03b5a3342f37a870a4a6608b
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=42006746edc87f2e1126fcf59e20df52
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=ff25e6833bb9e70cc73e1429dac3e734
+          Type: PropertyType
+          DataType: UInt16
+  - Name: StationID
+    Id: g=56da027797d623d3ded1a9a28eea8926
+    Type: BaseDataVariableType
+    DataType: String
+    Children:
+    - Name: DynamicLink
+      Id: g=3f94f6cb70c39f04f8db9785f141504d
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "/Objects/Smarthick_326049/CommDrivers/HMI_Configuration/StationID"
+      Children:
+      - Name: Mode
+        Id: g=7b3127e6139f5bde9f564884a6a0ed77
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        ModellingRule: Optional
+        Value: 2
+- Name: TrendTimes
+  Id: g=d78172027687c5c9b9ee013d84d67137
+  Type: BaseObjectType
+  Children:
+  - Name: 5 min
+    Id: g=d8485226d4da13f88334479d9ec6e81c
+    Type: BaseDataVariableType
+    DataType: Duration
+    Value: "0:00:05:00.0000000"
+  - Name: 10 min
+    Id: g=fd26c9ab9c68ec081444add31065e585
+    Type: BaseDataVariableType
+    DataType: Duration
+    Value: "0:00:10:00.0000000"
+  - Name: 30 min
+    Id: g=60118a77a085a16d083001bd9372610e
+    Type: BaseDataVariableType
+    DataType: Duration
+    Value: "0:00:30:00.0000000"
+  - Name: 1 hour
+    Id: g=5ed720d47aea9ee3284044fb96d3fea3
+    Type: BaseDataVariableType
+    DataType: Duration
+    Value: "0:01:00:00.0000000"
+- Name: RecipeCount
+  Id: g=9c3db4426b5186c94813134846ec6033
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: AlarmHistory_CustomFrom
+  Id: g=dcad055d67d4a7a9f5a05f2e4f33d9e9
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: AlarmHistory_CustomTo
+  Id: g=3a88d1c0e6eb34d72d706c51aedbdbf6
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: DateTimeForFile
+  Id: g=57b4c1dd1f226d67a4078c962b883fac
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "0"
+- Name: AlarmHistory_ReportQuery
+  Id: g=cf22c7ad7f7695c01ec9330384bb2768
+  Type: BaseDataVariableType
+  DataType: String
+- Name: AlarmHistory_ReportFrom
+  Id: g=4a7be432358a2fce9cf1236cc406c391
+  Type: BaseDataVariableType
+  DataType: String
+- Name: AlarmHistory_ReportTo
+  Id: g=f5fa1e59d05947c9c525d88be9db2fca
+  Type: BaseDataVariableType
+  DataType: String
+- Name: RecipeName
+  Id: g=04499ef16a4d7c4460391dfbd713d2c1
+  Type: BaseDataVariableType
+  DataType: String
+- Name: RecipeID
+  Id: g=6e1d05e9e8da947fe8f58445034f50ec
+  Type: BaseDataVariableType
+  DataType: Int16
+- File: TestVariables/TestVariables.yaml
+- Name: LocalArrayEnableSensorBar
+  Id: g=2c3e4df690e5429ba6e7615055d3240a
+  Type: BaseDataVariableType
+  DataType: Boolean
+  ValueRank: OneDimension
+  ArrayDimensions: [192]
+- Name: Drive
+  Id: g=bc36918c3f62940dc1283b472044c859
+  Type: BaseObjectType
+  Children:
+  - Name: '3 - A201 Conveyor'
+    Id: g=97abf00b0164b1eacbf2e8ab8b45d1b7
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 3
+  - Name: '4 - A331 Tilting table'
+    Id: g=5cb87284bdc4ef76db0e7f09ed300002
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 4
+  - Name: '5 - A221 Cleaning trolley or winder'
+    Id: g=205add9d51f8880ccb202a6a0aa437d2
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 5
+  - Name: '6 - A301 Exhaust fan'
+    Id: g=c912552509d48aa8bcfaaab68fa593df
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 6
+  - Name: '7 - A321 Intake fan'
+    Id: g=e9adec0f8f6d22445a04f18913533fad
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 7
+  - Name: '8 - A341 Transport extra'
+    Id: g=0796bae97045f5615a3f8523307ab1b1
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 8
+  - Name: '9 - A211 Inverter flex'
+    Id: g=06d51bd0bf27066d8001eef14a5a855f
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 9
+  - Name: '10 - Axxx Transport outfeed'
+    Id: g=f0aecd0fc8881196650385c8ed473c37
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 10
+- Name: ParamATV32CAN
+  Id: g=c5b483b9bb58e477c5d740cece79303f
+  Type: BaseObjectType
+  Children:
+  - Name: '01-TTO Modbus timeout (1.0s -> 10)'
+    Id: g=aa5c1c62d4a62cf34bdbd6cdc24154fa
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 1
+  - Name: '02-COL Canopen stop manag. (6=ramp)'
+    Id: g=2bcb4114be94e4b56adb88c5dd2d6a2e
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 2
+  - Name: '03-R1 assignment (0=No)'
+    Id: g=3cde287648736605100f46ab420bb9eb
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 3
+  - Name: '04-R2 assignment (0=No, 9=Brake ctrl)'
+    Id: g=bd07f14484eec6036f4abbc44359b9c2
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 4
+  - Name: '05-LO assignment (0=No)'
+    Id: g=9b7fd9b82900746b28470c04d6278cd4
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 5
+  - Name: '06-AO1 type (1=0-10V, 2=0-20mA)'
+    Id: g=b37ab2e999ad51f0a1606acc065a13bf
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 6
+  - Name: '07-R1F R1 fallback enable (1=Yes)'
+    Id: g=a712df14bf5935c3256d6437b636fab3
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 7
+  - Name: '08-R2F R2 fallback enable (1=Yes)'
+    Id: g=6520f11cf95a9ace7c85239d8ccd10c9
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 8
+  - Name: '09-LO1F DQ1 fallback enable (-32768=not used)'
+    Id: g=ba7bf3d64b777f43520f4e14bb401937
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 9
+  - Name: '10-AOF1 AQ1 fallback enbale ((-32768=not used))'
+    Id: g=3661a135a0f1852b9c9ad32871aea2e9
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 10
+  - Name: '11-NPR Motor power (1.50KW -> 150)'
+    Id: g=d5bfd80447dae55805df326e67e6b9b5
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 11
+  - Name: '12-UNS Motor voltage (400V -> 400)'
+    Id: g=e295fdc356b5e41e919d62e198f410fe
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 12
+  - Name: '13-NCR (Motor current) (1.5A -> 15)'
+    Id: g=539b7e364b03873da7967e3c16d41567
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 13
+  - Name: '14-NSP Motor speed rpm (1470rpm -> 1470)'
+    Id: g=f45d876bc54b2558a0be6bfa236a4cde
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 14
+  - Name: '15-COS Motor cos phi (0.74 -> 74)'
+    Id: g=374b116265988deb6f23fe86edb92a71
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 15
+  - Name: '16-ACC Acceleration (1.0s -> 10)'
+    Id: g=c24952c17ff88a399cf96004081f01e1
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 16
+  - Name: '17-DEC Deceleration (1.0s -> 10)'
+    Id: g=08056b45476ccc2549334e8e0ab64f15
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 17
+  - Name: '18-PTCL LI6=PTC probe (0=disable , 1=enable)'
+    Id: g=db6c6bcf6a4c7ad7b1787821fd9fd610
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 18
+  - Name: '19-CTT Motor control type (0=trasport, 3=std, 6=fan)'
+    Id: g=6a91b185328f82bf3817e2f864da7025
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 19
+  - Name: '20-BRA Dec ramp adapt. (0=No, 1= Yes)'
+    Id: g=f3f5169fbaa28e11db3d5eb593fa3a68
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 20
+  - Name: '21-DCF Ramp divider (0-10)'
+    Id: g=d4ffc0f38dbcd41c4f71eada3b178568
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 21
+  - Name: 22
+    Id: g=38bde2a5879aba229ffbc0b1843ca46a
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 22
+  - Name: 23
+    Id: g=31ae824a6fddfe387475b48bd8314432
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 23
+  - Name: 24
+    Id: g=05114810c06da6e19bbe90ffa9f985d0
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 24
+  - Name: 25
+    Id: g=8ed94680b2bfe31b82692ed6456c2afa
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 25
+  - Name: 26
+    Id: g=b6b9d45a165cccfcc26e9c42ef6f9ab5
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 26
+  - Name: 27
+    Id: g=2c1a60ed7c9eb18494918813c0ed048e
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 27
+  - Name: 28
+    Id: g=e628c0a30b17141331064cd9b07057d7
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 28
+  - Name: 29
+    Id: g=8decf0c532fed3730dd81b063a48c603
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 29
+  - Name: 30
+    Id: g=9104b21f3b52659074005c40b2d7aa7e
+    Type: BaseDataVariableType
+    DataType: Int16
+    Value: 30
+- Name: OutdoorSupply
+  Id: g=72438e337b8b72ea11dc348f9eed154f
+  Type: BaseObjectType
+  Children:
+  - Name: NOT AVALIABLE
+    Id: g=aafdcf93ae71b621d995beee3c114e5b
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: AVALIABLE
+    Id: g=679bd2bdb9b0581837da089d082dc9f0
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+  - Name: AVALIABLE AND BLOCKING
+    Id: g=2fee77a4b95a9aa4b3df36e43b60fe91
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+- Name: ChangeColorType
+  Id: g=63b41c3e29a46598a070af20db10c81d
+  Type: BaseObjectType
+  Children:
+  - Name: NOT AVALIABLE
+    Id: g=7ea541a47e48e49a50bb2c58605c8158
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: INTERNAL
+    Id: g=f985ab7b0d333c96afae356877647344
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+  - Name: EXTERNAL
+    Id: g=52c3525d7df2329ea92f11b209923e90
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+- Name: AxisZ
+  Id: g=e0a826cba5bfe9d6c1c5124b4f504c88
+  Type: BaseObjectType
+  Children:
+  - Name: NOT AVALIABLE
+    Id: g=238d9fe59a82976d44e4df4c3986fc5f
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: MAN
+    Id: g=fb5c312231f3d5256e9effc3286c962d
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+  - Name: AUTO
+    Id: g=cd260c4e7e1d7c5406a875ba4d127b22
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+- Name: Variable1
+  Id: g=40c045385bad9b04672cf3120e219b88
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Page num
+  Id: g=f6c5c1304b29f50f0b9f54deb75e1fa7
+  Type: BaseDataVariableType
+  DataType: Int32
+- File: ChangeColorVar/ChangeColorVar.yaml
+- File: RemoteRecipeVar/RemoteRecipeVar.yaml
+- File: AuditTrail_Tags/AuditTrail_Tags.yaml
+- Name: ConveyorType
+  Id: g=30cee08af54a53b116d26f01a29c11e3
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Description: {"LocaleId":"it-IT","Text":"0=Carta__1=Tappeto"}
+- File: Stored_Locale_Language_MS/Stored_Locale_Language_MS.yaml
+- Name: PagAiVisible
+  Id: g=673e30ad536aa610aa8304f062bfa8da
+  Type: BaseDataVariableType
+  DataType: Boolean
+- File: ScrollviewDateTimeSelection/ScrollviewDateTimeSelection.yaml

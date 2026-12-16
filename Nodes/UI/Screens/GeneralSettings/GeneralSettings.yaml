@@ -1,0 +1,17 @@
+Name: GeneralSettings
+Id: g=3a914067a46dd83ff608c0f3c42bcc8a
+Type: FolderType
+Children:
+- File: Ventilation/Ventilation.yaml
+- File: ChangeColor/ChangeColor.yaml
+- File: CleaningBar/CleaningBar.yaml
+- File: SensorBar/SensorBar.yaml
+- File: DataControl/DataControl.yaml
+- File: DeviceSettings/DeviceSettings.yaml
+- File: Documentation/Documentation.yaml
+- File: Statistics/Statistics.yaml
+- File: Teleassistance/Teleassistance.yaml
+- File: CanStatus/CanStatus.yaml
+- File: AI_320/AI_320.yaml
+- File: Language/Language.yaml
+- File: Filtration/Filtration.yaml

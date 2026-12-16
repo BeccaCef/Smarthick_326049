@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="29"
+   height="32"
+   viewBox="0 0 29 32"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="recipe_BK.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="25.40625"
+     inkscape:cx="14.504305"
+     inkscape:cy="16"
+     inkscape:window-width="2560"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     d="M0.1875 31.8506V0.649414L2.53125 2.99316L4.875 0.649414L7.21875 2.99316L9.5625 0.649414L11.9062 2.99316L14.25 0.649414L16.5938 2.99316L18.9375 0.649414L21.2812 2.99316L23.625 0.649414L25.9688 2.99316L28.3125 0.649414V31.8506L25.9688 29.5068L23.625 31.8506L21.2812 29.5068L18.9375 31.8506L16.5938 29.5068L14.25 31.8506L11.9062 29.5068L9.5625 31.8506L7.21875 29.5068L4.875 31.8506L2.53125 29.5068L0.1875 31.8506ZM23.625 11.5625V8.41309H4.875V11.5625H23.625ZM23.625 17.7881V14.7119H4.875V17.7881H23.625ZM23.625 24.0869V20.9375H4.875V24.0869H23.625Z"
+     fill="white"
+     id="path1"
+     style="fill:#000000" />
+</svg>

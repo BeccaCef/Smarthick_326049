@@ -1,0 +1,454 @@
+Name: Retentivity
+Id: g=99ded0324da81b43927868a803461c85
+Type: RetentivityCategoryFolder
+Children:
+- Name: SecurityRetentivityStorage
+  Id: g=f35b5849f759c38f271c371460902a3f
+  Type: RetentivityStorage
+  Children:
+  - Name: Nodes
+    Id: g=79985e42c3a2f921f5a6625c07854f44
+    Type: BaseObjectType
+    Children:
+    - Name: Node1
+      Id: g=3aafb892d13f18080ee5dd25fac98962
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Security"
+      Children:
+      - Name: Kind
+        Id: g=4a1e3cc9e4ebe16fabcb36a2a708c068
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=701ce04f2e853eef2f55eeec29ff8122
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+  - Name: WriteDelay
+    Id: g=2adecc9f8a878afa9cd6a367f8d93228
+    Type: BaseDataVariableType
+    DataType: Duration
+    ReferenceType: HasProperty
+  - Name: DeltaObserverEnabled
+    Id: g=dd4b1dc8e82fd5ef662d1758457612a4
+    Type: BaseDataVariableType
+    DataType: Boolean
+    ReferenceType: HasProperty
+    Value: true
+  - Class: Reference
+    Target: ns=17;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=17;i=14
+    Direction: Forward
+- Name: AlarmsRetentivityStorage
+  Id: g=ffa9df198fcf4c6d79d0d9dee2e631d0
+  Type: RetentivityStorage
+  Children:
+  - Name: Nodes
+    Id: g=ccd904f33873c852018f2a2ecf1868c1
+    Type: BaseObjectType
+    Children:
+    - Name: Node1
+      Id: g=0f53a6eee0f8770e1351973228f344cc
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Alarms"
+      Children:
+      - Name: Kind
+        Id: g=ff67d56c5d24c83f9d61f22a24d2eab6
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=fcedfb2efe778879823f170551969de8
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+  - Name: WriteDelay
+    Id: g=252034d1bceaafd2f07e5cb2ddae5c43
+    Type: BaseDataVariableType
+    DataType: Duration
+    ReferenceType: HasProperty
+  - Name: DeltaObserverEnabled
+    Id: g=1f61d98800f79900efe429c74d0dd23f
+    Type: BaseDataVariableType
+    DataType: Boolean
+    ReferenceType: HasProperty
+    Value: true
+  - Class: Reference
+    Target: ns=17;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=17;i=14
+    Direction: Forward
+- Name: VariablesRetentivityStorage
+  Id: g=ab422e7b676e0f945c6a7a5b38ab4e91
+  Type: RetentivityStorage
+  Children:
+  - Name: Nodes
+    Id: g=1dda87824aac7680f4ad34c059e70006
+    Type: BaseObjectType
+    Children:
+    - Name: ModelVariables
+      Id: g=bc4efbee8741a05bc6640055b6a7fd26
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/AlarmHistory_CustomFrom"
+      Children:
+      - Name: Kind
+        Id: g=6991de411307f131b70d13388e65aa02
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=9a7578011b3c843e5efc085cdf67b720
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node1
+      Id: g=10545f17910c80e7c1d7d7ab7d505cde
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/AlarmHistory_CustomTo"
+      Children:
+      - Name: Kind
+        Id: g=10d4222578c3596e4449d8e1648cecd7
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=17320f3e047c1fc84497cc66251e6291
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node2
+      Id: g=cc16342dbcbacda1bbed1fd69b9157e5
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/DateTimeForFile"
+      Children:
+      - Name: Kind
+        Id: g=c718b7f5ec8a01bf77ce6ed6f72db3cb
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=1b124d7d6bc5d89adcd7f764d14f3dde
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node3
+      Id: g=d860f8cda1bacd0c214992f1b445d474
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/AlarmHistory_ReportQuery"
+      Children:
+      - Name: Kind
+        Id: g=a89a6d1185dd3c2c7947fa1a4b0a7baf
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=e1414594b7b77805b9f9ce6b524de7fa
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node4
+      Id: g=87573915b94394ab33b8a29ea5b5bb42
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/AlarmHistory_ReportFrom"
+      Children:
+      - Name: Kind
+        Id: g=237dbe770baae3f4fdd2cf25ba98ca87
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=9fe6a1bf998a1641b3763aec9da62179
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node5
+      Id: g=263d3b3ec1574b51cd4c4e970b34029b
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/AlarmHistory_ReportTo"
+      Children:
+      - Name: Kind
+        Id: g=d0a9b236a9f5e26cde69f90a0c6f17ad
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=cc340986c3d7abccb50a214ef259999c
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node6
+      Id: g=a2eb5f1a11fd667ef9d7f8f2a427b358
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/RecipeName"
+      Children:
+      - Name: Kind
+        Id: g=e5d76eb1ee8943a242ae2cedac5a046a
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=a4bc56d87f003f674ecae6ff4c709763
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node7
+      Id: g=5312401a27e28a1cff24c5245bde904d
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/TestVariables"
+      Children:
+      - Name: Kind
+        Id: g=5b9d7235ea475638ed0bc905acfa6f4f
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=b8eed926aed0d00ccebf6ca992e8cc9c
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node8
+      Id: g=a70c4a7e4e75e6d78d7458c4c14b8477
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/LocalArrayEnableSensorBar"
+      Children:
+      - Name: Kind
+        Id: g=6e77b27a9f6df615fb6955a28933245f
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=e84e0a717046cffc9d829468da2497b0
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node9
+      Id: g=e5adb78d3f4a314608d41e6fdd81e165
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/Page num"
+      Children:
+      - Name: Kind
+        Id: g=c0c70c98b382ad6ab28648e5ae3cb03d
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=26c23fd53db1873cb6490a3f6ed06f7f
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node10
+      Id: g=9ec9a665fb68ad3fc427ca003bd15f0a
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/ChangeColorVar"
+      Children:
+      - Name: Kind
+        Id: g=bb12bed79bd88fd078d6a0574fbbc501
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=ca72c7ffc788449ad3fb23ed20bcedd2
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node11
+      Id: g=c85033a79ca6b478ab19fd5f6180f4aa
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/CommDrivers/HMI_Configuration"
+      Children:
+      - Name: Kind
+        Id: g=e310a5f397bbfeaef419a38b291a42b2
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=98fc935c2a0b1798149e246729075f39
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node12
+      Id: g=c10f96a92ea5ab68bb28f3ec19bd2065
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/RecipeID"
+      Children:
+      - Name: Kind
+        Id: g=929081343f13e590a3fb610f4dfb4a5c
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=7fd482aed39465e8d51bd496e949202d
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node13
+      Id: g=da284595ba326141b6deae4786a707da
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/UI/TimeOutSession/IdleTimeoutDuration"
+      Children:
+      - Name: Kind
+        Id: g=9f5249d58cf267949440f31b25cf9a92
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=c79f8abc8b52421fd59d225dca3d6d44
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node14
+      Id: g=bc5ba4842bc98a9e9b50a5dd5c72daa1
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/UI/TimeOutSession/IdleTimeoutEnabled"
+      Children:
+      - Name: Kind
+        Id: g=099545c5e1c586901c6a19a0c3492b92
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=5f878909e6a7fded8c4036804c3421bb
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node15
+      Id: g=303710138ab8b1cd670afc39905b8ff3
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/Stored_Locale_Language_MS/NPE_StoredMeasurementSystemId"
+      Children:
+      - Name: Kind
+        Id: g=bc61891fcbbc6d7cee324252f5084f6d
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=25015a89f67992c31cab78eec15b0f51
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node16
+      Id: g=02fcb9310d433a9563417cb3fcc346e5
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/Stored_Locale_Language_MS/WPE_StoredMeasurementSystemId"
+      Children:
+      - Name: Kind
+        Id: g=c0c40d3f570390ab857b67d1b545d4bd
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=082c93854d2584e0738d7364144e5dad
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node17
+      Id: g=d6c6dd2979b3fa63cf17f10e092e27dc
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/Stored_Locale_Language_MS/NPE_StoredLocaleId"
+      Children:
+      - Name: Kind
+        Id: g=bc8304fe40aa037848ac87487d22a921
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=e83dfb5acf438d57ff077502577dd289
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node18
+      Id: g=57a8c2180ecb58bf21c3429fd78f8129
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/Stored_Locale_Language_MS/WPE_StoredLocaleId"
+      Children:
+      - Name: Kind
+        Id: g=2045e2342758d091f0ad6f2d75653410
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=e6d165a257894ca5f76797ae05c46378
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node19
+      Id: g=0950aff04847fddead7ec6994d8cef39
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/Stored_Locale_Language_MS/NPE_StoredLanguageId"
+      Children:
+      - Name: Kind
+        Id: g=9aeb4f9470e8914bea8e54cb85cefecb
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=44877963f56e45059444abda8e8f46ab
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node20
+      Id: g=03dbf25a398aae6a21dd7406f352546e
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/Stored_Locale_Language_MS/WPE_StoredLanguageId"
+      Children:
+      - Name: Kind
+        Id: g=92c76f5d769743211d3c71f839437424
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=bbdcab2fe7be70a88c5c1e1715f6d0d1
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node21
+      Id: g=1f417684a8ffdb43c5e5c83489bff616
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/PagAiVisible"
+      Children:
+      - Name: Kind
+        Id: g=91ace339e5003678c4bc25cfdc7a1b32
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=841de5851a7b58f6e06ab80fa9d3f34d
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+    - Name: Node22
+      Id: g=a2ce254e30f4e389db3bece664d4dffe
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Smarthick_326049/Model/ConveyorType"
+      Children:
+      - Name: Kind
+        Id: g=628c68f944e8649acc317e1c4c28b25e
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=5c6d20c28e73e64430370665647428d2
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+  - Name: WriteDelay
+    Id: g=6f0585e242669576e2b91765219170fb
+    Type: BaseDataVariableType
+    DataType: Duration
+    ReferenceType: HasProperty
+  - Name: DeltaObserverEnabled
+    Id: g=d2ccf99607eb1c301551e6b0d452a8a4
+    Type: BaseDataVariableType
+    DataType: Boolean
+    ReferenceType: HasProperty
+    Value: true
+  - Class: Reference
+    Target: ns=17;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=17;i=14
+    Direction: Forward

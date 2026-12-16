@@ -1,0 +1,16 @@
+Name: Groups
+Id: g=d3683b4ad6766b41d4276cb3fb6de72c
+Type: FolderType
+Children:
+- Name: Guests
+  Id: g=5ec52c87922b241025c928f4c75aa4fd
+  Type: GroupType
+- Name: Operators
+  Id: g=c95245767f9c7cbb1e9a417293b1af97
+  Type: GroupType
+- Name: Maintainers
+  Id: g=09b90ce8ed45f8af88a71382db71f8a9
+  Type: GroupType
+- Name: Supervisors
+  Id: g=bcd63d362c6dfb92325884a44f377984
+  Type: GroupType

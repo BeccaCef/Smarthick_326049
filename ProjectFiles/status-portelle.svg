@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="355"
+   height="162"
+   viewBox="0 0 355 162"
+   fill="none"
+   version="1.1"
+   id="svg6"
+   sodipodi:docname="status-portelle.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6" />
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.2943662"
+     inkscape:cx="259.20022"
+     inkscape:cy="80.734494"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg6" />
+  <path
+     d="M1 152.111V9.88889H35.8134V1H50.0382H303.464H317.689V10.2929H352.503L354 152.515H317.315V159.384H303.862L50.0382 161H35.8134V152.111H1Z"
+     fill="white"
+     id="path1" />
+  <path
+     d="M35.8134 152.111H1V9.88889H35.8134M35.8134 152.111V9.88889M35.8134 152.111V161H50.0382M35.8134 9.88889V1H50.0382M50.0382 1V161M50.0382 1H303.464M50.0382 161L303.862 159.384M303.464 1H317.689V10.2929M303.464 1L303.862 159.384M317.689 10.2929H352.503L354 152.515H317.315M317.689 10.2929L317.315 152.515M317.315 152.515V159.384H303.862"
+     stroke="#7A7A7A"
+     stroke-width="2"
+     id="path2" />
+</svg>

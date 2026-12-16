@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="30"
+   height="30"
+   viewBox="0 0 30 30"
+   fill="none"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="Livello_1 (1)joik.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="27.1"
+     inkscape:cx="15"
+     inkscape:cy="15"
+     inkscape:window-width="2560"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <path
+     d="M27.7973 15.5571L25.8819 13.6417L15.1556 2.81963L13.2402 1L11.5164 2.72386L12.6656 3.87311L7.97287 8.56585H2.70551C2.32243 8.56585 1.93935 8.85316 1.93935 9.33201V9.52355C1.93935 9.90663 2.22666 10.2897 2.70551 10.2897H6.34478L0.215483 16.3232C-0.0718277 16.6105 -0.0718277 17.1852 0.215483 17.4725L11.3248 28.5818C11.6121 28.8691 12.1868 28.8691 12.4741 28.5818L24.9242 16.1317L26.0734 17.2809L27.7973 15.5571ZM12.4741 10.6728C12.3783 10.577 12.1868 10.3855 12.1868 10.1939H13.6233C14.0064 10.1939 14.3895 9.90663 14.3895 9.42778V9.33201C14.3895 8.94893 14.1022 8.56585 13.6233 8.56585H12.1868C12.2825 8.37431 12.3783 8.27854 12.4741 8.087C13.2402 7.32084 14.3895 7.32084 15.0599 8.087C15.7303 8.85316 15.826 10.0024 15.0599 10.6728C14.3895 11.439 13.2402 11.439 12.4741 10.6728Z"
+     fill="white"
+     id="path1"
+     style="fill:#000000" />
+  <path
+     d="M27.9888 16.9936C27.7973 16.7063 27.6057 16.7063 27.51 16.9936C26.7438 18.1429 25.5946 19.8667 25.5946 20.7287C25.5946 21.3033 25.8819 21.8779 26.265 22.261C26.648 22.6441 27.2227 22.9314 27.7973 22.9314C28.3719 22.9314 28.9465 22.6441 29.3296 22.261C29.7127 21.8779 30 21.3033 30 20.7287C30 19.8667 28.755 18.1429 27.9888 16.9936Z"
+     fill="white"
+     id="path2"
+     style="fill:#000000" />
+</svg>

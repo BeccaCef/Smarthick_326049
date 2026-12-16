@@ -1,0 +1,161 @@
+Name: Users
+Id: g=c6c6ca09d8982fe11c9617f44673833a
+Type: FolderType
+Children:
+- Name: Guest
+  Id: g=9144cd6b43e2f15e7285ba37f4e05eef
+  Type: UserType
+  Children:
+  - Class: Reference
+    Type: HasRole
+    Target: g=bd8e8ad720bd9ae3e7611a3dae93d2c3
+- Name: Operator
+  Id: g=cad644025f79352dfdd4b2e74c534709
+  Type: UserType
+  Children:
+  - Class: Reference
+    Type: HasRole
+    Target: g=bd8e8ad720bd9ae3e7611a3dae93d2c3
+  - Class: Reference
+    Type: HasRole
+    Target: g=491def4d2f7c16648ed0b3f4a097c534
+  - Name: Password
+    Id: g=2d010dcc36626a4eec1431ca6e69aad0
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=6a0ad2fecff431456d5d690b8b7113df
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [63,31,61,83,101,195,219,196,7,225,237,10,1,29,6,30,108,166,139,68,41,103,125,206,27,243,16,87,191,55,68,127],
+         "Salt": [80,223,143,122,110,206,187,198,171,69,51,37,182,151,131,13,142,229,177,20,231,146,64,250,217,84,186,19,170,241,208,181]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=358c45196d75110e5d94953466eb319c
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-10-30T10:45:04.4818697"
+    - Name: History
+      Id: g=59043e4f8a52890ea899607ed053f16e
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[63,31,61,83,101,195,219,196,7,225,237,10,1,29,6,30,108,166,139,68,41,103,125,206,27,243,16,87,191,55,68,127],"Salt":[80,223,143,122,110,206,187,198,171,69,51,37,182,151,131,13,142,229,177,20,231,146,64,250,217,84,186,19,170,241,208,181]}}]
+- Name: Supervisor
+  Id: g=821f87b14f0427b31bee501007b486fc
+  Type: UserType
+  Children:
+  - Class: Reference
+    Type: HasRole
+    Target: g=bd8e8ad720bd9ae3e7611a3dae93d2c3
+  - Class: Reference
+    Type: HasRole
+    Target: g=491def4d2f7c16648ed0b3f4a097c534
+  - Class: Reference
+    Type: HasRole
+    Target: g=b29f4bd491608d1f30aeff8ea9964f83
+  - Name: Password
+    Id: g=456609880a65018d01dc1f6b90f9493e
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=44de6e4997fd8d2c1c416fd242ce2587
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [4,14,136,233,178,153,193,232,155,191,53,0,101,38,41,180,96,189,200,130,189,95,62,226,203,144,202,40,175,116,197,48],
+         "Salt": [104,19,15,252,84,109,158,229,229,70,137,111,239,224,131,20,137,182,36,127,174,140,155,152,204,220,150,179,19,194,69,81]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=67082a8021c259746093aaa3753a1ec5
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-10-30T10:22:17.5133763"
+    - Name: History
+      Id: g=f7b624c93af2113bf64831d9580cd2d9
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[4,14,136,233,178,153,193,232,155,191,53,0,101,38,41,180,96,189,200,130,189,95,62,226,203,144,202,40,175,116,197,48],"Salt":[104,19,15,252,84,109,158,229,229,70,137,111,239,224,131,20,137,182,36,127,174,140,155,152,204,220,150,179,19,194,69,81]}}]
+- Name: Maintainer
+  Id: g=b4f96bd646d7a98a0e294d93a8b8afe0
+  Type: UserType
+  Children:
+  - Class: Reference
+    Type: HasRole
+    Target: g=bd8e8ad720bd9ae3e7611a3dae93d2c3
+  - Class: Reference
+    Type: HasRole
+    Target: g=4cfd7747af0c00ebe0b0a8c3d1c89736
+  - Class: Reference
+    Type: HasRole
+    Target: g=491def4d2f7c16648ed0b3f4a097c534
+  - Class: Reference
+    Type: HasRole
+    Target: g=b29f4bd491608d1f30aeff8ea9964f83
+  - Name: Password
+    Id: g=5753d3c8e4d98d7ae718e9cfef0416a5
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=ed9dd9017d9c320ae3442d9ca6d3e061
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [218,96,94,109,54,39,72,54,151,109,147,80,135,24,64,205,224,167,16,52,101,208,131,164,18,82,42,60,200,173,40,138],
+         "Salt": [174,97,51,186,190,209,156,214,243,165,33,26,243,43,232,222,147,236,47,77,234,66,2,169,153,239,182,174,98,210,89,139]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=c369315b0c6166ce96044e524d621794
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-10-30T10:22:24.8591771"
+    - Name: History
+      Id: g=0f9afd2c3b68dd18487d212e331c1dda
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[218,96,94,109,54,39,72,54,151,109,147,80,135,24,64,205,224,167,16,52,101,208,131,164,18,82,42,60,200,173,40,138],"Salt":[174,97,51,186,190,209,156,214,243,165,33,26,243,43,232,222,147,236,47,77,234,66,2,169,153,239,182,174,98,210,89,139]}}]

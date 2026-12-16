@@ -1,0 +1,217 @@
+Name: Smarthick_326049
+Id: g=496c8e113915970f4a9c53225dff7859
+Type: ProjectFolder
+Children:
+- Name: Localization
+  Id: g=4665e8f2f8cabefd9c776ac1adcb0cfc
+  Type: PropertyGroup
+  Children:
+  - Name: Locales
+    Id: g=01d50278dab3dcce207fa7acc6111c3e
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US","it-IT"]
+  - Name: LocaleFallbackList
+    Id: g=f6b5be787d75445ba7186fe145017c05
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+  - Name: MeasurementSystemMap
+    Id: g=7bc8589754eb30e521e1c2f7e429955a
+    Type: BaseDataVariableType
+    DataType: MeasurementSystemMapItem
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4476244,"NamespaceIndex":0}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5067858,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4804168,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5853764,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":1,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5457219,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5457219,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5457219,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":0,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":12888,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5060147,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5060149,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":3,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":2,"NamespaceIndex":38}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":2,"NamespaceIndex":38}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":2,"NamespaceIndex":38}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5067858,"NamespaceIndex":0}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5067858,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4804168,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5853764,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5066068,"NamespaceIndex":0}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5066068,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":14135,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5853764,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4403510,"NamespaceIndex":0}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4403510,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":18773,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5060148,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4342098,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4342098,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4342098,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":6,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5457219,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5457219,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5457219,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":12890,"NamespaceIndex":0}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":12871,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":12871,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":12871,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4476235,"NamespaceIndex":0}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5067851,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4609099,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4609099,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":8,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":12888,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5060147,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5060149,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":9,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4408652,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4604232,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4604232,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":10,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4740186,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4740186,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4740186,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":11,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4279632,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4279632,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4279632,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":12,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4937556,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4937556,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4937556,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":13,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5066068,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":14135,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5853764,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":4403766,"NamespaceIndex":0}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5457219,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5457219,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5457219,"NamespaceIndex":0}}}},{"TypeId":{"Id":235,"Namespace":1},"Body":{"From":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":14,"NamespaceIndex":38}},"InternationalSystemOfUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5066068,"NamespaceIndex":0}},"USCustomarySystem":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":14135,"NamespaceIndex":0}},"BritishImperialUnits":{"TypeId":{"Id":244,"Namespace":1},"Body":{"Id":5853764,"NamespaceIndex":0}}}}]
+- Name: Authentication
+  Id: g=d3d18b9ced08eca880ef9067316b39b1
+  Type: PropertyGroup
+  Children:
+  - Name: DefaultUserFolder
+    Id: g=ce1c5a25748933ef62438b99a4b42d55
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/Security/Users"
+    Children:
+    - Name: Kind
+      Id: g=116c76c747c188e393de1314af5cc6aa
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/FolderType"
+- Name: PasswordPolicy
+  Id: g=8e05839c246e4f4cd8ef53c98d5018cf
+  Type: PasswordPolicy
+  Children:
+  - Name: MaximumPasswordAge
+    Id: g=5134f0ef99b55afb8a1d9466696360e6
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: EnforcePasswordHistory
+    Id: g=ed46d4de81cef1072aa0e21cd608f930
+    Type: BaseDataVariableType
+    DataType: Byte
+    Value: 1
+  - Name: MinimumPasswordAge
+    Id: g=4f4063c3c02a6d238ae271f9b22651c9
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: MinimumPasswordLength
+    Id: g=43e989d1813a0ad73c8340f86293583c
+    Type: BaseDataVariableType
+    DataType: Byte
+- Name: AlarmConfiguration
+  Id: g=836284c911678640f9499ccb03b22d83
+  Type: PropertyGroup
+- File: UI/UI.yaml
+- File: Model/Model.yaml
+- File: Converters/Converters.yaml
+- File: Alarms/Alarms.yaml
+- File: Recipes/Recipes.yaml
+- File: Loggers/Loggers.yaml
+- File: DataStores/DataStores.yaml
+- File: Reports/Reports.yaml
+- File: 'OPC-UA/OPC-UA.yaml'
+- File: CommDrivers/CommDrivers.yaml
+- File: NetLogic/NetLogic.yaml
+- File: Security/Security.yaml
+- File: System/System.yaml
+- File: Translations/Translations.yaml
+- File: Retentivity/Retentivity.yaml
+- File: AlarmTypes/AlarmTypes.yaml
+- Name: RecipeSchema
+  Id: g=22a233dcdc5d88d8756cef47944f740a
+  Type: Alias
+  DataType: NodeId
+  Value: "/Objects/Smarthick_326049/Recipes/RecipeSchema/EditModel"
+  Children:
+  - Name: Kind
+    Id: g=a410bf54268913c0ffa49834304b47a0
+    Type: PropertyType
+    DataType: NodeId
+    Value: "/Objects/Smarthick_326049/Recipes/RecipeSchema/EditModel"
+- Name: ProjectLoadedEventHandler1
+  Id: g=116073f37e6f740eb705b0cf91d6b0fa
+  Type: EventHandler
+  Children:
+  - Name: ListenEventType
+    Id: g=ecf2d1ab19ad4ec9b54c29a4720e99a4
+    Type: PropertyType
+    DataType: NodeId
+    Value: "/Types/EventTypes/BaseEventType/ProjectLoadedEvent"
+  - Name: MethodsToCall
+    Id: g=ccd0e4ff6cda77c48d627e76bcb80b48
+    Type: BaseObjectType
+    Children:
+    - Name: MethodContainer1
+      Id: g=cbb62c94f8ad68f4d508813fbc6c59b4
+      Type: BaseObjectType
+      Children:
+      - Name: ns=7;ObjectPointer
+        Id: g=dc216e532391cc662996b29e753dab85
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Id: g=798807aaaea03f4d8ea012f3c608dbb0
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType"
+        - Name: DynamicLink
+          Id: g=ee407f3345e3adee2d2a9972751a898b
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../../../../NetLogic/FtpServerLogic@NodeId"
+          Children:
+          - Name: Mode
+            Id: g=61bc00bfb27ce080ec0ba7ee9d92b9b5
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            Value: 2
+      - Name: ns=7;Method
+        Id: g=5d05a46832d36f03e743a94ae3c4fa69
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "StartFtpServer"
+    - Name: MethodContainer2
+      Id: g=2fe083f5c851e779a3104bd17ad3ae34
+      Type: BaseObjectType
+      Children:
+      - Name: ns=7;ObjectPointer
+        Id: g=c134c8349b2de26fad8289cfca269d1c
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Id: g=77418a04b269deab099d39bed3eca81a
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType"
+        - Name: DynamicLink
+          Id: g=d895b8948bc665574b509c992f2b0c74
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../../../../NetLogic/ArrayOfBitToWordConverter@NodeId"
+          Children:
+          - Name: Mode
+            Id: g=5358ad7f3f70bf3361a7a86d334091f9
+            Type: BaseVariableType
+            DataType: DynamicLinkMode
+            Value: 2
+      - Name: ns=7;Method
+        Id: g=ff127c0e893411fbd5ef104f1b4ea9de
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "UpdateArray"
+  - Name: EventArguments
+    Id: g=34ed4a1a30763ffb556b04cc462f711a
+    Type: ProjectLoadedEvent
+    Children:
+    - Name: Project
+      Id: g=f42981a52bd32e45ca51f08a8c51f9c6
+      Type: BaseVariableType
+      DataType: NodeId
+    - Name: EventId
+      Id: g=5a759a3ed4e780d066dd59ed3d8b57bd
+      Type: PropertyType
+      DataType: ByteString
+    - Name: EventType
+      Id: g=299e15d8cb06f292497da1565f43747b
+      Type: PropertyType
+      DataType: NodeId
+    - Name: SourceNode
+      Id: g=dc68f99addd2c8b5441b2c3143351bfb
+      Type: PropertyType
+      DataType: NodeId
+    - Name: SourceName
+      Id: g=1d99617196309c5a3b6aff98ee06add0
+      Type: PropertyType
+      DataType: String
+    - Name: Time
+      Id: g=bb70d14f898ea33aa8ab51c9db98f399
+      Type: PropertyType
+      DataType: UtcTime
+    - Name: ReceiveTime
+      Id: g=1ef22911d7b0f2e29cfe206b8b72426f
+      Type: PropertyType
+      DataType: UtcTime
+    - Name: Message
+      Id: g=1332dc51dd0321a801df8d86abc39954
+      Type: PropertyType
+      DataType: LocalizedText
+    - Name: Severity
+      Id: g=4def4edfe5d6258fd148038c7a8d6358
+      Type: PropertyType
+      DataType: UInt16
+- Name: RuntimeOptimization
+  Id: g=a3ea5c437372f74ea0d0f4e4fededae0
+  Type: PropertyGroup
+  Children:
+  - Name: Tags
+    Id: g=091e97175f784bf9d62db7fc0819ae81
+    Type: BaseDataVariableType
+    DataType: Boolean
+- File: HighAvailability/HighAvailability.yaml
