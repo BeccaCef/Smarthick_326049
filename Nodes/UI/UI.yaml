@@ -1381,6 +1381,35 @@ Children:
         Type: BaseDataVariableType
         DataType: Color
         Value: "#000000"
+    - Name: Recepie
+      Id: g=743db73de009b4eb1a654a5928a67aef
+      Type: InputBoxStyle
+      Children:
+      - Name: BackgroundColor
+        Id: g=95a510ae952c510bb29b8efe0bedd093
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#f9f9f9"
+      - Name: FontWeight
+        Id: g=ba934d49a7d893ca327a8edaac9788eb
+        Type: BaseDataVariableType
+        DataType: FontWeightEnum
+        Value: 600
+      - Name: BorderWidth
+        Id: g=4a385903a71e1f2f0db6df9d15c3c318
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 1.5
+      - Name: BorderColor
+        Id: g=83bb914b7be28bc5f5dc5559c20929bd
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#e4e4e4"
+      - Name: SelectionTextColor
+        Id: g=b34a8a1a7183f95908d5087ded4e8ddd
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#322e2e"
   - Name: SwitchStyles
     Id: g=667bd520d8638613d88c1d9e174e67b8
     Type: BaseObjectType

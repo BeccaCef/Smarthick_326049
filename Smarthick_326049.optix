@@ -157,15 +157,15 @@ Project:
    Module: FTOptix.Modbus.Net
    Version: 1.0
  Statistics:
-  TotalNodeCount: 132257
-  Objects: 29124
-  ObjectTypes: 193
-  Variables: 102861
+  TotalNodeCount: 133841
+  Objects: 29445
+  ObjectTypes: 197
+  Variables: 104120
   VariableTypes: 7
   DataTypes: 8
   Methods: 64
-  References: 1117
+  References: 1124
   ReferenceTypes: 0
-  Files: 100
+  Files: 102
  Nodes:
  - File: Nodes/Smarthick_326049.yaml

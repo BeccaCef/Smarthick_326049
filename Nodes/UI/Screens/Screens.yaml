@@ -12,3 +12,94 @@ Children:
 - File: MotionSettings/MotionSettings.yaml
 - File: SpraySettings/SpraySettings.yaml
 - File: Test/Test.yaml
+- File: Folder1/Folder1.yaml
+- File: FtpServerWidget/FtpServerWidget.yaml
+- Name: FtpServerTypeTest
+  Id: g=d11b0e262a5eeccb1bc4ab00a928afa7
+  Supertype: BaseObjectType
+  Children:
+  - Name: FtpServerLogic1
+    Id: g=6286232f69ea01ab580aa5e12e2ff88c
+    Type: NetLogic
+    WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+    Children:
+    - Name: IPAddress
+      Id: g=1ad0ca424ae9ec2ce5132ad6fdca2a23
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "127.0.0.1"
+    - Name: Port
+      Id: g=bfd8f863b75b1c82b837e75954e6651a
+      Type: BaseDataVariableType
+      DataType: UInt16
+      Value: 21
+    - Name: FilesystemRoot
+      Id: g=08d0d6720aad6d5918e50ec30956cc54
+      Type: BaseDataVariableType
+      DataType: ResourceUri
+      Value: "%PROJECTDIR%\\"
+    - Name: MinimumPASVPort
+      Id: g=ad0ae3a167e229d48a76be1bfe2390c5
+      Type: BaseDataVariableType
+      DataType: UInt16
+      Value: 1025
+    - Name: MaximumPASVPort
+      Id: g=65ef9564888a781a276eb2364f1bfdc8
+      Type: BaseDataVariableType
+      DataType: UInt16
+      Value: 1100
+    - Name: Username
+      Id: g=5e77d8e254293c7d3007c8af5fe17408
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "admin"
+    - Name: Password
+      Id: g=cb900992d4e35fdd608bdfb55974694b
+      Type: BaseDataVariableType
+      DataType: Password
+      SecretValue: mMiaOehexL9uyYDROhuTAj2Lv07RP0U1C80tw00TniBT
+    - Name: ServerCertificateFile
+      Id: g=e31f8618ec8e0eab472b8c62e2127c62
+      Type: BaseDataVariableType
+      DataType: ResourceUri
+    - Name: ServerPrivateKeyFile
+      Id: g=9efcaaedb0b1ecc9838e539ee4112cfc
+      Type: BaseDataVariableType
+      DataType: ResourceUri
+    - Name: UseFTPS
+      Id: g=f58590d064054a495e2a9ad90e4919fa
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: IsRunning
+      Id: g=69e34d83c6cfa4fe937a83264704fb93
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: HasError
+      Id: g=4b2a44521bf399ceda124d9fb96cca6e
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: IsIPAddressInvalid
+      Id: g=fb73b1f82a3fc14403ef20ac83059533
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: IsUsernameInvalid
+      Id: g=4c221e8841d12f1252375d50bf0af6b6
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: IsPasswordInvalid
+      Id: g=b3433ea3f9b8f7c961905b84f91907ac
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: AutoStart
+      Id: g=20e36b29564e8ccf4bbf9222ce1ab8d3
+      Type: BaseDataVariableType
+      DataType: Boolean
+  - Name: AvailableRoots
+    Id: g=b8f4d8c46431fbfb787ca789ff9e5418
+    Type: FolderType
+    Children:
+    - Name: Root0
+      Id: g=04c9e135425958a3abcc9a8c9af3435f
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "%PROJECTDIR%\\"

@@ -12429,4 +12429,265 @@ Children:
     Type: BaseDataVariableType
     DataType: String
     Description: {"LocaleId":"it-IT","Text":"Variabile per associare la lettera all'immagine"}
+  - Name: Button1
+    Id: g=b025a6490122805215ee2671ec4342c2
+    Type: Button
+    Children:
+    - Name: Text
+      Id: g=b404e38fd1c9deb2b193b61e8b7d751f
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"LocaleId":"en-US","Text":"ricette"}
+    - Name: LeftMargin
+      Id: g=1717094916c9c21ad573c2b80af96767
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 287.0
+    - Name: TopMargin
+      Id: g=17a2d375048b1497c93038d72753f644
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 580.0
+    - Name: Height
+      Id: g=7db0ce457de56d43e2712e21d8698dea
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 332.0
+    - Name: Width
+      Id: g=5cf552e0a451e1b1c53b5a7d6a9917b2
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 362.0
+    - Name: MouseClickEventHandler1
+      Id: g=eb0e3a9ed18a98b7fd1bd7059648f3d5
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=e12faad4551707b3897a39f014035b13
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=e1a08559f29050a26ebb0e1c7477f63b
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=d622b50deef59ceeaea9bf998e49071c
+          Type: BaseObjectType
+          Children:
+          - Name: ns=7;ObjectPointer
+            Id: g=248bb8e3ae9e507f348e7b9ddfc2f5ca
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=d1cc0107990bcf491b5b8ddf9679ebf0
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=8021a8ee66c3f6c371111befe573e886
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Body}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=56059213460f5d55644bbe80cc2a54e6
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=7;Method
+            Id: g=decdf78407fb7c513a3c15fb5c9d8b03
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=75af0013a7d7d8aac93e308872d608e1
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=dcc29fc8dd32da1cac911f21c88e7330
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":9,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Smarthick_326049/UI/Screens/Folder1/BasePageHighBar1"
+            - Name: AliasNode
+              Id: g=b94d5f6093930a243b59445f93f543e5
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":9,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=c3a2cdcbadedf174041290b74330764e
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=247dc9a4d7d2bc62bbb263c7063224c2
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=05b9006316de42bb2370ed0c198c4535
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=48df988edc1dbb0b94eca96a52e3ce06
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=a1af3f36c02da558bd5a17d2bd85f7a1
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=2228bd9c12e6230d7369246dfa06327c
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=d70e4248e8976ab680b75f70c7c03ff1
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=ce4bd650b8d9c4f6cd51e1a47378ff79
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=ad11224f4eddd494f733993122fb99a8
+          Type: PropertyType
+          DataType: UInt16
+  - Name: Button2
+    Id: g=8df71b83205859f908c2958327cc7c62
+    Type: Button
+    Children:
+    - Name: Text
+      Id: g=2e11707b5e3bd585914f4fa24adb9467
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"LocaleId":"en-US","Text":"ftpserver"}
+    - Name: LeftMargin
+      Id: g=b0502ac5911faca8aaf5835d1502abe9
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 798.0
+    - Name: TopMargin
+      Id: g=4884c77d1e0f1ea26036848b96b44993
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 590.0
+    - Name: Height
+      Id: g=d9044c347d97595baf7f23474618795e
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 332.0
+    - Name: Width
+      Id: g=36886427b1568d6723b94f90d6499fd0
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 362.0
+    - Name: MouseClickEventHandler1
+      Id: g=6fe8921c05cbe4b8f4c2af677bacf5ca
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=ef4866692814abec6be2c2e3fcf5784b
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=46940af39626a28f4fa744ec6eed04fc
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=2469c075938874dcb881eda14e54cd31
+          Type: BaseObjectType
+          Children:
+          - Name: ns=7;ObjectPointer
+            Id: g=bf7d0b641460b723c33c1c9165a2b81f
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=b12dd2b179c3148ab644859dcbd46290
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=56d767941f5d2ed93c8dc3402c68cd41
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Body}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=1b2141d9ed7c9927bb292780894dee77
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=7;Method
+            Id: g=a7dbf9cd91133c31307a355db1443b60
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=db0d1e37a0513ebd6d6ed4b28f96999c
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=bcc34d39ecb1b30b5aee9bd4371652f3
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":9,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Smarthick_326049/UI/Screens/FtpServerWidget/FtpServerPopup"
+            - Name: AliasNode
+              Id: g=ad566c70adbf6dfb0c87d5b907884650
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":9,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+              Value: "/Objects/Smarthick_326049/UI/Screens/FtpServerWidget/FtpServerType1"
+      - Name: EventArguments
+        Id: g=0f834db72a36ed31b47986d71e505b7d
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=3ab240fd553370a4c41bcb17db77e70e
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=4b3d3af90a383e167073e75385b3000d
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=1aa5dac03c39dd299c84b5c98e781d4a
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=f605de69c35f8b8b2b025174b643931d
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=a3c17dd96e78539d1282affe81e0effd
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=1bc59a1950bafd9fa0e2c49cee53ca2a
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=8197de04c277a13980bbc56f82162174
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=35d15c298fb0daafdf82ab80aba4b3a2
+          Type: PropertyType
+          DataType: UInt16
 - File: HomeImages/HomeImages.yaml

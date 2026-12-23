@@ -68791,3 +68791,851 @@ Children:
     DataType: String
     ModellingRule: Optional
     Value: "ButtonStyleDateTime"
+- Name: StationCard
+  Id: g=ff9bbccf4da01603fe876873f116c6bc
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=d93cb3bc8e91e3fb7b6e8d5f4b3376d4
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 750.0
+  - Name: Height
+    Id: g=ab9b03c6951280a13907aad3b5ee2457
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: -1.0
+  - Name: StationCardbackground
+    Id: g=f728b9e0571de9103c08952cf5aa9f80
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=699bf44613bd341e4d77482e6b991aa3
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=320cfcb03f91f8932ac7f3ee96c47071
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: -1.0
+    - Name: HorizontalAlignment
+      Id: g=9097447deee9f8fb66fdcae408b1af79
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: BorderColor
+      Id: g=a4f0f5b38c16658f73173bad5e2607ac
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#d8d7d7"
+    - Name: FillColor
+      Id: g=3bfaa99dbafa6fd51d7d9c104b603a72
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#ffffff"
+    - Name: CornerRadius
+      Id: g=63850a40dfd6ea8580824944de9cdbbb
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 15.0
+    - Name: VerticalAlignment
+      Id: g=adc683cc3208927f729df47678f280dd
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+    - Name: Divider
+      Id: g=6b9a0dd2b949af425dba31c0bd427dc4
+      Type: Rectangle
+      Children:
+      - Name: Width
+        Id: g=6506c7a417e4473ae120ce8bd9403b7a
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 350.0
+      - Name: Height
+        Id: g=b0baf358503ef10bd1576bf2bd323630
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 3.5
+      - Name: LeftMargin
+        Id: g=3c83610263d702a546a20f2208800a26
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: HorizontalAlignment
+        Id: g=45c16b6b36013e6d0f96cf807f08ffc1
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: BorderColor
+        Id: g=4b522c2028223828237363c5ba858e1d
+        Type: BaseDataVariableType
+        DataType: Color
+        ModellingRule: Optional
+        Value: "#322e2e03"
+      - Name: FillColor
+        Id: g=de8c95c6181aaacac104461bd4b8b6e9
+        Type: BaseDataVariableType
+        DataType: Color
+        ModellingRule: Optional
+        Value: "#f0f0f0"
+      - Name: RightMargin
+        Id: g=badf8dae37588dc7591b494bd9bc39f6
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: VerticalAlignment
+        Id: g=8f4ea08d6295675c8896756fcbf39d73
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+      - Name: TopMargin
+        Id: g=3ec7846bb95d7c09aed9e300388133cd
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 52.0
+    - Name: MachineNameLabel
+      Id: g=6f3e1a4e6ea644cc96b3c618595b81c8
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=cf181443079089a8d7cff3330bdf5c72
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"NOME POSTAZIONE"}
+      - Name: LeftMargin
+        Id: g=4ca1734266590c5da99f27907462c4fc
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 90.0
+      - Name: TopMargin
+        Id: g=a5af370776507f37db007c1a01b76792
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 5.0
+      - Name: Style
+        Id: g=ce3d06dea5c829e4aa5dce80e42b9bfd
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "XL_Text"
+      - Name: TextColor
+        Id: g=0ffbb866d6efe0eb429516b0f64e2283
+        Type: BaseDataVariableType
+        DataType: Color
+        ModellingRule: Optional
+        Value: "#000000"
+      - Name: FontUnderline
+        Id: g=51212b35ec7dca9f453b8d913f0443c7
+        Type: BaseDataVariableType
+        DataType: Boolean
+        ModellingRule: Optional
+      - Name: Height
+        Id: g=5084f6257cb965a31346ba69a167214b
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 45.0
+      - Name: TextVerticalAlignment
+        Id: g=4c27060716da6a3f335c745fefa8fc25
+        Type: BaseVariableType
+        DataType: TextVerticalAlignment
+        ModellingRule: Optional
+        Value: 1
+      - Name: FontWeight
+        Id: g=81645c41834d78a55082ef2c0e6210fa
+        Type: BaseDataVariableType
+        DataType: FontWeightEnum
+        ModellingRule: Optional
+        Value: 600
+      - Name: FontSize
+        Id: g=5a7880318dd350484069d99a2f38d2e9
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: -1.0
+      - Name: Elide
+        Id: g=f67cdaae76f76a0eba5c7d99025304e9
+        Type: BaseDataVariableType
+        DataType: ElideEnum
+        ModellingRule: Optional
+        Value: 3
+      - Name: Width
+        Id: g=ad7183515c955fcd5d1b777c46c5a9da
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 640.0
+    - Name: StationCardMainVerticalLayout
+      Id: g=711570843554d26b29669308e7667e70
+      Type: ColumnLayout
+      Children:
+      - Name: Width
+        Id: g=c03c7597ebae216f3dabdb8fc12c53f9
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 50.0
+      - Name: Height
+        Id: g=358700f0a9c28cc89b64cfbfc24d2c7a
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: -1.0
+      - Name: HorizontalAlignment
+        Id: g=e199baa897e57536bc941efa5ffafa6e
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 3
+      - Name: VerticalAlignment
+        Id: g=7e1683ed7f00e1e170d543790248b5eb
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+      - Name: TopMargin
+        Id: g=74e2a73060abbb739c9b4b5507bd9a6b
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 70.0
+      - Name: FirstRow
+        Id: g=e652f680c86a99923d22524dfd6deb8e
+        Type: RowLayout
+        Children:
+        - Name: Width
+          Id: g=eeaacdd84b89796d0359c52b4564b3bd
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: Height
+          Id: g=e39e5867f2953118678d4b2c42aada62
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: LeftMargin
+          Id: g=2eba032043a2959a09ad229ca2233b8c
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 60.0
+        - Name: HorizontalAlignment
+          Id: g=ac22167c3bfc04e603dea36738b3bb77
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: Label1
+          Id: g=efe745ee06c3abb59d01a7ffb5cf9601
+          Type: Label
+          Children:
+          - Name: Text
+            Id: g=41a68defa8fe6bd29fdecf478f50b9b9
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"LocaleId":"en-US","Text":"PROGRAMMA"}
+          - Name: TextVerticalAlignment
+            Id: g=42c0ac6b21fed6c778b69e249f380b32
+            Type: BaseVariableType
+            DataType: TextVerticalAlignment
+            ModellingRule: Optional
+            Value: 1
+          - Name: TextHorizontalAlignment
+            Id: g=2f4712bb1b829c2e026e9bbed51b878f
+            Type: BaseVariableType
+            DataType: TextHorizontalAlignment
+            ModellingRule: Optional
+          - Name: HorizontalAlignment
+            Id: g=ae3b2c7d5f5f16ab9d72e883712ef5f1
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+          - Name: VerticalAlignment
+            Id: g=3458c6d3d18728c9e8e4839f16855dd4
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: Style
+            Id: g=41df1292031091fcb0fd6182cbaf7c8a
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "L_Text"
+          - Name: TextColor
+            Id: g=afb994173018d6adf1c85d3269470c1b
+            Type: BaseDataVariableType
+            DataType: Color
+            ModellingRule: Optional
+            Value: "#646464"
+          - Name: FontFamily
+            Id: g=170f97afc18c706981ef51634c61d7d0
+            Type: BaseDataVariableType
+            DataType: Font
+            ModellingRule: Optional
+          - Name: FontWeight
+            Id: g=1d719a527d3a1ee87c1c1711f4aeb8a5
+            Type: BaseDataVariableType
+            DataType: FontWeightEnum
+            ModellingRule: Optional
+            Value: 600
+          - Name: Width
+            Id: g=308d135e7cf6afcfc9d8e68d4896fbfc
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 175.0
+          - Name: WordWrap
+            Id: g=ab1cc707c7eb81ec009d5220a0d75f62
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ModellingRule: Optional
+          - Name: Elide
+            Id: g=48ab20e367433821fb76492fe0f1f292
+            Type: BaseDataVariableType
+            DataType: ElideEnum
+            ModellingRule: Optional
+            Value: 3
+        - Name: TextBox1
+          Id: g=cfee18143d3e4361ebc556040eb5c711
+          Type: TextBox
+          Children:
+          - Name: Text
+            Id: g=f721bcfe0e703963004f354ad65fa235
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Value: {"LocaleId":"en-US","Text":"123"}
+          - Name: Width
+            Id: g=669c93a7ff64462cd723641e327410dd
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 130.0
+          - Name: VerticalAlignment
+            Id: g=d51e5787da9127a74368acfda68236af
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: Style
+            Id: g=79c60263311a5b1cac832a8c3258762b
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "Recepie"
+          - Name: TextHorizontalAlignment
+            Id: g=06f8667ff1565462005da4cb55aea261
+            Type: BaseVariableType
+            DataType: TextHorizontalAlignment
+            ModellingRule: Optional
+          - Name: TextVerticalAlignment
+            Id: g=4317c0d669ae81068e210d52c4f68c1f
+            Type: BaseVariableType
+            DataType: TextVerticalAlignment
+            ModellingRule: Optional
+            Value: 1
+        - Name: HorizontalGap
+          Id: g=8c337c51972957d635f11ee759e99234
+          Type: BaseDataVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 20.0
+        - Name: Label2
+          Id: g=572541d35b9df8733caba1df972e29fb
+          Type: Label
+          Children:
+          - Name: Text
+            Id: g=1703277d86e6c3c793c96a69a7358182
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"LocaleId":"en-US","Text":"YFIYIFUFYFDIY"}
+          - Name: TextVerticalAlignment
+            Id: g=570772db978f0b9273499ecb2a097212
+            Type: BaseVariableType
+            DataType: TextVerticalAlignment
+            ModellingRule: Optional
+            Value: 1
+          - Name: TextHorizontalAlignment
+            Id: g=97e40e292d71d5dbcb92a89b6374915b
+            Type: BaseVariableType
+            DataType: TextHorizontalAlignment
+            ModellingRule: Optional
+          - Name: HorizontalAlignment
+            Id: g=eb4f1e239ee0bb71d5ef821a84aa5012
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+          - Name: VerticalAlignment
+            Id: g=e2c9d878430eb667c56f3df63df24ee9
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: Style
+            Id: g=80bea7034b0ce17c7f82ae52e44bfedd
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "L_Text"
+          - Name: TextColor
+            Id: g=1314163e31bcfed1642fd6693ef9782e
+            Type: BaseDataVariableType
+            DataType: Color
+            ModellingRule: Optional
+            Value: "#646464"
+          - Name: FontFamily
+            Id: g=c8205f0752a3709181dd3968d72cab9c
+            Type: BaseDataVariableType
+            DataType: Font
+            ModellingRule: Optional
+          - Name: FontWeight
+            Id: g=1e7b295d130c2eec224db9561440e2ac
+            Type: BaseDataVariableType
+            DataType: FontWeightEnum
+            ModellingRule: Optional
+            Value: 600
+          - Name: LeftMargin
+            Id: g=627bd409aa50ee48b4ef4872d540c07f
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 30.0
+          - Name: WordWrap
+            Id: g=d159e4636e201df7f7b9e9e23f0d9e73
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ModellingRule: Optional
+          - Name: Elide
+            Id: g=005c90c3fcf5943ae0c3a5b9ccc0202f
+            Type: BaseDataVariableType
+            DataType: ElideEnum
+            ModellingRule: Optional
+            Value: 3
+          - Name: Width
+            Id: g=c1755c0f6302295269bfafefed7d3b6f
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 175.0
+        - Name: Checkbox1
+          Id: g=0508531c07dab424fea3d648142553f2
+          Type: CheckBox
+          Children:
+          - Name: Checked
+            Id: g=1e89389fa927c9b2ec19558a99481537
+            Type: BaseDataVariableType
+            DataType: Boolean
+          - Name: Text
+            Id: g=ab233002b32158c729260283a6f0126b
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+          - Name: VerticalAlignment
+            Id: g=ad8bb9191e1cecc0e8f32e8a3645811c
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 3
+      - Name: SecondRow
+        Id: g=80ad779d040b8c804d54782539688346
+        Type: RowLayout
+        Children:
+        - Name: Width
+          Id: g=01c052d00ad91a24072565c9c0d5bc35
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: Height
+          Id: g=e27d5ed3a1ed7f07ad36a4155375fe20
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: LeftMargin
+          Id: g=0009442d86a6bb442dadcacde77c1c2c
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 60.0
+        - Name: HorizontalAlignment
+          Id: g=e0fd83ead00e8756e3873b1c31846b92
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 3
+        - Name: Label1
+          Id: g=a587211b1fdadaba6bb148c4b10d2633
+          Type: Label
+          Children:
+          - Name: Text
+            Id: g=9e78f96fef71ad0c9e2a9cb1f1d93d43
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"LocaleId":"en-US","Text":"PROGRAMMA"}
+          - Name: TextVerticalAlignment
+            Id: g=a01b159560d478c1d6d4307a956739bf
+            Type: BaseVariableType
+            DataType: TextVerticalAlignment
+            ModellingRule: Optional
+            Value: 1
+          - Name: TextHorizontalAlignment
+            Id: g=4853e2006009a0cacdfd8d6fd11fad40
+            Type: BaseVariableType
+            DataType: TextHorizontalAlignment
+            ModellingRule: Optional
+          - Name: HorizontalAlignment
+            Id: g=9eed3dfc00892803da40a35bbf2de4df
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+          - Name: VerticalAlignment
+            Id: g=cabf7023dd18c43fba56557801b96761
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: Style
+            Id: g=ec6e7c4c7faa04b22a908a5b53cbb032
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "L_Text"
+          - Name: TextColor
+            Id: g=17bc1179fb537c7e46096c0f56060b7f
+            Type: BaseDataVariableType
+            DataType: Color
+            ModellingRule: Optional
+            Value: "#646464"
+          - Name: FontFamily
+            Id: g=2864ecc507b440d0c011ab9bc6c4f6e8
+            Type: BaseDataVariableType
+            DataType: Font
+            ModellingRule: Optional
+          - Name: FontWeight
+            Id: g=8a24fc17f8d6fe167e680833c6bc4ed3
+            Type: BaseDataVariableType
+            DataType: FontWeightEnum
+            ModellingRule: Optional
+            Value: 600
+          - Name: Width
+            Id: g=faaedc12d7e6b8dabf7752d0c270eeb4
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 175.0
+          - Name: WordWrap
+            Id: g=aa2559c766323023c2bbf1f4e206f0b4
+            Type: BaseDataVariableType
+            DataType: Boolean
+            ModellingRule: Optional
+          - Name: Elide
+            Id: g=a51910573e5ffa70ec9f181f98b0fd98
+            Type: BaseDataVariableType
+            DataType: ElideEnum
+            ModellingRule: Optional
+            Value: 3
+        - Name: TextBox1
+          Id: g=942bf36c35bab9c5f8aacaeb0df0491c
+          Type: TextBox
+          Children:
+          - Name: Text
+            Id: g=b863c56e84fa5e46513e275e727f1d19
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            Value: {"LocaleId":"en-US","Text":"123"}
+          - Name: Width
+            Id: g=e646b35d4f66b3d37bcc4e66a6352d87
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 130.0
+          - Name: VerticalAlignment
+            Id: g=fa80986d06a561b69ce0acccb8cbe652
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: Style
+            Id: g=fc9422b77546ad0935d82165aa7ab1a0
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "Recepie"
+          - Name: TextHorizontalAlignment
+            Id: g=5ee9f8b3093ed38890426609889cd25e
+            Type: BaseVariableType
+            DataType: TextHorizontalAlignment
+            ModellingRule: Optional
+          - Name: TextVerticalAlignment
+            Id: g=6a4c96cbb778aff893f9064f399acc86
+            Type: BaseVariableType
+            DataType: TextVerticalAlignment
+            ModellingRule: Optional
+            Value: 1
+        - Name: HorizontalGap
+          Id: g=4f352a5fe0d7d5bcea4d4e2ac341ce2d
+          Type: BaseDataVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 20.0
+        - Name: Label2
+          Id: g=b208d956a157db92f105f6648d7eb132
+          Type: Label
+          Children:
+          - Name: Text
+            Id: g=4cae646b358e161edc5ba12c307383e7
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+            Value: {"LocaleId":"en-US","Text":"TESTA 2 ESCL."}
+          - Name: TextVerticalAlignment
+            Id: g=d97a9b46249ff6ee19b93e36c2f4ee2f
+            Type: BaseVariableType
+            DataType: TextVerticalAlignment
+            ModellingRule: Optional
+            Value: 1
+          - Name: TextHorizontalAlignment
+            Id: g=4a6deca662bb2f6bbb08676ab1605509
+            Type: BaseVariableType
+            DataType: TextHorizontalAlignment
+            ModellingRule: Optional
+          - Name: HorizontalAlignment
+            Id: g=18c0312160028354e8f6d0d6f80a7393
+            Type: BaseVariableType
+            DataType: HorizontalAlignment
+            ModellingRule: Optional
+          - Name: VerticalAlignment
+            Id: g=707f7b9460a480283ff06f117d6f09b2
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 3
+          - Name: Style
+            Id: g=76081cf1648e2bcd9bf9a2eab4ee64e8
+            Type: BaseDataVariableType
+            DataType: String
+            ModellingRule: Optional
+            Value: "L_Text"
+          - Name: TextColor
+            Id: g=e939626d75634b94dfe7dfe978a1ca72
+            Type: BaseDataVariableType
+            DataType: Color
+            ModellingRule: Optional
+            Value: "#646464"
+          - Name: FontFamily
+            Id: g=36734703870fb25a35b294d35c6085a0
+            Type: BaseDataVariableType
+            DataType: Font
+            ModellingRule: Optional
+          - Name: FontWeight
+            Id: g=93d9e134bc652eb054e4a85447081fd1
+            Type: BaseDataVariableType
+            DataType: FontWeightEnum
+            ModellingRule: Optional
+            Value: 600
+          - Name: LeftMargin
+            Id: g=5d085884d0f298d79fef6935de7855e6
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 30.0
+          - Name: Width
+            Id: g=71b19df54cb0d56d3d5681a558e0da60
+            Type: BaseVariableType
+            DataType: Size
+            ModellingRule: Optional
+            Value: 175.0
+          - Name: Elide
+            Id: g=2a7b58aa987343eb16239b801400f31d
+            Type: BaseDataVariableType
+            DataType: ElideEnum
+            ModellingRule: Optional
+            Value: 3
+        - Name: Checkbox1
+          Id: g=ad626266fdb6ac18c6ac71ba13db0f53
+          Type: CheckBox
+          Children:
+          - Name: Checked
+            Id: g=7ad1cbeaee51a4ba169a64f8c047f7c2
+            Type: BaseDataVariableType
+            DataType: Boolean
+          - Name: Text
+            Id: g=666e63a620cd0417adc57bf9a2e1c6d8
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ModellingRule: Optional
+          - Name: VerticalAlignment
+            Id: g=a9d97ca79cf7e28076228401b9a1339f
+            Type: BaseVariableType
+            DataType: VerticalAlignment
+            ModellingRule: Optional
+            Value: 3
+      - Name: VerticalGap
+        Id: g=a222856d3ed688a142cec9077e8bf590
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 15.0
+      - Name: SpacerReadMe
+        Id: g=e9a92fcd0b12d94a1e9ebebe745c0dd6
+        Type: Rectangle
+        Description: {"LocaleId":"en-US","Text":"serve a lasciare spazio sotto l'ultima riga, deve essere l'ultimo nell'albero per una corretta visualizzazione "}
+        Children:
+        - Name: Width
+          Id: g=3d5786a783108696bf58348cf8546ba5
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 50.0
+        - Name: Height
+          Id: g=262d50b71c31d89b0ac7554aac6c858b
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 1.0
+        - Name: BottomMargin
+          Id: g=961f6f91ce1e151492881f61078d8c18
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+        - Name: HorizontalAlignment
+          Id: g=fd26552ef475c9da08fa0181837a7cf0
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 2
+        - Name: BorderColor
+          Id: g=a443b3faa9dd8d0eba11f6e59756e9f7
+          Type: BaseDataVariableType
+          DataType: Color
+          ModellingRule: Optional
+          Value: "#ffffff00"
+        - Name: FillColor
+          Id: g=ecc1a784c71cf69c7be91ed334fdea62
+          Type: BaseDataVariableType
+          DataType: Color
+          ModellingRule: Optional
+          Value: "#d8d7d7"
+    - Name: BorderThickness
+      Id: g=6803a83562de69df12e1257c48e00a47
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 2.0
+    - Name: MachineNumberLabelBackground
+      Id: g=1367ece3bd776b0971e2094a77bc222f
+      Type: Rectangle
+      Children:
+      - Name: Width
+        Id: g=ac23958e6cc86b6fd543812cc9ad1f32
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 70.0
+      - Name: Height
+        Id: g=7a153bc5f09adb91bf68c3e4f20e89fd
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: BorderColor
+        Id: g=0028045c3c1ccbfdb1925e3308130a80
+        Type: BaseDataVariableType
+        DataType: Color
+        ModellingRule: Optional
+        Value: "#ffffff00"
+      - Name: FillColor
+        Id: g=0ed34fe2109edfb02dc5e76f8acfb84d
+        Type: BaseDataVariableType
+        DataType: Color
+        ModellingRule: Optional
+        Value: "#0f06fd26"
+      - Name: CornerRadius
+        Id: g=6bb4937f1f0f50fc426a54d4057a5151
+        Type: BaseDataVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 35.0
+      - Name: MachineNumberLabel
+        Id: g=442f525d68a961685b7b59749e210217
+        Type: Label
+        Children:
+        - Name: Text
+          Id: g=d2ee2806f82fad5153ea759183830928
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          ModellingRule: Optional
+          Value: {"LocaleId":"en-US","Text":"123"}
+        - Name: VerticalAlignment
+          Id: g=5118dc07fb390d8655136f2abde6b5a4
+          Type: BaseVariableType
+          DataType: VerticalAlignment
+          ModellingRule: Optional
+          Value: 2
+        - Name: HorizontalAlignment
+          Id: g=cf86d07167255bf66b45bed03d68bd22
+          Type: BaseVariableType
+          DataType: HorizontalAlignment
+          ModellingRule: Optional
+          Value: 2
+        - Name: TextColor
+          Id: g=ab54b29a3339cd000c93586dedf49a1c
+          Type: BaseDataVariableType
+          DataType: Color
+          ModellingRule: Optional
+          Value: "#3a0063"
+        - Name: TextHorizontalAlignment
+          Id: g=86b81942f3010ca09a6e76dea7f7a935
+          Type: BaseVariableType
+          DataType: TextHorizontalAlignment
+          ModellingRule: Optional
+          Value: 1
+        - Name: Style
+          Id: g=cfbd1d3e0804847a611e9300decf423f
+          Type: BaseDataVariableType
+          DataType: String
+          ModellingRule: Optional
+          Value: "L_Num"
+        - Name: RightMargin
+          Id: g=d51b50b866f6b15d01a33e7e89bcf03e
+          Type: BaseVariableType
+          DataType: Size
+          ModellingRule: Optional
+          Value: 1.0
+      - Name: TopMargin
+        Id: g=26d8a6abb42b92b0ea2854ff72d2b3b7
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: LeftMargin
+        Id: g=463f67fe46a6926fe997a7ba7920d23d
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
